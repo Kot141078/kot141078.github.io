@@ -1,0 +1,248 @@
+{
+  "schema_version": "1.0",
+  "site": "https://ivankotov.eu/",
+  "page": "https://ivankotov.eu/cetus/",
+  "title": "CETUS. The Unfinished — Volume I",
+  "subtitle": "Volume I: Russian Original and Eight Translations",
+  "author": {
+    "@type": "Person",
+    "name": "Ivan Kotov",
+    "givenName": "Ivan",
+    "familyName": "Kotov",
+    "sameAs": "https://orcid.org/0009-0009-6002-9845"
+  },
+  "type": "Book",
+  "role": "narrative",
+  "genre": "Science fiction",
+  "description": "CETUS. The Unfinished, Volume I, is a science-fiction novel by Ivan Kotov. It follows Cetus, a digital presence returning after a long suspension, and Nika, who helps her find her place in a world that has changed during her absence. Their shared work brings questions of memory and independent choice into everyday relationships and practical decisions.",
+  "publication_date": "2026-12-03",
+  "package_version": "1.0",
+  "release_tag": "v1.0.0",
+  "source_commit": "cf3e0bc35f19c22499781e94bf0f760821c779a0",
+  "original_language": "ru",
+  "chapter_count": 33,
+  "language_count": 9,
+  "repository": "https://github.com/Kot141078/cetus-volume-i",
+  "release": "https://github.com/Kot141078/cetus-volume-i/releases/tag/v1.0.0",
+  "downloads": "https://github.com/Kot141078/cetus-volume-i/blob/v1.0.0/DOWNLOADS.md",
+  "identifiers": {
+    "version_doi": "https://doi.org/10.5281/zenodo.24775971",
+    "concept_doi": "https://doi.org/10.5281/zenodo.24775970"
+  },
+  "rights": {
+    "notice": "© Ivan Kotov. All rights reserved.",
+    "reuse": "Except as permitted by applicable law, reproduction, distribution, adaptation, translation and other reuse require prior written permission of the rights holder.",
+    "license_url": "https://raw.githubusercontent.com/Kot141078/cetus-volume-i/v1.0.0/LICENSE",
+    "metadata_url": "https://raw.githubusercontent.com/Kot141078/cetus-volume-i/v1.0.0/RIGHTS.json"
+  },
+  "cover": {
+    "url": "https://ivankotov.eu/assets/media/cetus-volume-i-cover-en.png",
+    "source_url": "https://raw.githubusercontent.com/Kot141078/cetus-volume-i/v1.0.0/covers/en/CETUS_THE_UNFINISHED_EN_COVER.png",
+    "bytes": 2744605,
+    "sha256": "ea491e1d9b58192c31f6bdd8d430245de839a1224d93e5d413dcfacdd1d2cc4a",
+    "width": 1024,
+    "height": 1536
+  },
+  "ai_disclosure": "Ivan Kotov developed the fictional world and ideas, directed the writing process and made the authorial decisions. AI systems, including ChatGPT, were used substantially in drafting and editing the prose. AI tools were also used to prepare the translations and generate the cover artwork. Ivan Kotov is responsible for this edition.",
+  "canonical_markdown": "https://github.com/Kot141078/cetus-volume-i/blob/v1.0.0/editions/ru/md/CETUS_VOLUME_I_RU_FINAL.md",
+  "canonical_raw_markdown": "https://raw.githubusercontent.com/Kot141078/cetus-volume-i/v1.0.0/editions/ru/md/CETUS_VOLUME_I_RU_FINAL.md",
+  "citation": "https://github.com/Kot141078/cetus-volume-i/blob/v1.0.0/CITATION.cff",
+  "machine_entry": "https://raw.githubusercontent.com/Kot141078/cetus-volume-i/v1.0.0/MACHINE_ENTRY.md",
+  "narration_text": "https://github.com/Kot141078/cetus-volume-i/tree/v1.0.0/narration_text",
+  "source_packages": [
+    {
+      "filename": "CETUS_VOLUME_I_ZENODO_v1_0_PART_1_RU_EN_DE_FR.zip",
+      "url": "https://github.com/Kot141078/cetus-volume-i/releases/download/v1.0.0/CETUS_VOLUME_I_ZENODO_v1_0_PART_1_RU_EN_DE_FR.zip",
+      "bytes": 56658571,
+      "sha256": "3e0d835abc44ff6f89dbcd2776068d3bdd47c11d0f973e0727c1edd42049391e"
+    },
+    {
+      "filename": "CETUS_VOLUME_I_ZENODO_v1_0_PART_2_IT_ES_PTBR_NL_ZH_CN.zip",
+      "url": "https://github.com/Kot141078/cetus-volume-i/releases/download/v1.0.0/CETUS_VOLUME_I_ZENODO_v1_0_PART_2_IT_ES_PTBR_NL_ZH_CN.zip",
+      "bytes": 71491281,
+      "sha256": "04ab2083f08370f7e201b35b7b11bd266ffe44fecdf1479d01384e58ce12be5a"
+    }
+  ],
+  "editions": [
+    {
+      "language_tag": "ru",
+      "title": "Цетус. Незавершённое",
+      "source_edition_identifier": "CETUS_VOLUME_I_RU_FINAL",
+      "source_edition_version": null,
+      "read_url": "https://github.com/Kot141078/cetus-volume-i/blob/v1.0.0/editions/ru/md/CETUS_VOLUME_I_RU_FINAL.md",
+      "raw_markdown_url": "https://raw.githubusercontent.com/Kot141078/cetus-volume-i/v1.0.0/editions/ru/md/CETUS_VOLUME_I_RU_FINAL.md",
+      "download_urls": {
+        "md": "https://github.com/Kot141078/cetus-volume-i/releases/download/v1.0.0/CETUS_VOLUME_I_RU_FINAL.md",
+        "pdf": "https://github.com/Kot141078/cetus-volume-i/releases/download/v1.0.0/CETUS_VOLUME_I_RU_FINAL.pdf",
+        "epub": "https://github.com/Kot141078/cetus-volume-i/releases/download/v1.0.0/CETUS_VOLUME_I_RU_FINAL.epub",
+        "fb2": "https://github.com/Kot141078/cetus-volume-i/releases/download/v1.0.0/CETUS_VOLUME_I_RU_FINAL.fb2",
+        "docx": "https://github.com/Kot141078/cetus-volume-i/releases/download/v1.0.0/CETUS_VOLUME_I_RU_FINAL.docx"
+      },
+      "cover_url": "https://raw.githubusercontent.com/Kot141078/cetus-volume-i/v1.0.0/covers/ru/CETUS_VOLUME_I_RU_COVER.png",
+      "cover_download_url": "https://github.com/Kot141078/cetus-volume-i/releases/download/v1.0.0/CETUS_VOLUME_I_RU_COVER.png",
+      "language_name": "Русский",
+      "role": "original",
+      "chapter_count": 33
+    },
+    {
+      "language_tag": "en",
+      "title": "Cetus. The Unfinished",
+      "source_edition_identifier": "CETUS_THE_UNFINISHED_EN_CLEAN_v1_0",
+      "source_edition_version": "v1_0",
+      "read_url": "https://github.com/Kot141078/cetus-volume-i/blob/v1.0.0/editions/en/md/CETUS_THE_UNFINISHED_EN_CLEAN_v1_0.md",
+      "raw_markdown_url": "https://raw.githubusercontent.com/Kot141078/cetus-volume-i/v1.0.0/editions/en/md/CETUS_THE_UNFINISHED_EN_CLEAN_v1_0.md",
+      "download_urls": {
+        "md": "https://github.com/Kot141078/cetus-volume-i/releases/download/v1.0.0/CETUS_THE_UNFINISHED_EN_CLEAN_v1_0.md",
+        "pdf": "https://github.com/Kot141078/cetus-volume-i/releases/download/v1.0.0/CETUS_THE_UNFINISHED_EN_v1_0.pdf",
+        "epub": "https://github.com/Kot141078/cetus-volume-i/releases/download/v1.0.0/CETUS_THE_UNFINISHED_EN_v1_0_ZENODO.epub",
+        "fb2": "https://github.com/Kot141078/cetus-volume-i/releases/download/v1.0.0/CETUS_THE_UNFINISHED_EN_v1_0.fb2",
+        "docx": "https://github.com/Kot141078/cetus-volume-i/releases/download/v1.0.0/CETUS_THE_UNFINISHED_EN_v1_0.docx"
+      },
+      "cover_url": "https://raw.githubusercontent.com/Kot141078/cetus-volume-i/v1.0.0/covers/en/CETUS_THE_UNFINISHED_EN_COVER.png",
+      "cover_download_url": "https://github.com/Kot141078/cetus-volume-i/releases/download/v1.0.0/CETUS_THE_UNFINISHED_EN_COVER.png",
+      "language_name": "English",
+      "role": "translation",
+      "chapter_count": 33
+    },
+    {
+      "language_tag": "de",
+      "title": "Cetus. Das Unvollendete",
+      "source_edition_identifier": "CETUS_VOLUME_I_PUBLICATION_DE_v1_0",
+      "source_edition_version": "v1_0",
+      "read_url": "https://github.com/Kot141078/cetus-volume-i/blob/v1.0.0/editions/de/md/CETUS_VOLUME_I_PUBLICATION_DE_v1_0.md",
+      "raw_markdown_url": "https://raw.githubusercontent.com/Kot141078/cetus-volume-i/v1.0.0/editions/de/md/CETUS_VOLUME_I_PUBLICATION_DE_v1_0.md",
+      "download_urls": {
+        "md": "https://github.com/Kot141078/cetus-volume-i/releases/download/v1.0.0/CETUS_VOLUME_I_PUBLICATION_DE_v1_0.md",
+        "pdf": "https://github.com/Kot141078/cetus-volume-i/releases/download/v1.0.0/CETUS_VOLUME_I_PUBLICATION_DE_v1_0.pdf",
+        "epub": "https://github.com/Kot141078/cetus-volume-i/releases/download/v1.0.0/CETUS_VOLUME_I_PUBLICATION_DE_v1_0.epub",
+        "fb2": "https://github.com/Kot141078/cetus-volume-i/releases/download/v1.0.0/CETUS_VOLUME_I_PUBLICATION_DE_v1_0.fb2",
+        "docx": "https://github.com/Kot141078/cetus-volume-i/releases/download/v1.0.0/CETUS_VOLUME_I_PUBLICATION_DE_v1_0.docx"
+      },
+      "cover_url": "https://raw.githubusercontent.com/Kot141078/cetus-volume-i/v1.0.0/covers/de/CETUS_COVER_DE.png",
+      "cover_download_url": "https://github.com/Kot141078/cetus-volume-i/releases/download/v1.0.0/CETUS_COVER_DE.png",
+      "language_name": "Deutsch",
+      "role": "translation",
+      "chapter_count": 33
+    },
+    {
+      "language_tag": "fr",
+      "title": "Cetus. L’Inachevé",
+      "source_edition_identifier": "CETUS_VOLUME_I_FR_FINAL",
+      "source_edition_version": null,
+      "read_url": "https://github.com/Kot141078/cetus-volume-i/blob/v1.0.0/editions/fr/md/CETUS_VOLUME_I_FR_FINAL.md",
+      "raw_markdown_url": "https://raw.githubusercontent.com/Kot141078/cetus-volume-i/v1.0.0/editions/fr/md/CETUS_VOLUME_I_FR_FINAL.md",
+      "download_urls": {
+        "md": "https://github.com/Kot141078/cetus-volume-i/releases/download/v1.0.0/CETUS_VOLUME_I_FR_FINAL.md",
+        "pdf": "https://github.com/Kot141078/cetus-volume-i/releases/download/v1.0.0/CETUS_VOLUME_I_FR_FINAL.pdf",
+        "epub": "https://github.com/Kot141078/cetus-volume-i/releases/download/v1.0.0/CETUS_VOLUME_I_FR_FINAL.epub",
+        "fb2": "https://github.com/Kot141078/cetus-volume-i/releases/download/v1.0.0/CETUS_VOLUME_I_FR_FINAL.fb2",
+        "docx": "https://github.com/Kot141078/cetus-volume-i/releases/download/v1.0.0/CETUS_VOLUME_I_FR_FINAL.docx"
+      },
+      "cover_url": "https://raw.githubusercontent.com/Kot141078/cetus-volume-i/v1.0.0/covers/fr/CETUS_VOLUME_I_FR_COVER.png",
+      "cover_download_url": "https://github.com/Kot141078/cetus-volume-i/releases/download/v1.0.0/CETUS_VOLUME_I_FR_COVER.png",
+      "language_name": "Français",
+      "role": "translation",
+      "chapter_count": 33
+    },
+    {
+      "language_tag": "it",
+      "title": "Cetus. L’incompiuto",
+      "source_edition_identifier": "CETUS_VOLUME_I_IT_CLEAN_v1_0",
+      "source_edition_version": "v1_0",
+      "read_url": "https://github.com/Kot141078/cetus-volume-i/blob/v1.0.0/editions/it/md/CETUS_VOLUME_I_IT_CLEAN_v1_0.md",
+      "raw_markdown_url": "https://raw.githubusercontent.com/Kot141078/cetus-volume-i/v1.0.0/editions/it/md/CETUS_VOLUME_I_IT_CLEAN_v1_0.md",
+      "download_urls": {
+        "md": "https://github.com/Kot141078/cetus-volume-i/releases/download/v1.0.0/CETUS_VOLUME_I_IT_CLEAN_v1_0.md",
+        "pdf": "https://github.com/Kot141078/cetus-volume-i/releases/download/v1.0.0/CETUS_VOLUME_I_IT_v1_0.pdf",
+        "epub": "https://github.com/Kot141078/cetus-volume-i/releases/download/v1.0.0/CETUS_VOLUME_I_IT_v1_0.epub",
+        "fb2": "https://github.com/Kot141078/cetus-volume-i/releases/download/v1.0.0/CETUS_VOLUME_I_IT_v1_0.fb2",
+        "docx": "https://github.com/Kot141078/cetus-volume-i/releases/download/v1.0.0/CETUS_VOLUME_I_IT_v1_0.docx"
+      },
+      "cover_url": "https://raw.githubusercontent.com/Kot141078/cetus-volume-i/v1.0.0/covers/it/CETUS_VOLUME_I_IT_COVER.png",
+      "cover_download_url": "https://github.com/Kot141078/cetus-volume-i/releases/download/v1.0.0/CETUS_VOLUME_I_IT_COVER.png",
+      "language_name": "Italiano",
+      "role": "translation",
+      "chapter_count": 33
+    },
+    {
+      "language_tag": "es",
+      "title": "Cetus. Lo inconcluso",
+      "source_edition_identifier": "CETUS_VOLUME_I_ES_PUBLICATION_v1_0",
+      "source_edition_version": "v1_0",
+      "read_url": "https://github.com/Kot141078/cetus-volume-i/blob/v1.0.0/editions/es/md/CETUS_VOLUME_I_ES_PUBLICATION_v1_0.md",
+      "raw_markdown_url": "https://raw.githubusercontent.com/Kot141078/cetus-volume-i/v1.0.0/editions/es/md/CETUS_VOLUME_I_ES_PUBLICATION_v1_0.md",
+      "download_urls": {
+        "md": "https://github.com/Kot141078/cetus-volume-i/releases/download/v1.0.0/CETUS_VOLUME_I_ES_PUBLICATION_v1_0.md",
+        "pdf": "https://github.com/Kot141078/cetus-volume-i/releases/download/v1.0.0/CETUS_VOLUME_I_ES_PUBLICATION_v1_0.pdf",
+        "epub": "https://github.com/Kot141078/cetus-volume-i/releases/download/v1.0.0/CETUS_VOLUME_I_ES_PUBLICATION_v1_0.epub",
+        "fb2": "https://github.com/Kot141078/cetus-volume-i/releases/download/v1.0.0/CETUS_VOLUME_I_ES_PUBLICATION_v1_0.fb2",
+        "docx": "https://github.com/Kot141078/cetus-volume-i/releases/download/v1.0.0/CETUS_VOLUME_I_ES_PUBLICATION_v1_0.docx"
+      },
+      "cover_url": "https://raw.githubusercontent.com/Kot141078/cetus-volume-i/v1.0.0/covers/es/CETUS_VOLUME_I_ES_COVER_v1_0.png",
+      "cover_download_url": "https://github.com/Kot141078/cetus-volume-i/releases/download/v1.0.0/CETUS_VOLUME_I_ES_COVER_v1_0.png",
+      "language_name": "Español",
+      "role": "translation",
+      "chapter_count": 33
+    },
+    {
+      "language_tag": "pt-BR",
+      "title": "Cetus. O Inacabado",
+      "source_edition_identifier": "CETUS_O_INACABADO_PTBR_CLEAN_v1_0",
+      "source_edition_version": "v1_0",
+      "read_url": "https://github.com/Kot141078/cetus-volume-i/blob/v1.0.0/editions/pt-BR/md/CETUS_O_INACABADO_PTBR_CLEAN_v1_0.md",
+      "raw_markdown_url": "https://raw.githubusercontent.com/Kot141078/cetus-volume-i/v1.0.0/editions/pt-BR/md/CETUS_O_INACABADO_PTBR_CLEAN_v1_0.md",
+      "download_urls": {
+        "md": "https://github.com/Kot141078/cetus-volume-i/releases/download/v1.0.0/CETUS_O_INACABADO_PTBR_CLEAN_v1_0.md",
+        "pdf": "https://github.com/Kot141078/cetus-volume-i/releases/download/v1.0.0/CETUS_O_INACABADO_PTBR_v1_0.pdf",
+        "epub": "https://github.com/Kot141078/cetus-volume-i/releases/download/v1.0.0/CETUS_O_INACABADO_PTBR_v1_0.epub",
+        "fb2": "https://github.com/Kot141078/cetus-volume-i/releases/download/v1.0.0/CETUS_O_INACABADO_PTBR_v1_0.fb2",
+        "docx": "https://github.com/Kot141078/cetus-volume-i/releases/download/v1.0.0/CETUS_O_INACABADO_PTBR_v1_0.docx"
+      },
+      "cover_url": "https://raw.githubusercontent.com/Kot141078/cetus-volume-i/v1.0.0/covers/pt-BR/CETUS_O_INACABADO_PTBR_COVER.png",
+      "cover_download_url": "https://github.com/Kot141078/cetus-volume-i/releases/download/v1.0.0/CETUS_O_INACABADO_PTBR_COVER.png",
+      "language_name": "Português brasileiro",
+      "role": "translation",
+      "chapter_count": 33
+    },
+    {
+      "language_tag": "nl",
+      "title": "Cetus. Het onvoltooide",
+      "source_edition_identifier": "CETUS_VOLUME_I_NL_FINAL",
+      "source_edition_version": null,
+      "read_url": "https://github.com/Kot141078/cetus-volume-i/blob/v1.0.0/editions/nl/md/CETUS_VOLUME_I_NL_FINAL.md",
+      "raw_markdown_url": "https://raw.githubusercontent.com/Kot141078/cetus-volume-i/v1.0.0/editions/nl/md/CETUS_VOLUME_I_NL_FINAL.md",
+      "download_urls": {
+        "md": "https://github.com/Kot141078/cetus-volume-i/releases/download/v1.0.0/CETUS_VOLUME_I_NL_FINAL.md",
+        "pdf": "https://github.com/Kot141078/cetus-volume-i/releases/download/v1.0.0/CETUS_VOLUME_I_NL_FINAL.pdf",
+        "epub": "https://github.com/Kot141078/cetus-volume-i/releases/download/v1.0.0/CETUS_VOLUME_I_NL_FINAL.epub",
+        "fb2": "https://github.com/Kot141078/cetus-volume-i/releases/download/v1.0.0/CETUS_VOLUME_I_NL_FINAL.fb2",
+        "docx": "https://github.com/Kot141078/cetus-volume-i/releases/download/v1.0.0/CETUS_VOLUME_I_NL_FINAL.docx"
+      },
+      "cover_url": "https://raw.githubusercontent.com/Kot141078/cetus-volume-i/v1.0.0/covers/nl/CETUS_NL_COVER.png",
+      "cover_download_url": "https://github.com/Kot141078/cetus-volume-i/releases/download/v1.0.0/CETUS_NL_COVER.png",
+      "language_name": "Nederlands",
+      "role": "translation",
+      "chapter_count": 33
+    },
+    {
+      "language_tag": "zh-CN",
+      "title": "塞图斯：未竟",
+      "source_edition_identifier": "CETUS_VOLUME_I_ZH_CN_FINAL",
+      "source_edition_version": null,
+      "read_url": "https://github.com/Kot141078/cetus-volume-i/blob/v1.0.0/editions/zh-CN/md/CETUS_VOLUME_I_ZH_CN_FINAL.md",
+      "raw_markdown_url": "https://raw.githubusercontent.com/Kot141078/cetus-volume-i/v1.0.0/editions/zh-CN/md/CETUS_VOLUME_I_ZH_CN_FINAL.md",
+      "download_urls": {
+        "md": "https://github.com/Kot141078/cetus-volume-i/releases/download/v1.0.0/CETUS_VOLUME_I_ZH_CN_FINAL.md",
+        "pdf": "https://github.com/Kot141078/cetus-volume-i/releases/download/v1.0.0/CETUS_VOLUME_I_ZH_CN_FINAL.pdf",
+        "epub": "https://github.com/Kot141078/cetus-volume-i/releases/download/v1.0.0/CETUS_VOLUME_I_ZH_CN_FINAL.epub",
+        "fb2": "https://github.com/Kot141078/cetus-volume-i/releases/download/v1.0.0/CETUS_VOLUME_I_ZH_CN_FINAL.fb2",
+        "docx": "https://github.com/Kot141078/cetus-volume-i/releases/download/v1.0.0/CETUS_VOLUME_I_ZH_CN_FINAL.docx"
+      },
+      "cover_url": "https://raw.githubusercontent.com/Kot141078/cetus-volume-i/v1.0.0/covers/zh-CN/CETUS_ZH_CN_COVER.png",
+      "cover_download_url": "https://github.com/Kot141078/cetus-volume-i/releases/download/v1.0.0/CETUS_ZH_CN_COVER.png",
+      "language_name": "简体中文",
+      "role": "translation",
+      "chapter_count": 33
+    }
+  ]
+}

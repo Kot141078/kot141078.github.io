@@ -3096,6 +3096,345 @@
       "format": "text/plain",
       "language": "pt-BR",
       "url": "https://github.com/Kot141078/world-intelligence/releases/download/v1.3.0/LICENSE"
+    },
+    {
+      "object": "CETUS. The Unfinished — Volume I",
+      "surface": "Nine complete editions and reading links",
+      "format": "Markdown / PDF / EPUB / FB2 / DOCX",
+      "language": "multilingual",
+      "url": "https://ivankotov.eu/cetus/",
+      "note": "Russian original and eight translations; 33 chapters each. © Ivan Kotov. All rights reserved."
+    },
+    {
+      "object": "CETUS. The Unfinished — Volume I",
+      "surface": "Русский MD",
+      "format": "text/markdown",
+      "language": "ru",
+      "url": "https://github.com/Kot141078/cetus-volume-i/releases/download/v1.0.0/CETUS_VOLUME_I_RU_FINAL.md"
+    },
+    {
+      "object": "CETUS. The Unfinished — Volume I",
+      "surface": "Русский PDF",
+      "format": "application/pdf",
+      "language": "ru",
+      "url": "https://github.com/Kot141078/cetus-volume-i/releases/download/v1.0.0/CETUS_VOLUME_I_RU_FINAL.pdf"
+    },
+    {
+      "object": "CETUS. The Unfinished — Volume I",
+      "surface": "Русский EPUB",
+      "format": "application/epub+zip",
+      "language": "ru",
+      "url": "https://github.com/Kot141078/cetus-volume-i/releases/download/v1.0.0/CETUS_VOLUME_I_RU_FINAL.epub"
+    },
+    {
+      "object": "CETUS. The Unfinished — Volume I",
+      "surface": "Русский FB2",
+      "format": "application/x-fictionbook+xml",
+      "language": "ru",
+      "url": "https://github.com/Kot141078/cetus-volume-i/releases/download/v1.0.0/CETUS_VOLUME_I_RU_FINAL.fb2"
+    },
+    {
+      "object": "CETUS. The Unfinished — Volume I",
+      "surface": "Русский DOCX",
+      "format": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "language": "ru",
+      "url": "https://github.com/Kot141078/cetus-volume-i/releases/download/v1.0.0/CETUS_VOLUME_I_RU_FINAL.docx"
+    },
+    {
+      "object": "CETUS. The Unfinished — Volume I",
+      "surface": "English MD",
+      "format": "text/markdown",
+      "language": "en",
+      "url": "https://github.com/Kot141078/cetus-volume-i/releases/download/v1.0.0/CETUS_THE_UNFINISHED_EN_CLEAN_v1_0.md"
+    },
+    {
+      "object": "CETUS. The Unfinished — Volume I",
+      "surface": "English PDF",
+      "format": "application/pdf",
+      "language": "en",
+      "url": "https://github.com/Kot141078/cetus-volume-i/releases/download/v1.0.0/CETUS_THE_UNFINISHED_EN_v1_0.pdf"
+    },
+    {
+      "object": "CETUS. The Unfinished — Volume I",
+      "surface": "English EPUB",
+      "format": "application/epub+zip",
+      "language": "en",
+      "url": "https://github.com/Kot141078/cetus-volume-i/releases/download/v1.0.0/CETUS_THE_UNFINISHED_EN_v1_0_ZENODO.epub"
+    },
+    {
+      "object": "CETUS. The Unfinished — Volume I",
+      "surface": "English FB2",
+      "format": "application/x-fictionbook+xml",
+      "language": "en",
+      "url": "https://github.com/Kot141078/cetus-volume-i/releases/download/v1.0.0/CETUS_THE_UNFINISHED_EN_v1_0.fb2"
+    },
+    {
+      "object": "CETUS. The Unfinished — Volume I",
+      "surface": "English DOCX",
+      "format": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "language": "en",
+      "url": "https://github.com/Kot141078/cetus-volume-i/releases/download/v1.0.0/CETUS_THE_UNFINISHED_EN_v1_0.docx"
+    },
+    {
+      "object": "CETUS. The Unfinished — Volume I",
+      "surface": "Deutsch MD",
+      "format": "text/markdown",
+      "language": "de",
+      "url": "https://github.com/Kot141078/cetus-volume-i/releases/download/v1.0.0/CETUS_VOLUME_I_PUBLICATION_DE_v1_0.md"
+    },
+    {
+      "object": "CETUS. The Unfinished — Volume I",
+      "surface": "Deutsch PDF",
+      "format": "application/pdf",
+      "language": "de",
+      "url": "https://github.com/Kot141078/cetus-volume-i/releases/download/v1.0.0/CETUS_VOLUME_I_PUBLICATION_DE_v1_0.pdf"
+    },
+    {
+      "object": "CETUS. The Unfinished — Volume I",
+      "surface": "Deutsch EPUB",
+      "format": "application/epub+zip",
+      "language": "de",
+      "url": "https://github.com/Kot141078/cetus-volume-i/releases/download/v1.0.0/CETUS_VOLUME_I_PUBLICATION_DE_v1_0.epub"
+    },
+    {
+      "object": "CETUS. The Unfinished — Volume I",
+      "surface": "Deutsch FB2",
+      "format": "application/x-fictionbook+xml",
+      "language": "de",
+      "url": "https://github.com/Kot141078/cetus-volume-i/releases/download/v1.0.0/CETUS_VOLUME_I_PUBLICATION_DE_v1_0.fb2"
+    },
+    {
+      "object": "CETUS. The Unfinished — Volume I",
+      "surface": "Deutsch DOCX",
+      "format": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "language": "de",
+      "url": "https://github.com/Kot141078/cetus-volume-i/releases/download/v1.0.0/CETUS_VOLUME_I_PUBLICATION_DE_v1_0.docx"
+    },
+    {
+      "object": "CETUS. The Unfinished — Volume I",
+      "surface": "Français MD",
+      "format": "text/markdown",
+      "language": "fr",
+      "url": "https://github.com/Kot141078/cetus-volume-i/releases/download/v1.0.0/CETUS_VOLUME_I_FR_FINAL.md"
+    },
+    {
+      "object": "CETUS. The Unfinished — Volume I",
+      "surface": "Français PDF",
+      "format": "application/pdf",
+      "language": "fr",
+      "url": "https://github.com/Kot141078/cetus-volume-i/releases/download/v1.0.0/CETUS_VOLUME_I_FR_FINAL.pdf"
+    },
+    {
+      "object": "CETUS. The Unfinished — Volume I",
+      "surface": "Français EPUB",
+      "format": "application/epub+zip",
+      "language": "fr",
+      "url": "https://github.com/Kot141078/cetus-volume-i/releases/download/v1.0.0/CETUS_VOLUME_I_FR_FINAL.epub"
+    },
+    {
+      "object": "CETUS. The Unfinished — Volume I",
+      "surface": "Français FB2",
+      "format": "application/x-fictionbook+xml",
+      "language": "fr",
+      "url": "https://github.com/Kot141078/cetus-volume-i/releases/download/v1.0.0/CETUS_VOLUME_I_FR_FINAL.fb2"
+    },
+    {
+      "object": "CETUS. The Unfinished — Volume I",
+      "surface": "Français DOCX",
+      "format": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "language": "fr",
+      "url": "https://github.com/Kot141078/cetus-volume-i/releases/download/v1.0.0/CETUS_VOLUME_I_FR_FINAL.docx"
+    },
+    {
+      "object": "CETUS. The Unfinished — Volume I",
+      "surface": "Italiano MD",
+      "format": "text/markdown",
+      "language": "it",
+      "url": "https://github.com/Kot141078/cetus-volume-i/releases/download/v1.0.0/CETUS_VOLUME_I_IT_CLEAN_v1_0.md"
+    },
+    {
+      "object": "CETUS. The Unfinished — Volume I",
+      "surface": "Italiano PDF",
+      "format": "application/pdf",
+      "language": "it",
+      "url": "https://github.com/Kot141078/cetus-volume-i/releases/download/v1.0.0/CETUS_VOLUME_I_IT_v1_0.pdf"
+    },
+    {
+      "object": "CETUS. The Unfinished — Volume I",
+      "surface": "Italiano EPUB",
+      "format": "application/epub+zip",
+      "language": "it",
+      "url": "https://github.com/Kot141078/cetus-volume-i/releases/download/v1.0.0/CETUS_VOLUME_I_IT_v1_0.epub"
+    },
+    {
+      "object": "CETUS. The Unfinished — Volume I",
+      "surface": "Italiano FB2",
+      "format": "application/x-fictionbook+xml",
+      "language": "it",
+      "url": "https://github.com/Kot141078/cetus-volume-i/releases/download/v1.0.0/CETUS_VOLUME_I_IT_v1_0.fb2"
+    },
+    {
+      "object": "CETUS. The Unfinished — Volume I",
+      "surface": "Italiano DOCX",
+      "format": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "language": "it",
+      "url": "https://github.com/Kot141078/cetus-volume-i/releases/download/v1.0.0/CETUS_VOLUME_I_IT_v1_0.docx"
+    },
+    {
+      "object": "CETUS. The Unfinished — Volume I",
+      "surface": "Español MD",
+      "format": "text/markdown",
+      "language": "es",
+      "url": "https://github.com/Kot141078/cetus-volume-i/releases/download/v1.0.0/CETUS_VOLUME_I_ES_PUBLICATION_v1_0.md"
+    },
+    {
+      "object": "CETUS. The Unfinished — Volume I",
+      "surface": "Español PDF",
+      "format": "application/pdf",
+      "language": "es",
+      "url": "https://github.com/Kot141078/cetus-volume-i/releases/download/v1.0.0/CETUS_VOLUME_I_ES_PUBLICATION_v1_0.pdf"
+    },
+    {
+      "object": "CETUS. The Unfinished — Volume I",
+      "surface": "Español EPUB",
+      "format": "application/epub+zip",
+      "language": "es",
+      "url": "https://github.com/Kot141078/cetus-volume-i/releases/download/v1.0.0/CETUS_VOLUME_I_ES_PUBLICATION_v1_0.epub"
+    },
+    {
+      "object": "CETUS. The Unfinished — Volume I",
+      "surface": "Español FB2",
+      "format": "application/x-fictionbook+xml",
+      "language": "es",
+      "url": "https://github.com/Kot141078/cetus-volume-i/releases/download/v1.0.0/CETUS_VOLUME_I_ES_PUBLICATION_v1_0.fb2"
+    },
+    {
+      "object": "CETUS. The Unfinished — Volume I",
+      "surface": "Español DOCX",
+      "format": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "language": "es",
+      "url": "https://github.com/Kot141078/cetus-volume-i/releases/download/v1.0.0/CETUS_VOLUME_I_ES_PUBLICATION_v1_0.docx"
+    },
+    {
+      "object": "CETUS. The Unfinished — Volume I",
+      "surface": "Português brasileiro MD",
+      "format": "text/markdown",
+      "language": "pt-BR",
+      "url": "https://github.com/Kot141078/cetus-volume-i/releases/download/v1.0.0/CETUS_O_INACABADO_PTBR_CLEAN_v1_0.md"
+    },
+    {
+      "object": "CETUS. The Unfinished — Volume I",
+      "surface": "Português brasileiro PDF",
+      "format": "application/pdf",
+      "language": "pt-BR",
+      "url": "https://github.com/Kot141078/cetus-volume-i/releases/download/v1.0.0/CETUS_O_INACABADO_PTBR_v1_0.pdf"
+    },
+    {
+      "object": "CETUS. The Unfinished — Volume I",
+      "surface": "Português brasileiro EPUB",
+      "format": "application/epub+zip",
+      "language": "pt-BR",
+      "url": "https://github.com/Kot141078/cetus-volume-i/releases/download/v1.0.0/CETUS_O_INACABADO_PTBR_v1_0.epub"
+    },
+    {
+      "object": "CETUS. The Unfinished — Volume I",
+      "surface": "Português brasileiro FB2",
+      "format": "application/x-fictionbook+xml",
+      "language": "pt-BR",
+      "url": "https://github.com/Kot141078/cetus-volume-i/releases/download/v1.0.0/CETUS_O_INACABADO_PTBR_v1_0.fb2"
+    },
+    {
+      "object": "CETUS. The Unfinished — Volume I",
+      "surface": "Português brasileiro DOCX",
+      "format": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "language": "pt-BR",
+      "url": "https://github.com/Kot141078/cetus-volume-i/releases/download/v1.0.0/CETUS_O_INACABADO_PTBR_v1_0.docx"
+    },
+    {
+      "object": "CETUS. The Unfinished — Volume I",
+      "surface": "Nederlands MD",
+      "format": "text/markdown",
+      "language": "nl",
+      "url": "https://github.com/Kot141078/cetus-volume-i/releases/download/v1.0.0/CETUS_VOLUME_I_NL_FINAL.md"
+    },
+    {
+      "object": "CETUS. The Unfinished — Volume I",
+      "surface": "Nederlands PDF",
+      "format": "application/pdf",
+      "language": "nl",
+      "url": "https://github.com/Kot141078/cetus-volume-i/releases/download/v1.0.0/CETUS_VOLUME_I_NL_FINAL.pdf"
+    },
+    {
+      "object": "CETUS. The Unfinished — Volume I",
+      "surface": "Nederlands EPUB",
+      "format": "application/epub+zip",
+      "language": "nl",
+      "url": "https://github.com/Kot141078/cetus-volume-i/releases/download/v1.0.0/CETUS_VOLUME_I_NL_FINAL.epub"
+    },
+    {
+      "object": "CETUS. The Unfinished — Volume I",
+      "surface": "Nederlands FB2",
+      "format": "application/x-fictionbook+xml",
+      "language": "nl",
+      "url": "https://github.com/Kot141078/cetus-volume-i/releases/download/v1.0.0/CETUS_VOLUME_I_NL_FINAL.fb2"
+    },
+    {
+      "object": "CETUS. The Unfinished — Volume I",
+      "surface": "Nederlands DOCX",
+      "format": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "language": "nl",
+      "url": "https://github.com/Kot141078/cetus-volume-i/releases/download/v1.0.0/CETUS_VOLUME_I_NL_FINAL.docx"
+    },
+    {
+      "object": "CETUS. The Unfinished — Volume I",
+      "surface": "简体中文 MD",
+      "format": "text/markdown",
+      "language": "zh-CN",
+      "url": "https://github.com/Kot141078/cetus-volume-i/releases/download/v1.0.0/CETUS_VOLUME_I_ZH_CN_FINAL.md"
+    },
+    {
+      "object": "CETUS. The Unfinished — Volume I",
+      "surface": "简体中文 PDF",
+      "format": "application/pdf",
+      "language": "zh-CN",
+      "url": "https://github.com/Kot141078/cetus-volume-i/releases/download/v1.0.0/CETUS_VOLUME_I_ZH_CN_FINAL.pdf"
+    },
+    {
+      "object": "CETUS. The Unfinished — Volume I",
+      "surface": "简体中文 EPUB",
+      "format": "application/epub+zip",
+      "language": "zh-CN",
+      "url": "https://github.com/Kot141078/cetus-volume-i/releases/download/v1.0.0/CETUS_VOLUME_I_ZH_CN_FINAL.epub"
+    },
+    {
+      "object": "CETUS. The Unfinished — Volume I",
+      "surface": "简体中文 FB2",
+      "format": "application/x-fictionbook+xml",
+      "language": "zh-CN",
+      "url": "https://github.com/Kot141078/cetus-volume-i/releases/download/v1.0.0/CETUS_VOLUME_I_ZH_CN_FINAL.fb2"
+    },
+    {
+      "object": "CETUS. The Unfinished — Volume I",
+      "surface": "简体中文 DOCX",
+      "format": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "language": "zh-CN",
+      "url": "https://github.com/Kot141078/cetus-volume-i/releases/download/v1.0.0/CETUS_VOLUME_I_ZH_CN_FINAL.docx"
+    },
+    {
+      "object": "CETUS. The Unfinished — Volume I",
+      "surface": "CETUS_VOLUME_I_ZENODO_v1_0_PART_1_RU_EN_DE_FR.zip",
+      "format": "application/zip",
+      "language": "multilingual",
+      "url": "https://github.com/Kot141078/cetus-volume-i/releases/download/v1.0.0/CETUS_VOLUME_I_ZENODO_v1_0_PART_1_RU_EN_DE_FR.zip",
+      "note": "Original complete source package; unchanged bytes."
+    },
+    {
+      "object": "CETUS. The Unfinished — Volume I",
+      "surface": "CETUS_VOLUME_I_ZENODO_v1_0_PART_2_IT_ES_PTBR_NL_ZH_CN.zip",
+      "format": "application/zip",
+      "language": "multilingual",
+      "url": "https://github.com/Kot141078/cetus-volume-i/releases/download/v1.0.0/CETUS_VOLUME_I_ZENODO_v1_0_PART_2_IT_ES_PTBR_NL_ZH_CN.zip",
+      "note": "Original complete source package; unchanged bytes."
     }
   ]
 }

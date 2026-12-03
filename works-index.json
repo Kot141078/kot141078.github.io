@@ -2727,6 +2727,44 @@
         "no consciousness or personhood proof",
         "no runtime qualification or new authority"
       ]
+    },
+    {
+      "id": "cetus-volume-i",
+      "title": "CETUS. The Unfinished — Volume I",
+      "type": "book",
+      "role": "narrative",
+      "primary_url": "https://ivankotov.eu/cetus/",
+      "github": "https://github.com/Kot141078/cetus-volume-i",
+      "release": "https://github.com/Kot141078/cetus-volume-i/releases/tag/v1.0.0",
+      "downloads": "https://github.com/Kot141078/cetus-volume-i/blob/v1.0.0/DOWNLOADS.md",
+      "machine_data": "https://ivankotov.eu/cetus.json",
+      "version_doi": "https://doi.org/10.5281/zenodo.24775971",
+      "concept_doi": "https://doi.org/10.5281/zenodo.24775970",
+      "date": "2026-12-03",
+      "version": "1.0",
+      "release_tag": "v1.0.0",
+      "source_commit": "cf3e0bc35f19c22499781e94bf0f760821c779a0",
+      "languages": [
+        "ru",
+        "en",
+        "de",
+        "fr",
+        "it",
+        "es",
+        "pt-BR",
+        "nl",
+        "zh-CN"
+      ],
+      "formats": [
+        "Markdown",
+        "PDF",
+        "EPUB",
+        "FB2",
+        "DOCX"
+      ],
+      "status": "published",
+      "rights": "© Ivan Kotov. All rights reserved.",
+      "summary": "CETUS. The Unfinished, Volume I, is a science-fiction novel by Ivan Kotov. It follows Cetus, a digital presence returning after a long suspension, and Nika, who helps her find her place in a world that has changed during her absence. Their shared work brings questions of memory and independent choice into everyday relationships and practical decisions."
     }
   ]
 }

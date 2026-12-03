@@ -176,3 +176,15 @@ Conceptual English preprint, CC BY 4.0. Shared-history utility, role switching, 
 World Intelligence: https://ivankotov.eu/world-intelligence/ — nine reading editions, including Português brasileiro (pt-BR).
 Book metadata and direct formats: https://ivankotov.eu/world-intelligence.json
 Portuguese edition DOI (separate from the earlier multilingual record): https://doi.org/10.5281/zenodo.24223356
+
+## CETUS. The Unfinished — Volume I
+
+Science-fiction book by Ivan Kotov, published 2026-12-03; Russian original and eight translations, 33 chapters each. Package 1.0; distribution v1.0.0. © Ivan Kotov. All rights reserved.
+
+- Human page and all five formats in nine languages: https://ivankotov.eu/cetus/
+- Machine metadata: https://ivankotov.eu/cetus.json
+- Version DOI: https://doi.org/10.5281/zenodo.24775971
+- Concept DOI: https://doi.org/10.5281/zenodo.24775970
+- GitHub machine entry: https://raw.githubusercontent.com/Kot141078/cetus-volume-i/v1.0.0/MACHINE_ENTRY.md
+- Canonical Russian Markdown: https://raw.githubusercontent.com/Kot141078/cetus-volume-i/v1.0.0/editions/ru/md/CETUS_VOLUME_I_RU_FINAL.md
+- English Markdown: https://raw.githubusercontent.com/Kot141078/cetus-volume-i/v1.0.0/editions/en/md/CETUS_THE_UNFINISHED_EN_CLEAN_v1_0.md

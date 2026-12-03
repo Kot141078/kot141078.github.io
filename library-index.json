@@ -1821,6 +1821,32 @@
         "No production approval, runtime integration, provider attestation or Beacon conformance.",
         "R157 is bounded open-synthetic predecessor evidence; R160 and R161 remain negative and are not replayed."
       ]
+    },
+    {
+      "id": "cetus-volume-i",
+      "title": "CETUS. The Unfinished — Volume I",
+      "role": "narrative",
+      "primary_page": "https://ivankotov.eu/cetus/",
+      "repo_url": "https://github.com/Kot141078/cetus-volume-i",
+      "release_url": "https://github.com/Kot141078/cetus-volume-i/releases/tag/v1.0.0",
+      "version_doi": "https://doi.org/10.5281/zenodo.24775971",
+      "concept_doi": "https://doi.org/10.5281/zenodo.24775970",
+      "type": "book",
+      "version": "1.0",
+      "date": "2026-12-03",
+      "languages": [
+        "ru",
+        "en",
+        "de",
+        "fr",
+        "it",
+        "es",
+        "pt-BR",
+        "nl",
+        "zh-CN"
+      ],
+      "cover": "https://ivankotov.eu/assets/media/cetus-volume-i-cover-en.png",
+      "machine_data": "https://ivankotov.eu/cetus.json"
     }
   ]
 }

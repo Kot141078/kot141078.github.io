@@ -17,6 +17,7 @@ PAGE_SOURCES = {
     "https://ivankotov.eu/": "index.html",
     "https://ivankotov.eu/world-intelligence/": "world-intelligence/index.html",
     "https://ivankotov.eu/publications/": "publications/index.html",
+    "https://ivankotov.eu/cetus/": "cetus/index.html",
 }
 SITEMAP_NS = "{http://www.sitemaps.org/schemas/sitemap/0.9}"
 

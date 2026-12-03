@@ -21,6 +21,7 @@ INITIAL = b"""<?xml version="1.0" encoding="UTF-8"?>
   </url>
   <url><loc>https://ivankotov.eu/world-intelligence/</loc><lastmod>2000-01-02</lastmod></url>
   <url><loc>https://ivankotov.eu/publications/</loc><lastmod>2000-01-03</lastmod></url>
+  <url><loc>https://ivankotov.eu/cetus/</loc><lastmod>2000-01-04</lastmod></url>
 </urlset>
 """.replace(b"\n", b"\r\n")
 
@@ -31,6 +32,7 @@ EXPECTED = (
     INITIAL.replace(b"2000-01-01", INITIAL_DATE.encode("ascii"))
     .replace(b"2000-01-02", WI_DATE.encode("ascii"))
     .replace(b"2000-01-03", PUBLICATIONS_DATE.encode("ascii"))
+    .replace(b"2000-01-04", INITIAL_DATE.encode("ascii"))
 )
 
 

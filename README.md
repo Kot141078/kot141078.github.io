@@ -206,3 +206,17 @@ Publication, source and PDF metadata are linked through the existing Publication
 Machine sources were updated in `works-index.json`, `canonical-map.json` and `content/machine/semantic-bridges.json`; generated projections are maintained by `tools/build_machine_layer.py`. Run `python tools/run_machine_readability_gate.py` before publishing changes.
 
 <!-- CI-V1-0-0:END -->
+
+## CETUS. The Unfinished — Volume I
+
+Science-fiction book by Ivan Kotov, published 2026-12-03; Russian original and eight translations, 33 chapters each. Package 1.0; distribution v1.0.0. © Ivan Kotov. All rights reserved.
+
+- Human page and all five formats in nine languages: https://ivankotov.eu/cetus/
+- Machine metadata: https://ivankotov.eu/cetus.json
+- Version DOI: https://doi.org/10.5281/zenodo.24775971
+- Concept DOI: https://doi.org/10.5281/zenodo.24775970
+- GitHub machine entry: https://raw.githubusercontent.com/Kot141078/cetus-volume-i/v1.0.0/MACHINE_ENTRY.md
+- Canonical Russian Markdown: https://raw.githubusercontent.com/Kot141078/cetus-volume-i/v1.0.0/editions/ru/md/CETUS_VOLUME_I_RU_FINAL.md
+- English Markdown: https://raw.githubusercontent.com/Kot141078/cetus-volume-i/v1.0.0/editions/en/md/CETUS_THE_UNFINISHED_EN_CLEAN_v1_0.md
+
+Edit the CETUS sources and `works-index.json`, then run `python tools/build_machine_layer.py`. Commit changed HTML before running `python tools/run_machine_readability_gate.py` so sitemap dates use full Git history. Review and commit expected generated changes, then repeat the full gate and require a clean tree before pushing.

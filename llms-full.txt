@@ -263,3 +263,15 @@ CI separates verified-interval union duration, evidence-supported pauses, unexpl
 Published ZIP: CI_CONTINUITY_INSTRUMENT_V1_0_0_ACADEMIC_EN_PACKAGE_20261025.zip; 1,097,821 bytes; SHA-256 0e97eb3b8b54b091a35c2a0cc0d702efa9f781e10d1ac0773d42796e1047a659.
 
 <!-- CI-V1-0-0:END -->
+
+## CETUS. The Unfinished — Volume I
+
+Science-fiction book by Ivan Kotov, published 2026-12-03; Russian original and eight translations, 33 chapters each. Package 1.0; distribution v1.0.0. © Ivan Kotov. All rights reserved.
+
+- Human page and all five formats in nine languages: https://ivankotov.eu/cetus/
+- Machine metadata: https://ivankotov.eu/cetus.json
+- Version DOI: https://doi.org/10.5281/zenodo.24775971
+- Concept DOI: https://doi.org/10.5281/zenodo.24775970
+- GitHub machine entry: https://raw.githubusercontent.com/Kot141078/cetus-volume-i/v1.0.0/MACHINE_ENTRY.md
+- Canonical Russian Markdown: https://raw.githubusercontent.com/Kot141078/cetus-volume-i/v1.0.0/editions/ru/md/CETUS_VOLUME_I_RU_FINAL.md
+- English Markdown: https://raw.githubusercontent.com/Kot141078/cetus-volume-i/v1.0.0/editions/en/md/CETUS_THE_UNFINISHED_EN_CLEAN_v1_0.md
