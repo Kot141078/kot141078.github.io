@@ -175,6 +175,16 @@
   }
 }
 
+@media (max-width: 380px) {
+  .cetus-page .cetus-edition-heading {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .cetus-page .cetus-edition-cover {
+    width: 120px;
+  }
+}
+
 /*
  * Typography hardening for technical cards.
  * Keeps the original site stylesheet intact in styles-base.css and adds
