@@ -14,10 +14,10 @@
   "claim_boundary": "Listing, normalization, or JSON-LD typing does not elevate scientific, technical, legal, empirical, continuity, entity, consciousness, personhood, safety, certification, or deployment claims.",
   "source": {
     "url": "https://ivankotov.eu/works-index.json",
-    "sha256": "fb50ab578c9a8cec174d164d9b0891d192b6d427044812dd9d8c4d7d0eb144a4",
-    "record_count": 61
+    "sha256": "2be34c49b420a7b0ecbb4620bea62366e9f90b23172d959088b6b0b0c3e94913",
+    "record_count": 62
   },
-  "work_count": 61,
+  "work_count": 62,
   "works": [
     {
       "id": "boundary-preserving-ai-composition-v0-4",
@@ -4096,6 +4096,79 @@
         ]
       },
       "legacy_source_pointer": "/works-index.json#/works/60"
+    },
+    {
+      "id": "cetus-volume-i",
+      "@id": "https://ivankotov.eu/id/work/cetus-volume-i",
+      "schema_org_type": "Book",
+      "source_type": "book",
+      "title": "CETUS. The Unfinished — Volume I",
+      "alternative_title": null,
+      "role": "narrative",
+      "summary": "CETUS. The Unfinished, Volume I, is a science-fiction novel by Ivan Kotov. It follows Cetus, a digital presence returning after a long suspension, and Nika, who helps her find her place in a world that has changed during her absence. Their shared work brings questions of memory and independent choice into everyday relationships and practical decisions.",
+      "primary_url": "https://ivankotov.eu/cetus/",
+      "version": "1.0",
+      "date": "2026-12-03",
+      "status": "published",
+      "languages": [
+        "ru",
+        "en",
+        "de",
+        "fr",
+        "it",
+        "es",
+        "pt-BR",
+        "nl",
+        "zh-CN"
+      ],
+      "source_language_labels": [],
+      "identifiers": {
+        "published_doi": "https://doi.org/10.5281/zenodo.24775971",
+        "doi_role": "version",
+        "version_doi": "https://doi.org/10.5281/zenodo.24775971",
+        "concept_doi": "https://doi.org/10.5281/zenodo.24775970",
+        "other": []
+      },
+      "source": {
+        "repository_url": "https://github.com/Kot141078/cetus-volume-i",
+        "repository_detail_url": "https://github.com/Kot141078/cetus-volume-i",
+        "repository_path": null,
+        "release_url": "https://github.com/Kot141078/cetus-volume-i/releases/tag/v1.0.0",
+        "release_tag": "v1.0.0",
+        "commit": "cf3e0bc35f19c22499781e94bf0f760821c779a0"
+      },
+      "licenses": {
+        "overall": null,
+        "software": null,
+        "documentation": null,
+        "machine_metadata": null,
+        "rights": "© Ivan Kotov. All rights reserved."
+      },
+      "integrity": {
+        "sha256": null,
+        "archive_sha256": null,
+        "manifest_url": null,
+        "checksums_url": null
+      },
+      "claim_boundary": {
+        "non_claims": [],
+        "source_field": null,
+        "rule": "Publication, DOI, repository presence, checksum, or internal review does not by itself establish implementation, reproduction, validation, safety, entity status, consciousness, personhood, or deployment authorization."
+      },
+      "metadata_completeness": {
+        "known": [
+          "version",
+          "date",
+          "version_doi",
+          "languages",
+          "license",
+          "repository"
+        ],
+        "unknown": [
+          "claim_boundary"
+        ]
+      },
+      "legacy_source_pointer": "/works-index.json#/works/61"
     }
   ]
 }

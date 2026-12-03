@@ -4,7 +4,7 @@
   "@id": "https://ivankotov.eu/scientific-corpus.jsonld",
   "url": "https://ivankotov.eu/scientific-corpus-index.json",
   "name": "Ivan Kotov public authored corpus — normalized machine index",
-  "numberOfItems": 61,
+  "numberOfItems": 62,
   "itemListOrder": "https://schema.org/ItemListOrderAscending",
   "itemListElement": [
     {
@@ -1178,6 +1178,37 @@
         "identifier": [
           "https://doi.org/10.5281/zenodo.24339191",
           "https://doi.org/10.5281/zenodo.24265162"
+        ]
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 62,
+      "item": {
+        "@type": "Book",
+        "@id": "https://ivankotov.eu/id/work/cetus-volume-i",
+        "name": "CETUS. The Unfinished — Volume I",
+        "url": "https://ivankotov.eu/cetus/",
+        "creator": {
+          "@id": "https://ivankotov.eu/about/#person"
+        },
+        "version": "1.0",
+        "datePublished": "2026-12-03",
+        "description": "CETUS. The Unfinished, Volume I, is a science-fiction novel by Ivan Kotov. It follows Cetus, a digital presence returning after a long suspension, and Nika, who helps her find her place in a world that has changed during her absence. Their shared work brings questions of memory and independent choice into everyday relationships and practical decisions.",
+        "inLanguage": [
+          "ru",
+          "en",
+          "de",
+          "fr",
+          "it",
+          "es",
+          "pt-BR",
+          "nl",
+          "zh-CN"
+        ],
+        "identifier": [
+          "https://doi.org/10.5281/zenodo.24775971",
+          "https://doi.org/10.5281/zenodo.24775970"
         ]
       }
     }
