@@ -22,4 +22,4 @@ Use the documented release timestamp for a book released as a batch. All 24 Engl
 
 ## YouTube ownership
 
-When the publisher has approved a public mailbox for this purpose, add it as `owner_email` to the public JSON and regenerate the XML. YouTube Studio sends its ownership code to the feed email address. The pilot omits this field pending an approved public mailbox. [YouTube RSS connection](https://support.google.com/youtube/answer/13973017)
+When the publisher has approved a public mailbox for this purpose, add it as `owner_email` to the public JSON and regenerate the XML. YouTube Studio sends its ownership code to the feed email address. The English World Intelligence feed publishes the approved public owner email. [YouTube RSS connection](https://support.google.com/youtube/answer/13973017)
