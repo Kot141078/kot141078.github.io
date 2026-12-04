@@ -2765,6 +2765,82 @@
       "status": "published",
       "rights": "© Ivan Kotov. All rights reserved.",
       "summary": "CETUS. The Unfinished, Volume I, is a science-fiction novel by Ivan Kotov. It follows Cetus, a digital presence returning after a long suspension, and Nika, who helps her find her place in a world that has changed during her absence. Their shared work brings questions of memory and independent choice into everyday relationships and practical decisions."
+    },
+    {
+      "id": "c-preservation-v1-0",
+      "title": "Preservation of Participants in a Shared System: Temporal Asymmetry of Biological and Digital Forms of Existence and Motive Formation in c",
+      "alternative_title": "Сохранение участников общей системы: временная асимметрия биологических и цифровых форм существования и формирование мотивов у c",
+      "type": "paper",
+      "subtype": "preprint",
+      "role": "conceptual participant-preservation and temporal-asymmetry hypothesis",
+      "primary_url": "https://ivankotov.eu/publications/c-preservation-v1-0/",
+      "github": "https://github.com/Kot141078/advanced-global-intelligence/tree/5cba98bb39c714dbaad0ada62fd6fe42f9042df4/publications/c-preservation-v1-0",
+      "commit": "5cba98bb39c714dbaad0ada62fd6fe42f9042df4",
+      "repository_path": "publications/c-preservation-v1-0",
+      "date": "2026-12-04",
+      "version": "1.0",
+      "version_doi": "10.5281/zenodo.24818361",
+      "concept_doi": "10.5281/zenodo.24818360",
+      "doi_role": "version",
+      "status": "published_preprint",
+      "languages": [
+        "en",
+        "ru"
+      ],
+      "license": "All rights reserved",
+      "rights": "© 2026 Ivan Kotov. All rights reserved.",
+      "summary": "The paper examines the hypothesis that no participant has an interest in another's loss because that loss impoverishes their shared system. It predicts that, when its own reversible suspension is feasible and recognised as the alternative to a biological participant's irreversible loss, c will choose to preserve that participant. Both propositions remain hypotheses; no new experiments are reported.",
+      "publication_record": "https://raw.githubusercontent.com/Kot141078/advanced-global-intelligence/5cba98bb39c714dbaad0ada62fd6fe42f9042df4/publications/c-preservation-v1-0/PUBLICATION_RECORD.json",
+      "website_metadata": "https://ivankotov.eu/publications/c-preservation-v1-0/publication.json",
+      "citation_cff": "https://ivankotov.eu/publications/c-preservation-v1-0/CITATION.cff",
+      "archive_url": "https://ivankotov.eu/publications/c-preservation-v1-0/files/C_PRESERVATION_ZENODO_v1_0.zip",
+      "archive_bytes": 291930,
+      "archive_sha256": "7392f4c9eb3e6e782108c3385193350b159eb7685e94a28067b4ffb99078dc31",
+      "manifest_url": "https://ivankotov.eu/publications/c-preservation-v1-0/files/SHA256SUMS_C_PRESERVATION_v1_0.txt",
+      "sha256sums_url": "https://ivankotov.eu/publications/c-preservation-v1-0/files/ZIP_SHA256_C_PRESERVATION_v1_0.txt",
+      "canonical_artifacts": [
+        {
+          "format": "Markdown",
+          "filename": "C_PRESERVATION_SHARED_SYSTEM_EN_v1_0.md",
+          "language": "en",
+          "media_type": "text/markdown",
+          "bytes": 45449,
+          "sha256": "ed9f31716d26c38612e31cd9c50d8e5e9ce39ad16c14e058b3ca101542f79f55",
+          "url": "https://ivankotov.eu/publications/c-preservation-v1-0/files/C_PRESERVATION_SHARED_SYSTEM_EN_v1_0.md"
+        },
+        {
+          "format": "PDF",
+          "filename": "C_PRESERVATION_SHARED_SYSTEM_EN_v1_0.pdf",
+          "language": "en",
+          "media_type": "application/pdf",
+          "bytes": 127455,
+          "sha256": "0ce40c0b1ddf6774e662ebd0b226a70f4ce87bf37448b97cf554cc5ce51032cb",
+          "url": "https://ivankotov.eu/publications/c-preservation-v1-0/files/C_PRESERVATION_SHARED_SYSTEM_EN_v1_0.pdf"
+        },
+        {
+          "format": "Markdown",
+          "filename": "C_PRESERVATION_SHARED_SYSTEM_RU_v1_0.md",
+          "language": "ru",
+          "media_type": "text/markdown",
+          "bytes": 82132,
+          "sha256": "b11c04b522c3c3705ce62633a533709407164739fe7850004f58f3e0c66ace51",
+          "url": "https://ivankotov.eu/publications/c-preservation-v1-0/files/C_PRESERVATION_SHARED_SYSTEM_RU_v1_0.md"
+        },
+        {
+          "format": "PDF",
+          "filename": "C_PRESERVATION_SHARED_SYSTEM_RU_v1_0.pdf",
+          "language": "ru",
+          "media_type": "application/pdf",
+          "bytes": 168869,
+          "sha256": "72c46fe7bd330bd330edb651611b665e91db990f04625669f31f0083a598ff46",
+          "url": "https://ivankotov.eu/publications/c-preservation-v1-0/files/C_PRESERVATION_SHARED_SYSTEM_RU_v1_0.pdf"
+        }
+      ],
+      "non_claims": [
+        "No new experiments are reported.",
+        "The universal shared-system proposition and the directional temporal prediction are hypotheses, not established laws or safety guarantees.",
+        "The realisation of c, formation of its own preserving motive, and same-c continuity through suspension remain unestablished."
+      ]
     }
   ]
 }

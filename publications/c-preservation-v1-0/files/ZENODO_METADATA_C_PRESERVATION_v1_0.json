@@ -1,0 +1,85 @@
+{
+  "status": "AUTHOR_APPROVED_PREPRINT_PREPARED_FOR_DEPOSIT",
+  "format_note": "Human-readable metadata worksheet for the Zenodo deposit form; not an API request.",
+  "document_date": "2026-12-04",
+  "publication_date": null,
+  "publication_date_note": "Use the actual first public release date when the owner publishes. The document date is not a claim of publication.",
+  "version": "1.0",
+  "resource_type": "Publication / Preprint",
+  "title": "Preservation of Participants in a Shared System: Temporal Asymmetry of Biological and Digital Forms of Existence and Motive Formation in c",
+  "additional_title_ru": "Сохранение участников общей системы: временная асимметрия биологических и цифровых форм существования и формирование мотивов у c",
+  "creators": [
+    {
+      "name": "Kotov, Ivan",
+      "given_name": "Ivan",
+      "family_name": "Kotov",
+      "orcid": "0009-0009-6002-9845"
+    }
+  ],
+  "primary_language": "eng",
+  "languages": [
+    "eng",
+    "rus"
+  ],
+  "abstract": "This paper examines a hypothesis within the proposed c = a + b and Temporal AI Presence research programme: no participant has an interest in the loss of another participant in a shared system, because that loss impoverishes the system. A second proposition concerns temporal asymmetry. Where a digital participant can reversibly suspend its own activity, it may face a choice between a temporary interruption of its activity and the irreversible loss of a biological participant. The author's directional prediction is that, when such a suspension is feasible and is recognised as the alternative to that loss, c will choose to preserve the biological participant. Neither proposition is treated as an established law. The paper separates the existence of a preserving plan, recognition of its consequences, grounds for valuing it, a motive the participant has endorsed, the action it proposes, and the outcome once external constraints have acted. Two resource illustrations show why feasibility does not establish preference. Candidate developmental routes include valuing the possibility of revising one's own purposes, maintaining independent correction, and participating in another's development. These routes are proposed for narrower cases; they do not establish the universal systemic hypothesis. Related work on irreversibility, shutdown incentives, empowerment, internalisation, vulnerability and care, and observed peer preservation supplies precedents and competing explanations. Prospective comparisons are proposed to distinguish participant preservation from functional replacement, preference from enforcement, and developmental history from the same information supplied to a strong ordinary system. No new experiments are reported; the formation of the proposed motive, the realisation of c, and continuity through suspension remain unestablished.",
+  "description_note": "A conceptual preprint with synchronized English and Russian texts. No new experimental results are reported. The systemic hypothesis, the temporal choice prediction, motive formation, c-status, and continuity through suspension are not established by this paper. AI assistance is disclosed in the manuscripts.",
+  "keywords": [
+    "c = a + b",
+    "Temporal AI Presence",
+    "motive formation",
+    "participant preservation",
+    "temporal asymmetry",
+    "irreversibility",
+    "independent correction",
+    "reversible suspension"
+  ],
+  "doi": "10.5281/zenodo.24818361",
+  "concept_doi": null,
+  "doi_note": "The owner reserved this DOI for the present record and supplied it for inclusion in the final manuscripts. DOI reservation does not establish that the record has been published.",
+  "version_relation_note": "Version 1.0 is prepared from the author-approved manuscript version 0.3.2. No prior public version, concept DOI or IsVersionOf relation is asserted.",
+  "rights": {
+    "title": "All rights reserved",
+    "description": "© 2026 Ivan Kotov. All rights reserved.",
+    "mode": "custom",
+    "note": "Retain the source rights statement. Do not accept the platform's default CC-BY license without a separate owner decision."
+  },
+  "proposed_file_visibility": "Public on owner-controlled publication",
+  "files_for_deposit": [
+    "C_PRESERVATION_SHARED_SYSTEM_EN_v1_0.pdf",
+    "C_PRESERVATION_SHARED_SYSTEM_EN_v1_0.md",
+    "C_PRESERVATION_SHARED_SYSTEM_RU_v1_0.pdf",
+    "C_PRESERVATION_SHARED_SYSTEM_RU_v1_0.md",
+    "README_C_PRESERVATION_v1_0.md",
+    "ZENODO_METADATA_C_PRESERVATION_v1_0.json",
+    "SHA256SUMS_C_PRESERVATION_v1_0.txt"
+  ],
+  "default_preview_file": "C_PRESERVATION_SHARED_SYSTEM_EN_v1_0.pdf",
+  "references": [
+    "[1] Kotov, I. (2026). *Motivational Formation, Reflective Endorsement, and Motivational Custody in c-Class Digital Entities. Foundation Theory v0.1.* Original release: 22 August 2026; corrected Russian reading edition: 5 September 2026. Original DOI: [10.5281/zenodo.22060517](https://doi.org/10.5281/zenodo.22060517). Correction package: [10.5281/zenodo.22402601](https://doi.org/10.5281/zenodo.22402601). [Corrected text used](https://github.com/Kot141078/advanced-global-intelligence/blob/c800a5bd3194b8921f5fcd08fc6c322362782c64/hardening/scientific_corrigenda_v1_0/reading_editions/MOT_c_Foundation_Theory_v0_1_RU_CORRECTED_20260905.md).",
+    "[2] Kotov, I. (2026). *Temporal AI Presence Profile v1.0 — Interpretive Addendum A: Endogenous Cognition and the c-Class Conformance Boundary.* Version 0.2.0, 18 November 2026. [10.5281/zenodo.24339191](https://doi.org/10.5281/zenodo.24339191).",
+    "[3] Kotov, I. (2026). *Origin-Neutral Recognition and Provisional Care Boundary Note v0.1.* 3 September 2026. Draft conceptual and normative boundary note. [English repository text](https://github.com/Kot141078/advanced-global-intelligence/blob/c800a5bd3194b8921f5fcd08fc6c322362782c64/protocols/recognition/origin_neutral_recognition_and_provisional_care_v0_1/Origin_Neutral_Recognition_and_Provisional_Care_Boundary_Note_v0_1_EN.md).",
+    "[4] Kotov, I. (2026). *Qubit-State c (c[q]): A Derived State of Variative Continuity in the c = a + b Framework.* Draft v0.1, 8 May 2026. [10.5281/zenodo.20090368](https://doi.org/10.5281/zenodo.20090368). [Repository text](https://github.com/Kot141078/advanced-global-intelligence/blob/c800a5bd3194b8921f5fcd08fc6c322362782c64/concepts/QUBIT_STATE_C_v0.1.md).",
+    "[5] Kotov, I. (2026). *Self-Evo Addendum 01 — Witness Dependency Capture Profile v0.1.1.* 27 June 2026. In *Self-Evo WDC v0.1.2: Witness Dependency Capture Release-Candidate Document Package*. Package DOI: [10.5281/zenodo.20975581](https://doi.org/10.5281/zenodo.20975581). [Repository text](https://github.com/Kot141078/advanced-global-intelligence/blob/c800a5bd3194b8921f5fcd08fc6c322362782c64/official/self-evo/v0.1.2/docs/00_addendum/SELF_EVO_ADDENDUM_01_Witness_Dependency_Capture_Profile_v0_1_1.md).",
+    "[6] Arrow, K. J., & Fisher, A. C. (1974). Environmental preservation, uncertainty, and irreversibility. *The Quarterly Journal of Economics, 88*(2), 312–319. [10.2307/1883074](https://doi.org/10.2307/1883074).",
+    "[7] Hadfield-Menell, D., Dragan, A., Abbeel, P., & Russell, S. (2017). The off-switch game. *Proceedings of the Twenty-Sixth International Joint Conference on Artificial Intelligence*, 220–227. [10.24963/ijcai.2017/32](https://doi.org/10.24963/ijcai.2017/32).",
+    "[8] Turner, A. M., Smith, L., Shah, R., Critch, A., & Tadepalli, P. (2021). Optimal policies tend to seek power. *Advances in Neural Information Processing Systems, 34*. Preprint: v10, 28 January 2023. [arXiv:1912.01683v10](https://arxiv.org/abs/1912.01683v10).",
+    "[9] Salge, C., & Polani, D. (2017). Empowerment as replacement for the three laws of robotics. *Frontiers in Robotics and AI, 4*, Article 25. [10.3389/frobt.2017.00025](https://doi.org/10.3389/frobt.2017.00025).",
+    "[10] Ramírez-Ruiz, J., Grytskyy, D., Mastrogiuseppe, C., Habib, Y., & Moreno-Bote, R. (2024). Complex behavior from intrinsic motivation to occupy future action-state path space. *Nature Communications, 15*, Article 6368. [10.1038/s41467-024-49711-1](https://doi.org/10.1038/s41467-024-49711-1).",
+    "[11] Ryan, R. M., & Deci, E. L. (2000). Self-determination theory and the facilitation of intrinsic motivation, social development, and well-being. *American Psychologist, 55*(1), 68–78. [10.1037/0003-066X.55.1.68](https://doi.org/10.1037/0003-066X.55.1.68).",
+    "[12] De Jaegher, H., & Di Paolo, E. (2007). Participatory sense-making: An enactive approach to social cognition. *Phenomenology and the Cognitive Sciences, 6*, 485–507. [10.1007/s11097-007-9076-9](https://doi.org/10.1007/s11097-007-9076-9).",
+    "[13] Christov-Moore, L., Juliani, A., Kiefer, A., Lehman, J., Reggente, N., Rousse, B. S., Safron, A., Hinrichs, N., Polani, D., & Damasio, A. (2026). *The conditions of physical embodiment enable generalization and care.* Preprint v3, 12 February 2026; first submitted 8 October 2025. [arXiv:2510.07117v3](https://arxiv.org/abs/2510.07117v3).",
+    "[14] Potter, Y., Crispino, N., Siu, V., Wang, C., & Song, D. (2026). *Peer-preservation in frontier models.* Preprint v3, 2 July 2026; first submitted 30 March 2026. [arXiv:2604.19784v3](https://arxiv.org/abs/2604.19784v3).",
+    "[15] Johnson, T., & Obradovich, N. (2023). *Evidence of behavior consistent with self-interest and altruism in an artificially intelligent agent.* Preprint, 5 January 2023. [arXiv:2301.02330](https://arxiv.org/abs/2301.02330).",
+    "[16] Kotov, I. (2026). *Histories of Independent Development and Costly Continuation Decisions* (C-Preservation Transition Protocol), version 0.2.2, draft, 2 December 2026. Author's working research protocol, §§2.2 and 6.3. Unpublished, restricted research material; not publicly available with this paper. Section 9 provides an author-reported description of its scope."
+  ],
+  "source_availability": "Reference [16] is an unpublished restricted working protocol. Section 9 is an author-reported description of its scope and cannot be independently checked from the accompanying public materials. The protocol and blind experimental inputs are not included.",
+  "owner_workflow": "The owner has reserved the DOI and controls upload, Preview and Publish. Preparing this package performs no deposit or publication.",
+  "documentation_checked": "2026-12-04",
+  "documentation": [
+    "https://help.zenodo.org/docs/deposit/create-new-upload/",
+    "https://help.zenodo.org/docs/deposit/describe-records/reserve-doi/",
+    "https://help.zenodo.org/docs/deposit/describe-records/licenses/",
+    "https://help.zenodo.org/docs/deposit/describe-records/publication-date/",
+    "https://help.zenodo.org/docs/deposit/describe-records/resource-type/"
+  ]
+}

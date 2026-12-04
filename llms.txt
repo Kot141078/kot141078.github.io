@@ -188,3 +188,13 @@ Science-fiction book by Ivan Kotov, published 2026-12-03; Russian original and e
 - GitHub machine entry: https://raw.githubusercontent.com/Kot141078/cetus-volume-i/v1.0.0/MACHINE_ENTRY.md
 - Canonical Russian Markdown: https://raw.githubusercontent.com/Kot141078/cetus-volume-i/v1.0.0/editions/ru/md/CETUS_VOLUME_I_RU_FINAL.md
 - English Markdown: https://raw.githubusercontent.com/Kot141078/cetus-volume-i/v1.0.0/editions/en/md/CETUS_THE_UNFINISHED_EN_CLEAN_v1_0.md
+
+## Preservation of Participants in a Shared System — v1.0
+
+- Human page: https://ivankotov.eu/publications/c-preservation-v1-0/
+- Website metadata: https://ivankotov.eu/publications/c-preservation-v1-0/publication.json
+- Published version DOI: https://doi.org/10.5281/zenodo.24818361; all versions: https://doi.org/10.5281/zenodo.24818360.
+- English and Russian PDF/Markdown: https://ivankotov.eu/publications/c-preservation-v1-0/#downloads
+- Original ZIP and SHA-256 manifests: https://ivankotov.eu/publications/c-preservation-v1-0/#package
+- Accepted GitHub package: https://github.com/Kot141078/advanced-global-intelligence/tree/5cba98bb39c714dbaad0ada62fd6fe42f9042df4/publications/c-preservation-v1-0
+- Conceptual preprint, 4 December 2026. All rights reserved. No new experiments; c, motive formation and same-c through suspension remain unestablished.

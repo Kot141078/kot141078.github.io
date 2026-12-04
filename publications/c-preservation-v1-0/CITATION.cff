@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "Please cite the published preprint specified in preferred-citation."
+title: "Preservation of Participants in a Shared System: Temporal Asymmetry of Biological and Digital Forms of Existence and Motive Formation in c"
+authors:
+  - family-names: Kotov
+    given-names: Ivan
+    orcid: https://orcid.org/0009-0009-6002-9845
+version: "1.0"
+date-released: "2026-12-04"
+doi: 10.5281/zenodo.24818361
+url: https://doi.org/10.5281/zenodo.24818361
+preferred-citation:
+  type: article
+  title: "Preservation of Participants in a Shared System: Temporal Asymmetry of Biological and Digital Forms of Existence and Motive Formation in c"
+  authors:
+    - family-names: Kotov
+      given-names: Ivan
+      orcid: https://orcid.org/0009-0009-6002-9845
+  year: 2026
+  date-released: "2026-12-04"
+  version: "1.0"
+  doi: 10.5281/zenodo.24818361
+  url: https://doi.org/10.5281/zenodo.24818361
+  publisher:
+    name: Zenodo
