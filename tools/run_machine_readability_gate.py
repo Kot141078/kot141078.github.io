@@ -62,6 +62,8 @@ def main() -> int:
         run([sys.executable, script])
 
     run([sys.executable, "-B", "tools/test_page_lastmod.py"])
+    run([sys.executable, "-B", "tools/build_audiobook_rss.py", "--check"])
+    run([sys.executable, "-B", "tools/test_audiobook_rss.py"])
 
     beacon_validation = [sys.executable, BEACON_VALIDATOR]
     if args.allow_beacon_mock:
@@ -93,7 +95,7 @@ def main() -> int:
     run(["git", "diff", "--check"])
     print(
         f"PASS full machine-readability gate "
-        f"({len(PYTHON_STEPS) + 1} Python steps, {len(SCHEMA_DOCUMENT_PAIRS)} schema contracts)",
+        f"({len(PYTHON_STEPS) + 3} Python steps, {len(SCHEMA_DOCUMENT_PAIRS)} schema contracts)",
         flush=True,
     )
     return 0
