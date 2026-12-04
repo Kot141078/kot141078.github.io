@@ -14,10 +14,10 @@
   "claim_boundary": "Listing, normalization, or JSON-LD typing does not elevate scientific, technical, legal, empirical, continuity, entity, consciousness, personhood, safety, certification, or deployment claims.",
   "source": {
     "url": "https://ivankotov.eu/works-index.json",
-    "sha256": "2be34c49b420a7b0ecbb4620bea62366e9f90b23172d959088b6b0b0c3e94913",
-    "record_count": 62
+    "sha256": "8a58e12e8189caf663c24c02956af9b3fc6b8c512793dbd86155ef3319dba983",
+    "record_count": 63
   },
-  "work_count": 62,
+  "work_count": 63,
   "works": [
     {
       "id": "boundary-preserving-ai-composition-v0-4",
@@ -4169,6 +4169,75 @@
         ]
       },
       "legacy_source_pointer": "/works-index.json#/works/61"
+    },
+    {
+      "id": "c-preservation-v1-0",
+      "@id": "https://ivankotov.eu/id/work/c-preservation-v1-0",
+      "schema_org_type": "ScholarlyArticle",
+      "source_type": "paper",
+      "title": "Preservation of Participants in a Shared System: Temporal Asymmetry of Biological and Digital Forms of Existence and Motive Formation in c",
+      "alternative_title": "Сохранение участников общей системы: временная асимметрия биологических и цифровых форм существования и формирование мотивов у c",
+      "role": "conceptual participant-preservation and temporal-asymmetry hypothesis",
+      "summary": "The paper examines the hypothesis that no participant has an interest in another's loss because that loss impoverishes their shared system. It predicts that, when its own reversible suspension is feasible and recognised as the alternative to a biological participant's irreversible loss, c will choose to preserve that participant. Both propositions remain hypotheses; no new experiments are reported.",
+      "primary_url": "https://ivankotov.eu/publications/c-preservation-v1-0/",
+      "version": "1.0",
+      "date": "2026-12-04",
+      "status": "published_preprint",
+      "languages": [
+        "en",
+        "ru"
+      ],
+      "source_language_labels": [],
+      "identifiers": {
+        "published_doi": "https://doi.org/10.5281/zenodo.24818361",
+        "doi_role": "version",
+        "version_doi": "https://doi.org/10.5281/zenodo.24818361",
+        "concept_doi": "https://doi.org/10.5281/zenodo.24818360",
+        "other": []
+      },
+      "source": {
+        "repository_url": "https://github.com/Kot141078/advanced-global-intelligence",
+        "repository_detail_url": "https://github.com/Kot141078/advanced-global-intelligence/tree/5cba98bb39c714dbaad0ada62fd6fe42f9042df4/publications/c-preservation-v1-0",
+        "repository_path": "publications/c-preservation-v1-0",
+        "release_url": null,
+        "release_tag": null,
+        "commit": "5cba98bb39c714dbaad0ada62fd6fe42f9042df4"
+      },
+      "licenses": {
+        "overall": "All rights reserved",
+        "software": null,
+        "documentation": null,
+        "machine_metadata": null,
+        "rights": "© 2026 Ivan Kotov. All rights reserved."
+      },
+      "integrity": {
+        "sha256": null,
+        "archive_sha256": "7392f4c9eb3e6e782108c3385193350b159eb7685e94a28067b4ffb99078dc31",
+        "manifest_url": "https://ivankotov.eu/publications/c-preservation-v1-0/files/SHA256SUMS_C_PRESERVATION_v1_0.txt",
+        "checksums_url": "https://ivankotov.eu/publications/c-preservation-v1-0/files/ZIP_SHA256_C_PRESERVATION_v1_0.txt"
+      },
+      "claim_boundary": {
+        "non_claims": [
+          "No new experiments are reported.",
+          "The universal shared-system proposition and the directional temporal prediction are hypotheses, not established laws or safety guarantees.",
+          "The realisation of c, formation of its own preserving motive, and same-c continuity through suspension remain unestablished."
+        ],
+        "source_field": "non_claims",
+        "rule": "Publication, DOI, repository presence, checksum, or internal review does not by itself establish implementation, reproduction, validation, safety, entity status, consciousness, personhood, or deployment authorization."
+      },
+      "metadata_completeness": {
+        "known": [
+          "version",
+          "date",
+          "version_doi",
+          "languages",
+          "license",
+          "repository",
+          "claim_boundary"
+        ],
+        "unknown": []
+      },
+      "legacy_source_pointer": "/works-index.json#/works/62"
     }
   ]
 }

@@ -460,7 +460,7 @@
   </url>
   <url>
     <loc>https://ivankotov.eu/publications/</loc>
-    <lastmod>2026-12-03T15:32:03+01:00</lastmod>
+    <lastmod>2026-12-04T11:23:54+01:00</lastmod>
   </url>
   <url>
     <loc>https://ivankotov.eu/publications/c-governed-cli-agent-mesh/</loc>
@@ -1466,6 +1466,10 @@
   <url>
     <loc>https://ivankotov.eu/cetus/</loc>
     <lastmod>2026-12-03T16:33:00+01:00</lastmod>
+  </url>
+  <url>
+    <loc>https://ivankotov.eu/publications/c-preservation-v1-0/</loc>
+    <lastmod>2026-12-04</lastmod>
   </url>
   <url>
     <loc>https://ivankotov.eu/publications/beacon-profile-v0-1/</loc>

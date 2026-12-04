@@ -4,7 +4,7 @@
   "@id": "https://ivankotov.eu/scientific-corpus.jsonld",
   "url": "https://ivankotov.eu/scientific-corpus-index.json",
   "name": "Ivan Kotov public authored corpus — normalized machine index",
-  "numberOfItems": 62,
+  "numberOfItems": 63,
   "itemListOrder": "https://schema.org/ItemListOrderAscending",
   "itemListElement": [
     {
@@ -1209,6 +1209,30 @@
         "identifier": [
           "https://doi.org/10.5281/zenodo.24775971",
           "https://doi.org/10.5281/zenodo.24775970"
+        ]
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 63,
+      "item": {
+        "@type": "ScholarlyArticle",
+        "@id": "https://ivankotov.eu/id/work/c-preservation-v1-0",
+        "name": "Preservation of Participants in a Shared System: Temporal Asymmetry of Biological and Digital Forms of Existence and Motive Formation in c",
+        "url": "https://ivankotov.eu/publications/c-preservation-v1-0/",
+        "creator": {
+          "@id": "https://ivankotov.eu/about/#person"
+        },
+        "version": "1.0",
+        "datePublished": "2026-12-04",
+        "description": "The paper examines the hypothesis that no participant has an interest in another's loss because that loss impoverishes their shared system. It predicts that, when its own reversible suspension is feasible and recognised as the alternative to a biological participant's irreversible loss, c will choose to preserve that participant. Both propositions remain hypotheses; no new experiments are reported.",
+        "inLanguage": [
+          "en",
+          "ru"
+        ],
+        "identifier": [
+          "https://doi.org/10.5281/zenodo.24818361",
+          "https://doi.org/10.5281/zenodo.24818360"
         ]
       }
     }
