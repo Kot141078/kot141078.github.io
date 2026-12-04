@@ -1,0 +1,25 @@
+# Audiobook RSS
+
+The World Intelligence English audiobook feed is at [ivankotov.eu/rss/world-intelligence/en-gb.xml](https://ivankotov.eu/rss/world-intelligence/en-gb.xml). GitHub Pages serves the committed XML from `main`.
+
+## Add an edition
+
+1. Add `content/audiobooks/<book-slug>/<language-tag-in-lowercase>.json` using [the English edition](world-intelligence/en-gb.json) as the example. Supply the published title, author, description, rights notice, language, book URL, square cover URL, release timestamp with its time zone and explicit-content flag. The file contains public metadata only.
+2. Add every track in listening order. Start `number` at zero and use contiguous integers. Supply the title, public HTTPS MP3 URL, exact `bytes` and measured `duration_seconds`. Use stable enclosure URLs whose anonymous HEAD and byte-range responses expose the correct length and `audio/mpeg`. The feed path is `rss/<book-slug>/<lowercase-language-tag>.xml`.
+3. Build and verify with Python 3.10 or later from the repository root.
+
+   ```sh
+   python tools/build_audiobook_rss.py
+   python tools/build_audiobook_rss.py --check
+   python -B tools/test_audiobook_rss.py
+   ```
+
+4. Commit the public JSON and generated XML together. Add a link to the edition's existing page. For pages managed by `tools/update_page_lastmod.py`, commit the page before running that command and commit the resulting sitemap update separately. Run `python tools/run_machine_readability_gate.py` and review the diff before merging.
+
+The feed uses a single season with episode numbers starting at one. The English prologue is episode 1 and the epilogue is episode 24. GUIDs are derived from the permanent book slug, feed language and track number. Keep those identifiers stable when correcting titles, audio URLs or metadata. The duration tag is rounded to the nearest second.
+
+Use the documented release timestamp for a book released as a batch. All 24 English tracks share the same timestamp from the official audio release. YouTube sorts RSS episodes by release date and may not resolve ties in reading order. After import, inspect the playlist from prologue to epilogue. The podcast details in Studio offer a default video order setting. [English audio release](https://github.com/Kot141078/world-intelligence/releases/tag/audiobook-en-v1.0.0) · [YouTube episode order](https://support.google.com/youtube/answer/13525207) · [Studio podcast details](https://support.google.com/youtube/answer/13973017)
+
+## YouTube ownership
+
+When the publisher has approved a public mailbox for this purpose, add it as `owner_email` to the public JSON and regenerate the XML. YouTube Studio sends its ownership code to the feed email address. The pilot omits this field pending an approved public mailbox. [YouTube RSS connection](https://support.google.com/youtube/answer/13973017)
