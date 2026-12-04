@@ -24,6 +24,10 @@ Synthetic digital voice generated using ElevenLabs under Ivan Kotov’s directio
     <itunes:category text="Arts">
       <itunes:category text="Books" />
     </itunes:category>
+    <itunes:owner>
+      <itunes:name>Ivan Kotov</itunes:name>
+      <itunes:email>ester.legal@proton.me</itunes:email>
+    </itunes:owner>
     <item>
       <title>Prologue. The Book I Needed</title>
       <guid isPermaLink="false">urn:uuid:8634d492-3f4e-5ac3-932b-c4abaeccba65</guid>
