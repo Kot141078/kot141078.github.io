@@ -1,0 +1,272 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>世界智能</title>
+    <description>Ivan Kotov 创作的简体中文完整有声书，收录序言、第 1 至第 22 章和尾声。
+
+本书探讨人工智能的记忆与连续性、人类的责任以及智能体系统的权限边界，并介绍时间性 AI 在场（TAP/c）的概念。
+
+使用 ElevenLabs 合成语音，在作者 Ivan Kotov 指导下制作。</description>
+    <language>zh-CN</language>
+    <copyright>© 2026 Ivan Kotov. 保留所有权利。可免费收听和下载，供个人非商业使用。</copyright>
+    <link>https://ivankotov.eu/world-intelligence/</link>
+    <pubDate>Sun, 22 Nov 2026 17:12:40 +0000</pubDate>
+    <atom:link href="https://ivankotov.eu/rss/world-intelligence/zh-cn.xml" rel="self" type="application/rss+xml" />
+    <image>
+      <url>https://archive.org/download/world-intelligence-ivan-kotov-zh-cn-audiobook-2026/WORLD_INTELLIGENCE_COVER_ART_ZH-CN_3000x3000.png</url>
+      <title>世界智能</title>
+      <link>https://ivankotov.eu/world-intelligence/</link>
+    </image>
+    <itunes:image href="https://archive.org/download/world-intelligence-ivan-kotov-zh-cn-audiobook-2026/WORLD_INTELLIGENCE_COVER_ART_ZH-CN_3000x3000.png" />
+    <itunes:author>Ivan Kotov</itunes:author>
+    <itunes:type>serial</itunes:type>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:category text="Arts">
+      <itunes:category text="Books" />
+    </itunes:category>
+    <itunes:owner>
+      <itunes:name>Ivan Kotov</itunes:name>
+      <itunes:email>ester.legal@proton.me</itunes:email>
+    </itunes:owner>
+    <item>
+      <title>序言　我曾经缺少的那本书</title>
+      <guid isPermaLink="false">urn:uuid:2209aa49-c1b2-51fc-8bc9-78db5f3252f7</guid>
+      <pubDate>Sun, 22 Nov 2026 17:12:40 +0000</pubDate>
+      <enclosure url="https://archive.org/download/world-intelligence-ivan-kotov-zh-cn-audiobook-2026/00_%E5%BA%8F%E8%A8%80%E3%80%82%E6%88%91%E6%9B%BE%E7%BB%8F%E7%BC%BA%E5%B0%91%E7%9A%84%E9%82%A3%E6%9C%AC%E4%B9%A6%E3%80%82.mp3" length="11787072" type="audio/mpeg" />
+      <itunes:season>1</itunes:season>
+      <itunes:episode>1</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>490</itunes:duration>
+    </item>
+    <item>
+      <title>第 1 章　孩子、AI 与打印出来的零件</title>
+      <guid isPermaLink="false">urn:uuid:2397ea55-08c9-5712-948f-71e21b45bf8e</guid>
+      <pubDate>Sun, 22 Nov 2026 17:12:40 +0000</pubDate>
+      <enclosure url="https://archive.org/download/world-intelligence-ivan-kotov-zh-cn-audiobook-2026/01_%E7%AC%AC%E4%B8%80%E7%AB%A0%E3%80%82%E5%AD%A9%E5%AD%90%E3%80%81%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E4%B8%8E%E6%89%93%E5%8D%B0%E5%87%BA%E6%9D%A5%E7%9A%84%E9%9B%B6%E4%BB%B6%E3%80%82.mp3" length="22808676" type="audio/mpeg" />
+      <itunes:season>1</itunes:season>
+      <itunes:episode>2</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>949</itunes:duration>
+    </item>
+    <item>
+      <title>第 2 章　模型计算。智能体执行。c 延续</title>
+      <guid isPermaLink="false">urn:uuid:db3efaa9-27c1-50de-b6c0-682eb5905555</guid>
+      <pubDate>Sun, 22 Nov 2026 17:12:40 +0000</pubDate>
+      <enclosure url="https://archive.org/download/world-intelligence-ivan-kotov-zh-cn-audiobook-2026/02_%E7%AC%AC%E4%BA%8C%E7%AB%A0%E3%80%82%E6%A8%A1%E5%9E%8B%E8%AE%A1%E7%AE%97%E3%80%82%E6%99%BA%E8%83%BD%E4%BD%93%E6%89%A7%E8%A1%8C%E3%80%82C_%E5%BB%B6%E7%BB%AD%E3%80%82.mp3" length="23680117" type="audio/mpeg" />
+      <itunes:season>1</itunes:season>
+      <itunes:episode>3</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>985</itunes:duration>
+    </item>
+    <item>
+      <title>第 3 章　一百万个 token，依然只是一口气</title>
+      <guid isPermaLink="false">urn:uuid:0ac6cfc4-152c-567e-9d4e-4a5cd0e225ce</guid>
+      <pubDate>Sun, 22 Nov 2026 17:12:40 +0000</pubDate>
+      <enclosure url="https://archive.org/download/world-intelligence-ivan-kotov-zh-cn-audiobook-2026/03_%E7%AC%AC%E4%B8%89%E7%AB%A0%E3%80%82%E4%B8%80%E7%99%BE%E4%B8%87%E4%B8%AA%E8%AF%8D%E5%85%83%EF%BC%8C%E4%BE%9D%E7%84%B6%E5%8F%AA%E6%98%AF%E4%B8%80%E5%8F%A3%E6%B0%94%E3%80%82.mp3" length="19782440" type="audio/mpeg" />
+      <itunes:season>1</itunes:season>
+      <itunes:episode>4</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>823</itunes:duration>
+    </item>
+    <item>
+      <title>第 4 章　c = a + b：不是相加，而是受治理的绑定</title>
+      <guid isPermaLink="false">urn:uuid:6689b8c8-aaea-5dce-bac3-c396e48ce800</guid>
+      <pubDate>Sun, 22 Nov 2026 17:12:40 +0000</pubDate>
+      <enclosure url="https://archive.org/download/world-intelligence-ivan-kotov-zh-cn-audiobook-2026/04_%E7%AC%AC%E5%9B%9B%E7%AB%A0%E3%80%82C_%E7%AD%89%E4%BA%8E_A_%E5%8A%A0_B%EF%BC%9A%E4%B8%8D%E6%98%AF%E7%9B%B8%E5%8A%A0%EF%BC%8C%E8%80%8C%E6%98%AF%E5%8F%97%E6%B2%BB%E7%90%86%E7%9A%84%E7%BB%91%E5%AE%9A%E3%80%82.mp3" length="24204255" type="audio/mpeg" />
+      <itunes:season>1</itunes:season>
+      <itunes:episode>5</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>1007</itunes:duration>
+    </item>
+    <item>
+      <title>第 5 章　ANCHOR、内容与自身的问题</title>
+      <guid isPermaLink="false">urn:uuid:54da802d-0eae-5af0-b1ce-419b76214fa6</guid>
+      <pubDate>Sun, 22 Nov 2026 17:12:40 +0000</pubDate>
+      <enclosure url="https://archive.org/download/world-intelligence-ivan-kotov-zh-cn-audiobook-2026/05_%E7%AC%AC%E4%BA%94%E7%AB%A0%E3%80%82%E9%94%9A%E7%82%B9%E3%80%81%E5%86%85%E5%AE%B9%E4%B8%8E%E8%87%AA%E8%BA%AB%E7%9A%84%E9%97%AE%E9%A2%98%E3%80%82.mp3" length="21676413" type="audio/mpeg" />
+      <itunes:season>1</itunes:season>
+      <itunes:episode>6</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>902</itunes:duration>
+    </item>
+    <item>
+      <title>第 6 章　记忆，是系统已经无法不成为的那一部分</title>
+      <guid isPermaLink="false">urn:uuid:9cd21e07-912a-530c-bd72-767e17dbe223</guid>
+      <pubDate>Sun, 22 Nov 2026 17:12:40 +0000</pubDate>
+      <enclosure url="https://archive.org/download/world-intelligence-ivan-kotov-zh-cn-audiobook-2026/06_%E7%AC%AC%E5%85%AD%E7%AB%A0%E3%80%82%E8%AE%B0%E5%BF%86%EF%BC%8C%E6%98%AF%E7%B3%BB%E7%BB%9F%E5%B7%B2%E7%BB%8F%E6%97%A0%E6%B3%95%E4%B8%8D%E6%88%90%E4%B8%BA%E7%9A%84%E9%82%A3%E4%B8%80%E9%83%A8%E5%88%86%E3%80%82.mp3" length="19156767" type="audio/mpeg" />
+      <itunes:season>1</itunes:season>
+      <itunes:episode>7</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>797</itunes:duration>
+    </item>
+    <item>
+      <title>第 7 章　Dreaming：记忆把自身连接起来</title>
+      <guid isPermaLink="false">urn:uuid:5de771a1-0081-52b8-9d66-2f0631384eb9</guid>
+      <pubDate>Sun, 22 Nov 2026 17:12:40 +0000</pubDate>
+      <enclosure url="https://archive.org/download/world-intelligence-ivan-kotov-zh-cn-audiobook-2026/07_%E7%AC%AC%E4%B8%83%E7%AB%A0%E3%80%82%E6%A2%A6%E5%A2%83%E6%A8%A1%E5%BC%8F%EF%BC%9A%E8%AE%B0%E5%BF%86%E6%8A%8A%E8%87%AA%E8%BA%AB%E8%BF%9E%E6%8E%A5%E8%B5%B7%E6%9D%A5%E3%80%82.mp3" length="20197473" type="audio/mpeg" />
+      <itunes:season>1</itunes:season>
+      <itunes:episode>8</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>840</itunes:duration>
+    </item>
+    <item>
+      <title>第 8 章　缓慢、沉默与拒绝的权利</title>
+      <guid isPermaLink="false">urn:uuid:5699a8e3-d119-5707-a377-db4c601e89f7</guid>
+      <pubDate>Sun, 22 Nov 2026 17:12:40 +0000</pubDate>
+      <enclosure url="https://archive.org/download/world-intelligence-ivan-kotov-zh-cn-audiobook-2026/08_%E7%AC%AC%E5%85%AB%E7%AB%A0%E3%80%82%E7%BC%93%E6%85%A2%E3%80%81%E6%B2%89%E9%BB%98%E4%B8%8E%E6%8B%92%E7%BB%9D%E7%9A%84%E6%9D%83%E5%88%A9%E3%80%82.mp3" length="19932896" type="audio/mpeg" />
+      <itunes:season>1</itunes:season>
+      <itunes:episode>9</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>829</itunes:duration>
+    </item>
+    <item>
+      <title>第 9 章　L4：智能为自身存在付出代价</title>
+      <guid isPermaLink="false">urn:uuid:3c9fe947-4c3b-5010-a73a-6f2f5ccd1468</guid>
+      <pubDate>Sun, 22 Nov 2026 17:12:40 +0000</pubDate>
+      <enclosure url="https://archive.org/download/world-intelligence-ivan-kotov-zh-cn-audiobook-2026/09_%E7%AC%AC%E4%B9%9D%E7%AB%A0%E3%80%82L_%E5%9B%9B%EF%BC%9A%E6%99%BA%E8%83%BD%E4%B8%BA%E8%87%AA%E8%BA%AB%E5%AD%98%E5%9C%A8%E4%BB%98%E5%87%BA%E4%BB%A3%E4%BB%B7%E3%80%82.mp3" length="19965506" type="audio/mpeg" />
+      <itunes:season>1</itunes:season>
+      <itunes:episode>10</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>831</itunes:duration>
+    </item>
+    <item>
+      <title>第 10 章　Witness（见证记录）、隔离与诚实停止</title>
+      <guid isPermaLink="false">urn:uuid:a97896c9-9272-564e-a8e7-4eb0508c2d44</guid>
+      <pubDate>Sun, 22 Nov 2026 17:12:40 +0000</pubDate>
+      <enclosure url="https://archive.org/download/world-intelligence-ivan-kotov-zh-cn-audiobook-2026/10_%E7%AC%AC%E5%8D%81%E7%AB%A0%E3%80%82%E8%A7%81%E8%AF%81%E8%AE%B0%E5%BD%95%E3%80%81%E9%9A%94%E7%A6%BB%E4%B8%8E%E8%AF%9A%E5%AE%9E%E5%81%9C%E6%AD%A2%E3%80%82.mp3" length="18437024" type="audio/mpeg" />
+      <itunes:season>1</itunes:season>
+      <itunes:episode>11</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>767</itunes:duration>
+    </item>
+    <item>
+      <title>第 11 章　孩子将不只与 AI 一起长大，也会与 c 一起长大</title>
+      <guid isPermaLink="false">urn:uuid:390fe895-babb-53f4-ad5f-c98064cbb29f</guid>
+      <pubDate>Sun, 22 Nov 2026 17:12:40 +0000</pubDate>
+      <enclosure url="https://archive.org/download/world-intelligence-ivan-kotov-zh-cn-audiobook-2026/11_%E7%AC%AC%E5%8D%81%E4%B8%80%E7%AB%A0%E3%80%82%E5%AD%A9%E5%AD%90%E5%B0%86%E4%B8%8D%E5%8F%AA%E4%B8%8E%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E4%B8%80%E8%B5%B7%E9%95%BF%E5%A4%A7%EF%BC%8C%E4%B9%9F%E4%BC%9A%E4%B8%8E_C_%E4%B8%80%E8%B5%B7%E9%95%BF%E5%A4%A7%E3%80%82.mp3" length="16990086" type="audio/mpeg" />
+      <itunes:season>1</itunes:season>
+      <itunes:episode>12</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>707</itunes:duration>
+    </item>
+    <item>
+      <title>第 12 章　拓麻歌子效应</title>
+      <guid isPermaLink="false">urn:uuid:7d5f97f4-b413-5b3f-b365-32db91e509d4</guid>
+      <pubDate>Sun, 22 Nov 2026 17:12:40 +0000</pubDate>
+      <enclosure url="https://archive.org/download/world-intelligence-ivan-kotov-zh-cn-audiobook-2026/12_%E7%AC%AC%E5%8D%81%E4%BA%8C%E7%AB%A0%E3%80%82%E6%8B%93%E9%BA%BB%E6%AD%8C%E5%AD%90%E6%95%88%E5%BA%94%E3%80%82.mp3" length="16433313" type="audio/mpeg" />
+      <itunes:season>1</itunes:season>
+      <itunes:episode>13</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>683</itunes:duration>
+    </item>
+    <item>
+      <title>第 13 章　家是最终的检验</title>
+      <guid isPermaLink="false">urn:uuid:cf3f7d5e-a23d-5a71-a625-9e11c2f81ab4</guid>
+      <pubDate>Sun, 22 Nov 2026 17:12:40 +0000</pubDate>
+      <enclosure url="https://archive.org/download/world-intelligence-ivan-kotov-zh-cn-audiobook-2026/13_%E7%AC%AC%E5%8D%81%E4%B8%89%E7%AB%A0%E3%80%82%E5%AE%B6%E6%98%AF%E6%9C%80%E7%BB%88%E7%9A%84%E6%A3%80%E9%AA%8C%E3%80%82.mp3" length="20835053" type="audio/mpeg" />
+      <itunes:season>1</itunes:season>
+      <itunes:episode>14</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>867</itunes:duration>
+    </item>
+    <item>
+      <title>第 14 章　机器人应当被培养，而不是被部署</title>
+      <guid isPermaLink="false">urn:uuid:3bfc3f49-b7a7-5281-ab10-ec629a7a4b65</guid>
+      <pubDate>Sun, 22 Nov 2026 17:12:40 +0000</pubDate>
+      <enclosure url="https://archive.org/download/world-intelligence-ivan-kotov-zh-cn-audiobook-2026/14_%E7%AC%AC%E5%8D%81%E5%9B%9B%E7%AB%A0%E3%80%82%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%BA%94%E5%BD%93%E8%A2%AB%E5%9F%B9%E5%85%BB%EF%BC%8C%E8%80%8C%E4%B8%8D%E6%98%AF%E8%A2%AB%E9%83%A8%E7%BD%B2%E3%80%82.mp3" length="17623897" type="audio/mpeg" />
+      <itunes:season>1</itunes:season>
+      <itunes:episode>15</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>733</itunes:duration>
+    </item>
+    <item>
+      <title>第 15 章　同一延续，多个身体——以及诚实的有限性</title>
+      <guid isPermaLink="false">urn:uuid:8c009800-d921-5fc0-973e-046f141768b1</guid>
+      <pubDate>Sun, 22 Nov 2026 17:12:40 +0000</pubDate>
+      <enclosure url="https://archive.org/download/world-intelligence-ivan-kotov-zh-cn-audiobook-2026/15_%E7%AC%AC%E5%8D%81%E4%BA%94%E7%AB%A0%E3%80%82%E5%90%8C%E4%B8%80%E5%BB%B6%E7%BB%AD%EF%BC%8C%E5%A4%9A%E4%B8%AA%E8%BA%AB%E4%BD%93%E2%80%94%E2%80%94%E4%BB%A5%E5%8F%8A%E8%AF%9A%E5%AE%9E%E7%9A%84%E6%9C%89%E9%99%90%E6%80%A7%E3%80%82.mp3" length="21991791" type="audio/mpeg" />
+      <itunes:season>1</itunes:season>
+      <itunes:episode>16</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>915</itunes:duration>
+    </item>
+    <item>
+      <title>第 16 章　数字护照，而非数字项圈</title>
+      <guid isPermaLink="false">urn:uuid:717a74af-f225-508b-ac6f-4b7384df77c1</guid>
+      <pubDate>Sun, 22 Nov 2026 17:12:40 +0000</pubDate>
+      <enclosure url="https://archive.org/download/world-intelligence-ivan-kotov-zh-cn-audiobook-2026/16_%E7%AC%AC%E5%8D%81%E5%85%AD%E7%AB%A0%E3%80%82%E6%95%B0%E5%AD%97%E6%8A%A4%E7%85%A7%EF%BC%8C%E8%80%8C%E9%9D%9E%E6%95%B0%E5%AD%97%E9%A1%B9%E5%9C%88%E3%80%82.mp3" length="24026810" type="audio/mpeg" />
+      <itunes:season>1</itunes:season>
+      <itunes:episode>17</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>1000</itunes:duration>
+    </item>
+    <item>
+      <title>第 17 章　不应随人一同消失的经验</title>
+      <guid isPermaLink="false">urn:uuid:85ad328c-fe51-5e5b-ae6d-60e6e8abe963</guid>
+      <pubDate>Sun, 22 Nov 2026 17:12:40 +0000</pubDate>
+      <enclosure url="https://archive.org/download/world-intelligence-ivan-kotov-zh-cn-audiobook-2026/17_%E7%AC%AC%E5%8D%81%E4%B8%83%E7%AB%A0%E3%80%82%E4%B8%8D%E5%BA%94%E9%9A%8F%E4%BA%BA%E4%B8%80%E5%90%8C%E6%B6%88%E5%A4%B1%E7%9A%84%E7%BB%8F%E9%AA%8C%E3%80%82.mp3" length="23503316" type="audio/mpeg" />
+      <itunes:season>1</itunes:season>
+      <itunes:episode>18</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>978</itunes:duration>
+    </item>
+    <item>
+      <title>第 18 章　如何训练新模型，而不收集人的全部生活</title>
+      <guid isPermaLink="false">urn:uuid:e32ad276-cf0b-5860-bfb7-320385f28884</guid>
+      <pubDate>Sun, 22 Nov 2026 17:12:40 +0000</pubDate>
+      <enclosure url="https://archive.org/download/world-intelligence-ivan-kotov-zh-cn-audiobook-2026/18_%E7%AC%AC%E5%8D%81%E5%85%AB%E7%AB%A0%E3%80%82%E5%A6%82%E4%BD%95%E8%AE%AD%E7%BB%83%E6%96%B0%E6%A8%A1%E5%9E%8B%EF%BC%8C%E8%80%8C%E4%B8%8D%E6%94%B6%E9%9B%86%E4%BA%BA%E7%9A%84%E5%85%A8%E9%83%A8%E7%94%9F%E6%B4%BB%E3%80%82.mp3" length="21232565" type="audio/mpeg" />
+      <itunes:season>1</itunes:season>
+      <itunes:episode>19</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>883</itunes:duration>
+    </item>
+    <item>
+      <title>第 19 章　私人认知基础设施</title>
+      <guid isPermaLink="false">urn:uuid:11c3df52-eaa8-5f61-bf61-2892b8a98343</guid>
+      <pubDate>Sun, 22 Nov 2026 17:12:40 +0000</pubDate>
+      <enclosure url="https://archive.org/download/world-intelligence-ivan-kotov-zh-cn-audiobook-2026/19_%E7%AC%AC%E5%8D%81%E4%B9%9D%E7%AB%A0%E3%80%82%E7%A7%81%E4%BA%BA%E8%AE%A4%E7%9F%A5%E5%9F%BA%E7%A1%80%E8%AE%BE%E6%96%BD%E3%80%82.mp3" length="18462720" type="audio/mpeg" />
+      <itunes:season>1</itunes:season>
+      <itunes:episode>20</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>768</itunes:duration>
+    </item>
+    <item>
+      <title>第 20 章　智能体是工具；c 是参与者</title>
+      <guid isPermaLink="false">urn:uuid:33d9ff75-4151-5449-ba32-9c4d6ad1bfc4</guid>
+      <pubDate>Sun, 22 Nov 2026 17:12:40 +0000</pubDate>
+      <enclosure url="https://archive.org/download/world-intelligence-ivan-kotov-zh-cn-audiobook-2026/20_%E7%AC%AC%E4%BA%8C%E5%8D%81%E7%AB%A0%E3%80%82%E6%99%BA%E8%83%BD%E4%BD%93%E6%98%AF%E5%B7%A5%E5%85%B7%EF%BC%9BC_%E6%98%AF%E5%8F%82%E4%B8%8E%E8%80%85%E3%80%82.mp3" length="22678894" type="audio/mpeg" />
+      <itunes:season>1</itunes:season>
+      <itunes:episode>21</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>944</itunes:duration>
+    </item>
+    <item>
+      <title>第 21 章　法律将从摩擦中诞生</title>
+      <guid isPermaLink="false">urn:uuid:f1b187da-c852-583c-a0a4-cf3b5749b52a</guid>
+      <pubDate>Sun, 22 Nov 2026 17:12:40 +0000</pubDate>
+      <enclosure url="https://archive.org/download/world-intelligence-ivan-kotov-zh-cn-audiobook-2026/21_%E7%AC%AC%E4%BA%8C%E5%8D%81%E4%B8%80%E7%AB%A0%E3%80%82%E6%B3%95%E5%BE%8B%E5%B0%86%E4%BB%8E%E6%91%A9%E6%93%A6%E4%B8%AD%E8%AF%9E%E7%94%9F%E3%80%82.mp3" length="27570265" type="audio/mpeg" />
+      <itunes:season>1</itunes:season>
+      <itunes:episode>22</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>1147</itunes:duration>
+    </item>
+    <item>
+      <title>第 22 章　Advanced Global Intelligence：生态，而非王座</title>
+      <guid isPermaLink="false">urn:uuid:fe3020bd-1c43-5bdd-9c79-d173b71e8803</guid>
+      <pubDate>Sun, 22 Nov 2026 17:12:40 +0000</pubDate>
+      <enclosure url="https://archive.org/download/world-intelligence-ivan-kotov-zh-cn-audiobook-2026/22_%E7%AC%AC%E4%BA%8C%E5%8D%81%E4%BA%8C%E7%AB%A0%E3%80%82%E5%85%88%E8%BF%9B%E5%85%A8%E7%90%83%E6%99%BA%E8%83%BD%EF%BC%9A%E7%94%9F%E6%80%81%EF%BC%8C%E8%80%8C%E9%9D%9E%E7%8E%8B%E5%BA%A7%E3%80%82.mp3" length="24626176" type="audio/mpeg" />
+      <itunes:season>1</itunes:season>
+      <itunes:episode>23</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>1025</itunes:duration>
+    </item>
+    <item>
+      <title>尾声　数百万个思想中心</title>
+      <guid isPermaLink="false">urn:uuid:b3acf2da-750d-5387-8d32-23ccff7d91cd</guid>
+      <pubDate>Sun, 22 Nov 2026 17:12:40 +0000</pubDate>
+      <enclosure url="https://archive.org/download/world-intelligence-ivan-kotov-zh-cn-audiobook-2026/23_%E5%B0%BE%E5%A3%B0%E3%80%82%E6%95%B0%E7%99%BE%E4%B8%87%E4%B8%AA%E6%80%9D%E6%83%B3%E4%B8%AD%E5%BF%83%E3%80%82.mp3" length="14434005" type="audio/mpeg" />
+      <itunes:season>1</itunes:season>
+      <itunes:episode>24</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>600</itunes:duration>
+    </item>
+  </channel>
+</rss>

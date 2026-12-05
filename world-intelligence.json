@@ -98,7 +98,8 @@
         "archive_url": "https://archive.org/details/world-intelligence-ivan-kotov-ru-audiobook-2026",
         "complete_mp3_url": "https://github.com/Kot141078/world-intelligence/releases/download/audiobook-ru-v1.0.0/WORLD_INTELLIGENCE_AUDIOBOOK_RU_COMPLETE_v1.0.0.mp3",
         "chapters_zip_url": "https://github.com/Kot141078/world-intelligence/releases/download/audiobook-ru-v1.0.0/WORLD_INTELLIGENCE_AUDIOBOOK_RU_CHAPTERS_v1.0.0.zip",
-        "narration": "Синтезированная речь ElevenLabs; озвучивание выполнено под руководством автора Ивана Котова."
+        "narration": "Синтезированная речь ElevenLabs; озвучивание выполнено под руководством автора Ивана Котова.",
+        "rss_url": "https://ivankotov.eu/rss/world-intelligence/ru.xml"
       }
     },
     {
@@ -137,7 +138,8 @@
         "archive_url": "https://archive.org/details/world-intelligence-ivan-kotov-fr-audiobook-2026",
         "complete_mp3_url": "https://github.com/Kot141078/world-intelligence/releases/download/audiobook-fr-v1.0.0/WORLD_INTELLIGENCE_AUDIOBOOK_FR_COMPLETE_v1.0.0.mp3",
         "chapters_zip_url": "https://github.com/Kot141078/world-intelligence/releases/download/audiobook-fr-v1.0.0/WORLD_INTELLIGENCE_AUDIOBOOK_FR_CHAPTERS_v1.0.0.zip",
-        "narration": "Voix de synthèse générée avec ElevenLabs sous la direction d’Ivan Kotov."
+        "narration": "Voix de synthèse générée avec ElevenLabs sous la direction d’Ivan Kotov.",
+        "rss_url": "https://ivankotov.eu/rss/world-intelligence/fr-fr.xml"
       }
     },
     {
@@ -176,7 +178,8 @@
         "archive_url": "https://archive.org/details/world-intelligence-ivan-kotov-de-audiobook-2026",
         "complete_mp3_url": "https://github.com/Kot141078/world-intelligence/releases/download/audiobook-de-v1.0.0/WORLD_INTELLIGENCE_AUDIOBOOK_DE_COMPLETE_v1.0.0.mp3",
         "chapters_zip_url": "https://github.com/Kot141078/world-intelligence/releases/download/audiobook-de-v1.0.0/WORLD_INTELLIGENCE_AUDIOBOOK_DE_CHAPTERS_v1.0.0.zip",
-        "narration": "Synthetische Stimme, mit ElevenLabs unter der Leitung von Ivan Kotov erzeugt."
+        "narration": "Synthetische Stimme, mit ElevenLabs unter der Leitung von Ivan Kotov erzeugt.",
+        "rss_url": "https://ivankotov.eu/rss/world-intelligence/de.xml"
       }
     },
     {
@@ -215,7 +218,8 @@
         "archive_url": "https://archive.org/details/world-intelligence-ivan-kotov-es-audiobook-2026",
         "complete_mp3_url": "https://github.com/Kot141078/world-intelligence/releases/download/audiobook-es-v1.0.0/WORLD_INTELLIGENCE_AUDIOBOOK_ES_COMPLETE_v1.0.0.mp3",
         "chapters_zip_url": "https://github.com/Kot141078/world-intelligence/releases/download/audiobook-es-v1.0.0/WORLD_INTELLIGENCE_AUDIOBOOK_ES_CHAPTERS_v1.0.0.zip",
-        "narration": "Voz sintética generada con ElevenLabs bajo la dirección de Ivan Kotov."
+        "narration": "Voz sintética generada con ElevenLabs bajo la dirección de Ivan Kotov.",
+        "rss_url": "https://ivankotov.eu/rss/world-intelligence/es.xml"
       }
     },
     {
@@ -254,7 +258,8 @@
         "archive_url": "https://archive.org/details/world-intelligence-ivan-kotov-nl-audiobook-2026",
         "complete_mp3_url": "https://github.com/Kot141078/world-intelligence/releases/download/audiobook-nl-v1.0.0/WORLD_INTELLIGENCE_AUDIOBOOK_NL_COMPLETE_v1.0.0.mp3",
         "chapters_zip_url": "https://github.com/Kot141078/world-intelligence/releases/download/audiobook-nl-v1.0.0/WORLD_INTELLIGENCE_AUDIOBOOK_NL_CHAPTERS_v1.0.0.zip",
-        "narration": "Synthetische stem gegenereerd met ElevenLabs onder leiding van Ivan Kotov."
+        "narration": "Synthetische stem gegenereerd met ElevenLabs onder leiding van Ivan Kotov.",
+        "rss_url": "https://ivankotov.eu/rss/world-intelligence/nl-nl.xml"
       }
     },
     {
@@ -293,7 +298,8 @@
         "archive_url": "https://archive.org/details/world-intelligence-ivan-kotov-it-audiobook-2026",
         "complete_mp3_url": "https://github.com/Kot141078/world-intelligence/releases/download/audiobook-it-v1.0.0/WORLD_INTELLIGENCE_AUDIOBOOK_IT_COMPLETE_v1.0.0.mp3",
         "chapters_zip_url": "https://github.com/Kot141078/world-intelligence/releases/download/audiobook-it-v1.0.0/WORLD_INTELLIGENCE_AUDIOBOOK_IT_CHAPTERS_v1.0.0.zip",
-        "narration": "Voce sintetica generata con ElevenLabs sotto la direzione di Ivan Kotov."
+        "narration": "Voce sintetica generata con ElevenLabs sotto la direzione di Ivan Kotov.",
+        "rss_url": "https://ivankotov.eu/rss/world-intelligence/it-it.xml"
       }
     },
     {
@@ -332,7 +338,8 @@
         "archive_url": "https://archive.org/details/world-intelligence-ivan-kotov-zh-cn-audiobook-2026",
         "complete_mp3_url": "https://github.com/Kot141078/world-intelligence/releases/download/audiobook-zh-cn-v1.0.0/WORLD_INTELLIGENCE_AUDIOBOOK_ZH_CN_COMPLETE_v1.0.0.mp3",
         "chapters_zip_url": "https://github.com/Kot141078/world-intelligence/releases/download/audiobook-zh-cn-v1.0.0/WORLD_INTELLIGENCE_AUDIOBOOK_ZH_CN_CHAPTERS_v1.0.0.zip",
-        "narration": "使用 ElevenLabs 合成语音，在作者 Ivan Kotov 指导下制作。"
+        "narration": "使用 ElevenLabs 合成语音，在作者 Ivan Kotov 指导下制作。",
+        "rss_url": "https://ivankotov.eu/rss/world-intelligence/zh-cn.xml"
       }
     },
     {
@@ -398,7 +405,8 @@
         "archive_url": "https://archive.org/details/world-intelligence-ivan-kotov-pt-br-audiobook-2026",
         "complete_mp3_url": "https://github.com/Kot141078/world-intelligence/releases/download/audiobook-pt-br-v1.0.0/WORLD_INTELLIGENCE_AUDIOBOOK_PT_BR_COMPLETE_v1.0.0.mp3",
         "chapters_zip_url": "https://github.com/Kot141078/world-intelligence/releases/download/audiobook-pt-br-v1.0.0/WORLD_INTELLIGENCE_AUDIOBOOK_PT_BR_CHAPTERS_v1.0.0.zip",
-        "narration": "Voz sintética produzida com ElevenLabs sob a direção de Ivan Kotov."
+        "narration": "Voz sintética produzida com ElevenLabs sob a direção de Ivan Kotov.",
+        "rss_url": "https://ivankotov.eu/rss/world-intelligence/pt-br.xml"
       }
     }
   ],

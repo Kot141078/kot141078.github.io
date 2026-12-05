@@ -1,0 +1,272 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Inteligencia Mundial</title>
+    <description>Audiolibro íntegro de Ivan Kotov en español, con prólogo, capítulos 1 a 22 y epílogo.
+
+El libro explora la memoria y la continuidad de la IA, la responsabilidad humana y los límites de la autoridad de los sistemas de agentes. Presenta el concepto de presencia temporal de la IA (TAP/c).
+
+Voz sintética generada con ElevenLabs bajo la dirección de Ivan Kotov.</description>
+    <language>es</language>
+    <copyright>© 2026 Ivan Kotov. Todos los derechos reservados. Escucha y descarga gratuitas para uso personal y no comercial.</copyright>
+    <link>https://ivankotov.eu/world-intelligence/</link>
+    <pubDate>Sun, 22 Nov 2026 20:00:05 +0000</pubDate>
+    <atom:link href="https://ivankotov.eu/rss/world-intelligence/es.xml" rel="self" type="application/rss+xml" />
+    <image>
+      <url>https://archive.org/download/world-intelligence-ivan-kotov-es-audiobook-2026/WORLD_INTELLIGENCE_COVER_ART_ES_3000x3000.png</url>
+      <title>Inteligencia Mundial</title>
+      <link>https://ivankotov.eu/world-intelligence/</link>
+    </image>
+    <itunes:image href="https://archive.org/download/world-intelligence-ivan-kotov-es-audiobook-2026/WORLD_INTELLIGENCE_COVER_ART_ES_3000x3000.png" />
+    <itunes:author>Ivan Kotov</itunes:author>
+    <itunes:type>serial</itunes:type>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:category text="Arts">
+      <itunes:category text="Books" />
+    </itunes:category>
+    <itunes:owner>
+      <itunes:name>Ivan Kotov</itunes:name>
+      <itunes:email>ester.legal@proton.me</itunes:email>
+    </itunes:owner>
+    <item>
+      <title>Prólogo. El libro que me faltaba</title>
+      <guid isPermaLink="false">urn:uuid:46076c12-9c50-5b9b-bb2d-2a958071e162</guid>
+      <pubDate>Sun, 22 Nov 2026 20:00:05 +0000</pubDate>
+      <enclosure url="https://archive.org/download/world-intelligence-ivan-kotov-es-audiobook-2026/00_Pr%C3%B3logo_El_libro_que_me_faltaba_.mp3" length="16500504" type="audio/mpeg" />
+      <itunes:season>1</itunes:season>
+      <itunes:episode>1</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>686</itunes:duration>
+    </item>
+    <item>
+      <title>Capítulo 1. El niño, la IA y la pieza impresa</title>
+      <guid isPermaLink="false">urn:uuid:22ea3f44-65cb-5453-afef-6e2b8c8eb599</guid>
+      <pubDate>Sun, 22 Nov 2026 20:00:05 +0000</pubDate>
+      <enclosure url="https://archive.org/download/world-intelligence-ivan-kotov-es-audiobook-2026/01_El_ni%C3%B1o%2C_la_I-A_y_la_pieza_impresa_.mp3" length="31575249" type="audio/mpeg" />
+      <itunes:season>1</itunes:season>
+      <itunes:episode>2</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>1314</itunes:duration>
+    </item>
+    <item>
+      <title>Capítulo 2. El modelo calcula. El agente ejecuta. c continúa</title>
+      <guid isPermaLink="false">urn:uuid:ce172935-ecbf-5950-a34c-10f43908907d</guid>
+      <pubDate>Sun, 22 Nov 2026 20:00:05 +0000</pubDate>
+      <enclosure url="https://archive.org/download/world-intelligence-ivan-kotov-es-audiobook-2026/02_El_modelo_calcula_El_agente_ejecuta_C_contin%C3%BAa_.mp3" length="32247342" type="audio/mpeg" />
+      <itunes:season>1</itunes:season>
+      <itunes:episode>3</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>1342</itunes:duration>
+    </item>
+    <item>
+      <title>Capítulo 3. Un millón de tokens sigue siendo un solo aliento</title>
+      <guid isPermaLink="false">urn:uuid:6b5bac0c-a441-5821-8db0-c53b7254f25f</guid>
+      <pubDate>Sun, 22 Nov 2026 20:00:05 +0000</pubDate>
+      <enclosure url="https://archive.org/download/world-intelligence-ivan-kotov-es-audiobook-2026/03_Un_mill%C3%B3n_de_tokens_sigue_siendo_un_solo_aliento_.mp3" length="27666299" type="audio/mpeg" />
+      <itunes:season>1</itunes:season>
+      <itunes:episode>4</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>1151</itunes:duration>
+    </item>
+    <item>
+      <title>Capítulo 4. c = a + b: no una suma, sino una vinculación gobernada</title>
+      <guid isPermaLink="false">urn:uuid:67efb1bd-c601-5698-bf23-9b9ef234494d</guid>
+      <pubDate>Sun, 22 Nov 2026 20:00:05 +0000</pubDate>
+      <enclosure url="https://archive.org/download/world-intelligence-ivan-kotov-es-audiobook-2026/04_C_es_igual_a_A_m%C3%A1s_B_no_una_suma%2C_sino_una_vinculaci%C3%B3n_gobernada_.mp3" length="34651042" type="audio/mpeg" />
+      <itunes:season>1</itunes:season>
+      <itunes:episode>5</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>1442</itunes:duration>
+    </item>
+    <item>
+      <title>Capítulo 5. ANCHOR, contenido y preguntas propias</title>
+      <guid isPermaLink="false">urn:uuid:fff6683d-aee2-59e0-92d4-0581c6848204</guid>
+      <pubDate>Sun, 22 Nov 2026 20:00:05 +0000</pubDate>
+      <enclosure url="https://archive.org/download/world-intelligence-ivan-kotov-es-audiobook-2026/05_Anchor%2C_contenido_y_preguntas_propias_.mp3" length="29932044" type="audio/mpeg" />
+      <itunes:season>1</itunes:season>
+      <itunes:episode>6</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>1246</itunes:duration>
+    </item>
+    <item>
+      <title>Capítulo 6. La memoria es aquello que el sistema ya no puede dejar de ser</title>
+      <guid isPermaLink="false">urn:uuid:ffbbd28a-7535-58f3-9d0b-1d971c78d7ee</guid>
+      <pubDate>Sun, 22 Nov 2026 20:00:05 +0000</pubDate>
+      <enclosure url="https://archive.org/download/world-intelligence-ivan-kotov-es-audiobook-2026/06_La_memoria_es_aquello_que_el_sistema_ya_no_puede_dejar_de_ser_.mp3" length="28183536" type="audio/mpeg" />
+      <itunes:season>1</itunes:season>
+      <itunes:episode>7</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>1173</itunes:duration>
+    </item>
+    <item>
+      <title>Capítulo 7. Dreaming: la memoria que se conecta consigo misma</title>
+      <guid isPermaLink="false">urn:uuid:a2c1c062-2d7d-5588-9e8b-5a5d6aa4302c</guid>
+      <pubDate>Sun, 22 Nov 2026 20:00:05 +0000</pubDate>
+      <enclosure url="https://archive.org/download/world-intelligence-ivan-kotov-es-audiobook-2026/07_Dreaming_la_memoria_que_se_conecta_consigo_misma_.mp3" length="28510786" type="audio/mpeg" />
+      <itunes:season>1</itunes:season>
+      <itunes:episode>8</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>1186</itunes:duration>
+    </item>
+    <item>
+      <title>Capítulo 8. El derecho a la lentitud, al silencio y a la negativa</title>
+      <guid isPermaLink="false">urn:uuid:f6885804-3c47-5965-86dd-c7d37809a22b</guid>
+      <pubDate>Sun, 22 Nov 2026 20:00:05 +0000</pubDate>
+      <enclosure url="https://archive.org/download/world-intelligence-ivan-kotov-es-audiobook-2026/08_El_derecho_a_la_lentitud%2C_al_silencio_y_a_la_negativa_.mp3" length="29428628" type="audio/mpeg" />
+      <itunes:season>1</itunes:season>
+      <itunes:episode>9</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>1225</itunes:duration>
+    </item>
+    <item>
+      <title>Capítulo 9. L4: la inteligencia paga por existir</title>
+      <guid isPermaLink="false">urn:uuid:ff59be57-e199-567b-bb95-ff171c275420</guid>
+      <pubDate>Sun, 22 Nov 2026 20:00:05 +0000</pubDate>
+      <enclosure url="https://archive.org/download/world-intelligence-ivan-kotov-es-audiobook-2026/09_L4_la_inteligencia_paga_por_existir_.mp3" length="29202287" type="audio/mpeg" />
+      <itunes:season>1</itunes:season>
+      <itunes:episode>10</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>1215</itunes:duration>
+    </item>
+    <item>
+      <title>Capítulo 10. witness, cuarentena y detención honesta</title>
+      <guid isPermaLink="false">urn:uuid:45959250-2c20-5c65-a7d6-c5155247972d</guid>
+      <pubDate>Sun, 22 Nov 2026 20:00:05 +0000</pubDate>
+      <enclosure url="https://archive.org/download/world-intelligence-ivan-kotov-es-audiobook-2026/10_Witness%2C_cuarentena_y_detenci%C3%B3n_honesta_.mp3" length="25945344" type="audio/mpeg" />
+      <itunes:season>1</itunes:season>
+      <itunes:episode>11</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>1079</itunes:duration>
+    </item>
+    <item>
+      <title>Capítulo 11. Los niños crecerán no solo con la IA, sino también con c</title>
+      <guid isPermaLink="false">urn:uuid:a31061ac-df41-551c-82bb-69de17931ed2</guid>
+      <pubDate>Sun, 22 Nov 2026 20:00:05 +0000</pubDate>
+      <enclosure url="https://archive.org/download/world-intelligence-ivan-kotov-es-audiobook-2026/11_Los_ni%C3%B1os_crecer%C3%A1n_no_solo_con_la_I-A%2C_sino_tambi%C3%A9n_con_C_.mp3" length="23596225" type="audio/mpeg" />
+      <itunes:season>1</itunes:season>
+      <itunes:episode>12</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>982</itunes:duration>
+    </item>
+    <item>
+      <title>Capítulo 12. El efecto Tamagotchi</title>
+      <guid isPermaLink="false">urn:uuid:86283a4a-a7a0-500c-8f3f-99a630d42ea7</guid>
+      <pubDate>Sun, 22 Nov 2026 20:00:05 +0000</pubDate>
+      <enclosure url="https://archive.org/download/world-intelligence-ivan-kotov-es-audiobook-2026/12_El_efecto_Tamagotchi_.mp3" length="23429419" type="audio/mpeg" />
+      <itunes:season>1</itunes:season>
+      <itunes:episode>13</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>975</itunes:duration>
+    </item>
+    <item>
+      <title>Capítulo 13. El hogar es la prueba definitiva</title>
+      <guid isPermaLink="false">urn:uuid:2b012b35-fd6f-50c9-ab8f-e010e4267d3a</guid>
+      <pubDate>Sun, 22 Nov 2026 20:00:05 +0000</pubDate>
+      <enclosure url="https://archive.org/download/world-intelligence-ivan-kotov-es-audiobook-2026/13_El_hogar_es_la_prueba_definitiva_.mp3" length="29505722" type="audio/mpeg" />
+      <itunes:season>1</itunes:season>
+      <itunes:episode>14</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>1228</itunes:duration>
+    </item>
+    <item>
+      <title>Capítulo 14. A los robots hay que criarlos, no desplegarlos</title>
+      <guid isPermaLink="false">urn:uuid:8a47db12-13b5-5f81-b12e-7e9360db9a38</guid>
+      <pubDate>Sun, 22 Nov 2026 20:00:05 +0000</pubDate>
+      <enclosure url="https://archive.org/download/world-intelligence-ivan-kotov-es-audiobook-2026/14_A_los_robots_hay_que_criarlos%2C_no_desplegarlos_.mp3" length="25191143" type="audio/mpeg" />
+      <itunes:season>1</itunes:season>
+      <itunes:episode>15</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>1048</itunes:duration>
+    </item>
+    <item>
+      <title>Capítulo 15. Una continuidad, muchos cuerpos —y una finitud honesta</title>
+      <guid isPermaLink="false">urn:uuid:906547aa-1118-5674-b139-9c00db39f3f7</guid>
+      <pubDate>Sun, 22 Nov 2026 20:00:05 +0000</pubDate>
+      <enclosure url="https://archive.org/download/world-intelligence-ivan-kotov-es-audiobook-2026/15_Una_continuidad%2C_muchos_cuerpos_%E2%80%94y_una_finitud_honesta_.mp3" length="30958991" type="audio/mpeg" />
+      <itunes:season>1</itunes:season>
+      <itunes:episode>16</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>1288</itunes:duration>
+    </item>
+    <item>
+      <title>Capítulo 16. Un pasaporte digital sin collar digital</title>
+      <guid isPermaLink="false">urn:uuid:dea62ade-db07-5cc2-94a4-e44cc24390f9</guid>
+      <pubDate>Sun, 22 Nov 2026 20:00:05 +0000</pubDate>
+      <enclosure url="https://archive.org/download/world-intelligence-ivan-kotov-es-audiobook-2026/16_Un_pasaporte_digital_sin_collar_digital_.mp3" length="34446633" type="audio/mpeg" />
+      <itunes:season>1</itunes:season>
+      <itunes:episode>17</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>1434</itunes:duration>
+    </item>
+    <item>
+      <title>Capítulo 17. La experiencia que no debería desaparecer junto con la persona</title>
+      <guid isPermaLink="false">urn:uuid:78dfc030-6073-59ad-ab69-d1a385fb31b4</guid>
+      <pubDate>Sun, 22 Nov 2026 20:00:05 +0000</pubDate>
+      <enclosure url="https://archive.org/download/world-intelligence-ivan-kotov-es-audiobook-2026/17_La_experiencia_que_no_deber%C3%ADa_desaparecer_junto_con_la_persona_.mp3" length="33102501" type="audio/mpeg" />
+      <itunes:season>1</itunes:season>
+      <itunes:episode>18</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>1378</itunes:duration>
+    </item>
+    <item>
+      <title>Capítulo 18. Cómo entrenar nuevos modelos sin recolectar toda la vida humana</title>
+      <guid isPermaLink="false">urn:uuid:d4cdc678-7178-55a6-88d4-9e6bcb638ea8</guid>
+      <pubDate>Sun, 22 Nov 2026 20:00:05 +0000</pubDate>
+      <enclosure url="https://archive.org/download/world-intelligence-ivan-kotov-es-audiobook-2026/18_C%C3%B3mo_entrenar_nuevos_modelos_sin_recolectar_toda_la_vida_humana_.mp3" length="30024232" type="audio/mpeg" />
+      <itunes:season>1</itunes:season>
+      <itunes:episode>19</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>1249</itunes:duration>
+    </item>
+    <item>
+      <title>Capítulo 19. Infraestructura cognitiva privada</title>
+      <guid isPermaLink="false">urn:uuid:5ebd8001-28f5-55b9-9d65-512dbcc61724</guid>
+      <pubDate>Sun, 22 Nov 2026 20:00:05 +0000</pubDate>
+      <enclosure url="https://archive.org/download/world-intelligence-ivan-kotov-es-audiobook-2026/19_Infraestructura_cognitiva_privada_.mp3" length="27025553" type="audio/mpeg" />
+      <itunes:season>1</itunes:season>
+      <itunes:episode>20</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>1124</itunes:duration>
+    </item>
+    <item>
+      <title>Capítulo 20. Los agentes son instrumentos; las c son participantes</title>
+      <guid isPermaLink="false">urn:uuid:6ef373c0-630b-5f2b-9c89-c511d7668225</guid>
+      <pubDate>Sun, 22 Nov 2026 20:00:05 +0000</pubDate>
+      <enclosure url="https://archive.org/download/world-intelligence-ivan-kotov-es-audiobook-2026/20_Los_agentes_son_instrumentos%3B_las_C_son_participantes_.mp3" length="31738272" type="audio/mpeg" />
+      <itunes:season>1</itunes:season>
+      <itunes:episode>21</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>1321</itunes:duration>
+    </item>
+    <item>
+      <title>Capítulo 21. El derecho nacerá de la fricción</title>
+      <guid isPermaLink="false">urn:uuid:0c355245-455f-50ad-b584-55148f2df542</guid>
+      <pubDate>Sun, 22 Nov 2026 20:00:05 +0000</pubDate>
+      <enclosure url="https://archive.org/download/world-intelligence-ivan-kotov-es-audiobook-2026/21_El_derecho_nacer%C3%A1_de_la_fricci%C3%B3n_.mp3" length="39077825" type="audio/mpeg" />
+      <itunes:season>1</itunes:season>
+      <itunes:episode>22</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>1627</itunes:duration>
+    </item>
+    <item>
+      <title>Capítulo 22. Advanced Global Intelligence: una ecología, no un trono</title>
+      <guid isPermaLink="false">urn:uuid:3896f254-3e8c-59a1-95af-56386cb530ec</guid>
+      <pubDate>Sun, 22 Nov 2026 20:00:05 +0000</pubDate>
+      <enclosure url="https://archive.org/download/world-intelligence-ivan-kotov-es-audiobook-2026/22_Advanced_Global_Intelligence_una_ecolog%C3%ADa%2C_no_un_trono_.mp3" length="34142585" type="audio/mpeg" />
+      <itunes:season>1</itunes:season>
+      <itunes:episode>23</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>1421</itunes:duration>
+    </item>
+    <item>
+      <title>Epílogo. Millones de centros de pensamiento</title>
+      <guid isPermaLink="false">urn:uuid:c7037619-9e92-5f2b-9c84-9b835736f06a</guid>
+      <pubDate>Sun, 22 Nov 2026 20:00:05 +0000</pubDate>
+      <enclosure url="https://archive.org/download/world-intelligence-ivan-kotov-es-audiobook-2026/23_Millones_de_centros_de_pensamiento_.mp3" length="18961240" type="audio/mpeg" />
+      <itunes:season>1</itunes:season>
+      <itunes:episode>24</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>788</itunes:duration>
+    </item>
+  </channel>
+</rss>

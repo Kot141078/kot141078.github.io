@@ -1,0 +1,182 @@
+{
+  "title": "Intelligenza mondiale",
+  "author": "Ivan Kotov",
+  "owner_email": "ester.legal@proton.me",
+  "language": "it-IT",
+  "description": "Audiolibro integrale di Ivan Kotov in italiano, con il prologo, i capitoli da 1 a 22 e l’epilogo.\n\nIl libro esplora la memoria e la continuità dell’IA, la responsabilità umana e i limiti dell’autorità dei sistemi di agenti. Presenta il concetto di presenza temporale dell’IA (TAP/c).\n\nVoce sintetica generata con ElevenLabs sotto la direzione di Ivan Kotov.",
+  "copyright": "© 2026 Ivan Kotov. Tutti i diritti riservati. Ascolto e download gratuiti per uso personale e non commerciale.",
+  "book_url": "https://ivankotov.eu/world-intelligence/",
+  "cover_url": "https://archive.org/download/world-intelligence-ivan-kotov-it-audiobook-2026/WORLD_INTELLIGENCE_IT_INAUDIO_COVER_A_MASTER_3000.png",
+  "published_at": "2026-11-22T21:22:16Z",
+  "explicit": false,
+  "tracks": [
+    {
+      "number": 0,
+      "title": "Prologo. Il libro che mi mancava",
+      "url": "https://archive.org/download/world-intelligence-ivan-kotov-it-audiobook-2026/00_Prologo_Il_libro_che_mi_mancava_.mp3",
+      "bytes": 17267272,
+      "duration_seconds": 717.924331
+    },
+    {
+      "number": 1,
+      "title": "Capitolo 1. Un bambino, l’IA e un componente stampato",
+      "url": "https://archive.org/download/world-intelligence-ivan-kotov-it-audiobook-2026/01_Un_bambino%2C_l%E2%80%99intelligenza_artificiale_e_un_componente_stampato_.mp3",
+      "bytes": 33619749,
+      "duration_seconds": 1399.276168
+    },
+    {
+      "number": 2,
+      "title": "Capitolo 2. Il modello calcola. L’agente esegue. c continua",
+      "url": "https://archive.org/download/world-intelligence-ivan-kotov-it-audiobook-2026/02_Il_modello_calcola_L%E2%80%99agente_esegue_La_ci_continua_.mp3",
+      "bytes": 33594659,
+      "duration_seconds": 1398.23127
+    },
+    {
+      "number": 3,
+      "title": "Capitolo 3. Un milione di token è ancora un solo respiro",
+      "url": "https://archive.org/download/world-intelligence-ivan-kotov-it-audiobook-2026/03_Un_milione_di_token_%C3%A8_ancora_un_solo_respiro_.mp3",
+      "bytes": 28757819,
+      "duration_seconds": 1196.696576
+    },
+    {
+      "number": 4,
+      "title": "Capitolo 4. c = a + b: non una somma, ma un legame governato",
+      "url": "https://archive.org/download/world-intelligence-ivan-kotov-it-audiobook-2026/04_ci_uguale_ad_a_pi%C3%B9_bi_non_una_somma%2C_ma_un_legame_governato_.mp3",
+      "bytes": 35551343,
+      "duration_seconds": 1479.759433
+    },
+    {
+      "number": 5,
+      "title": "Capitolo 5. ANCHOR, contenuto e domande proprie",
+      "url": "https://archive.org/download/world-intelligence-ivan-kotov-it-audiobook-2026/05_ANCHOR%2C_contenuto_e_domande_proprie_.mp3",
+      "bytes": 30870592,
+      "duration_seconds": 1284.729229
+    },
+    {
+      "number": 6,
+      "title": "Capitolo 6. La memoria è ciò che il sistema non può più non essere",
+      "url": "https://archive.org/download/world-intelligence-ivan-kotov-it-audiobook-2026/06_La_memoria_%C3%A8_ci%C3%B2_che_il_sistema_non_pu%C3%B2_pi%C3%B9_non_essere_.mp3",
+      "bytes": 28893877,
+      "duration_seconds": 1202.365147
+    },
+    {
+      "number": 7,
+      "title": "Capitolo 7. Dreaming: la memoria che si collega a se stessa",
+      "url": "https://archive.org/download/world-intelligence-ivan-kotov-it-audiobook-2026/07_Dreaming_la_memoria_che_si_collega_a_se_stessa_.mp3",
+      "bytes": 29175989,
+      "duration_seconds": 1214.120249
+    },
+    {
+      "number": 8,
+      "title": "Capitolo 8. Il diritto alla lentezza, al silenzio e al rifiuto",
+      "url": "https://archive.org/download/world-intelligence-ivan-kotov-it-audiobook-2026/08_Il_diritto_alla_lentezza%2C_al_silenzio_e_al_rifiuto_.mp3",
+      "bytes": 29262509,
+      "duration_seconds": 1217.725147
+    },
+    {
+      "number": 9,
+      "title": "Capitolo 9. L4: l’intelligenza paga per esistere",
+      "url": "https://archive.org/download/world-intelligence-ivan-kotov-it-audiobook-2026/09_L4_l%E2%80%99intelligenza_paga_per_esistere_.mp3",
+      "bytes": 29976584,
+      "duration_seconds": 1247.478617
+    },
+    {
+      "number": 10,
+      "title": "Capitolo 10. witness, quarantena e arresto onesto",
+      "url": "https://archive.org/download/world-intelligence-ivan-kotov-it-audiobook-2026/10_witness%2C_quarantena_e_arresto_onesto_.mp3",
+      "bytes": 26794238,
+      "duration_seconds": 1114.881066
+    },
+    {
+      "number": 11,
+      "title": "Capitolo 11. I bambini cresceranno non solo con l’IA, ma anche con c",
+      "url": "https://archive.org/download/world-intelligence-ivan-kotov-it-audiobook-2026/11_La_vita_accanto_alla_ci_.mp3",
+      "bytes": 24629406,
+      "duration_seconds": 1024.680249
+    },
+    {
+      "number": 12,
+      "title": "Capitolo 12. L’effetto Tamagotchi",
+      "url": "https://archive.org/download/world-intelligence-ivan-kotov-it-audiobook-2026/12_L%E2%80%99effetto_Tamagotchi_.mp3",
+      "bytes": 23544174,
+      "duration_seconds": 979.46229
+    },
+    {
+      "number": 13,
+      "title": "Capitolo 13. La casa è il banco di prova definitivo",
+      "url": "https://archive.org/download/world-intelligence-ivan-kotov-it-audiobook-2026/13_La_casa_%C3%A8_il_banco_di_prova_definitivo_.mp3",
+      "bytes": 29977837,
+      "duration_seconds": 1247.530862
+    },
+    {
+      "number": 14,
+      "title": "Capitolo 14. I robot vanno cresciuti, non dispiegati",
+      "url": "https://archive.org/download/world-intelligence-ivan-kotov-it-audiobook-2026/14_I_robot_vanno_cresciuti%2C_non_dispiegati_.mp3",
+      "bytes": 26313379,
+      "duration_seconds": 1094.845147
+    },
+    {
+      "number": 15,
+      "title": "Capitolo 15. Una continuità, molti corpi — e una finitudine onesta",
+      "url": "https://archive.org/download/world-intelligence-ivan-kotov-it-audiobook-2026/15_Una_continuit%C3%A0%2C_molti_corpi_%E2%80%94_e_una_finitudine_onesta_.mp3",
+      "bytes": 32217906,
+      "duration_seconds": 1340.866372
+    },
+    {
+      "number": 16,
+      "title": "Capitolo 16. Un passaporto digitale senza collare digitale",
+      "url": "https://archive.org/download/world-intelligence-ivan-kotov-it-audiobook-2026/16_Un_passaporto_digitale_senza_collare_digitale_.mp3",
+      "bytes": 35086140,
+      "duration_seconds": 1460.376576
+    },
+    {
+      "number": 17,
+      "title": "Capitolo 17. L’esperienza che non dovrebbe scomparire con la persona",
+      "url": "https://archive.org/download/world-intelligence-ivan-kotov-it-audiobook-2026/17_L%E2%80%99esperienza_che_non_dovrebbe_scomparire_con_la_persona_.mp3",
+      "bytes": 35168908,
+      "duration_seconds": 1463.824739
+    },
+    {
+      "number": 18,
+      "title": "Capitolo 18. Come addestrare nuovi modelli senza raccogliere l’intera vita umana",
+      "url": "https://archive.org/download/world-intelligence-ivan-kotov-it-audiobook-2026/18_Come_addestrare_nuovi_modelli_senza_raccogliere_l%E2%80%99intera_vita_umana_.mp3",
+      "bytes": 31509478,
+      "duration_seconds": 1311.348005
+    },
+    {
+      "number": 19,
+      "title": "Capitolo 19. Infrastruttura cognitiva privata",
+      "url": "https://archive.org/download/world-intelligence-ivan-kotov-it-audiobook-2026/19_Infrastruttura_cognitiva_privata_.mp3",
+      "bytes": 27771005,
+      "duration_seconds": 1155.579841
+    },
+    {
+      "number": 20,
+      "title": "Capitolo 20. Gli agenti sono strumenti; le c sono partecipanti",
+      "url": "https://archive.org/download/world-intelligence-ivan-kotov-it-audiobook-2026/20_Da_molti_sistemi_alla_societ%C3%A0_.mp3",
+      "bytes": 32786513,
+      "duration_seconds": 1364.559433
+    },
+    {
+      "number": 21,
+      "title": "Capitolo 21. Il diritto nascerà dall’attrito",
+      "url": "https://archive.org/download/world-intelligence-ivan-kotov-it-audiobook-2026/21_Il_diritto_nascer%C3%A0_dall%E2%80%99attrito_.mp3",
+      "bytes": 41181854,
+      "duration_seconds": 1714.365147
+    },
+    {
+      "number": 22,
+      "title": "Capitolo 22. Advanced Global Intelligence: un’ecologia, non un trono",
+      "url": "https://archive.org/download/world-intelligence-ivan-kotov-it-audiobook-2026/22_Advanced_Global_Intelligence_un%E2%80%99ecologia%2C_non_un_trono_.mp3",
+      "bytes": 35183954,
+      "duration_seconds": 1464.451678
+    },
+    {
+      "number": 23,
+      "title": "Epilogo. Milioni di centri di pensiero",
+      "url": "https://archive.org/download/world-intelligence-ivan-kotov-it-audiobook-2026/23_Epilogo_Milioni_di_centri_di_pensiero_.mp3",
+      "bytes": 19980043,
+      "duration_seconds": 830.956168
+    }
+  ]
+}

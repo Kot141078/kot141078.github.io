@@ -1,0 +1,182 @@
+{
+  "title": "Всемирный интеллект",
+  "author": "Ivan Kotov",
+  "owner_email": "ester.legal@proton.me",
+  "language": "ru",
+  "description": "Полная аудиокнига Ивана Котова на русском языке. Включает пролог, главы 1–22 и эпилог.\n\nКнига о памяти и непрерывности ИИ, ответственности человека и границах полномочий агентных систем. В ней изложена концепция темпорального ИИ-присутствия (TAP/c).\n\nСинтезированная речь ElevenLabs; озвучивание выполнено под руководством автора Ивана Котова.",
+  "copyright": "© 2026 Ivan Kotov. Все права защищены. Бесплатное прослушивание и скачивание для личного некоммерческого использования.",
+  "book_url": "https://ivankotov.eu/world-intelligence/",
+  "cover_url": "https://archive.org/download/world-intelligence-ivan-kotov-ru-audiobook-2026/WORLD_INTELLIGENCE_COVER_ART_RU_3000x3000.png",
+  "published_at": "2026-11-22T17:57:08Z",
+  "explicit": false,
+  "tracks": [
+    {
+      "number": 0,
+      "title": "Пролог. Книга, которой мне не хватало",
+      "url": "https://archive.org/download/world-intelligence-ivan-kotov-ru-audiobook-2026/00_Prologue.mp3",
+      "bytes": 12790383,
+      "duration_seconds": 531.488413
+    },
+    {
+      "number": 1,
+      "title": "Глава 1. Ребёнок, ИИ и напечатанная деталь",
+      "url": "https://archive.org/download/world-intelligence-ivan-kotov-ru-audiobook-2026/01_%D0%93%D0%BB%D0%B0%D0%B2%D0%B0_%D0%BF%D0%B5%D1%80%D0%B2%D0%B0%D1%8F_%D0%A0%D0%B5%D0%B1%D1%91%D0%BD%D0%BE%D0%BA%2C_%D0%98%D0%98_%D0%B8_%D0%BD%D0%B0%D0%BF%D0%B5%D1%87%D0%B0%D1%82%D0%B0%D0%BD%D0%BD%D0%B0%D1%8F_%D0%B4%D0%B5%D1%82%D0%B0%D0%BB%D1%8C_.mp3",
+      "bytes": 24272219,
+      "duration_seconds": 1009.894943
+    },
+    {
+      "number": 2,
+      "title": "Глава 2. Модель вычисляет. Агент исполняет. c продолжается",
+      "url": "https://archive.org/download/world-intelligence-ivan-kotov-ru-audiobook-2026/02_%D0%93%D0%BB%D0%B0%D0%B2%D0%B0_%D0%B2%D1%82%D0%BE%D1%80%D0%B0%D1%8F_%D0%9C%D0%BE%D0%B4%D0%B5%D0%BB%D1%8C_%D0%B2%D1%8B%D1%87%D0%B8%D1%81%D0%BB%D1%8F%D0%B5%D1%82_%D0%90%D0%B3%D0%B5%D0%BD%D1%82_%D0%B8%D1%81%D0%BF%D0%BE%D0%BB%D0%BD%D1%8F%D0%B5%D1%82_%D1%81%D0%B8_%D0%BF%D1%80%D0%BE%D0%B4%D0%BE%D0%BB%D0%B6%D0%B0%D0%B5%D1%82%D1%81%D1%8F_.mp3",
+      "bytes": 25168146,
+      "duration_seconds": 1047.223923
+    },
+    {
+      "number": 3,
+      "title": "Глава 3. Миллион токенов — всё ещё один вдох",
+      "url": "https://archive.org/download/world-intelligence-ivan-kotov-ru-audiobook-2026/03_%D0%93%D0%BB%D0%B0%D0%B2%D0%B0_%D1%82%D1%80%D0%B5%D1%82%D1%8C%D1%8F_%D0%9C%D0%B8%D0%BB%D0%BB%D0%B8%D0%BE%D0%BD_%D1%82%D0%BE%D0%BA%D0%B5%D0%BD%D0%BE%D0%B2_%E2%80%94_%D0%B2%D1%81%D1%91_%D0%B5%D1%89%D1%91_%D0%BE%D0%B4%D0%B8%D0%BD_%D0%B2%D0%B4%D0%BE%D1%85_.mp3",
+      "bytes": 21223419,
+      "duration_seconds": 882.861474
+    },
+    {
+      "number": 4,
+      "title": "Глава 4. c = a + b: не сумма, а управляемое связывание",
+      "url": "https://archive.org/download/world-intelligence-ivan-kotov-ru-audiobook-2026/04_%D0%93%D0%BB%D0%B0%D0%B2%D0%B0_%D1%87%D0%B5%D1%82%D0%B2%D1%91%D1%80%D1%82%D0%B0%D1%8F_%D0%A1%D0%B8_%D1%80%D0%B0%D0%B2%D0%BD%D0%BE_%D1%8D%D0%B9_%D0%BF%D0%BB%D1%8E%D1%81_%D0%B1%D0%B8_%D0%9D%D0%B5_%D1%81%D1%83%D0%BC%D0%BC%D0%B0%2C_%D0%B0_%D1%83%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D1%8F%D0%B5%D0%BC%D0%BE%D0%B5_%D1%81%D0%B2%D1%8F%D0%B7%D1%8B%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5_.mp3",
+      "bytes": 26287871,
+      "duration_seconds": 1093.878617
+    },
+    {
+      "number": 5,
+      "title": "Глава 5. ANCHOR, контент и собственные вопросы",
+      "url": "https://archive.org/download/world-intelligence-ivan-kotov-ru-audiobook-2026/05_%D0%93%D0%BB%D0%B0%D0%B2%D0%B0_%D0%BF%D1%8F%D1%82%D0%B0%D1%8F_%D0%AD%D0%BD%D0%BA%D0%BE%D1%80%2C_%D0%BA%D0%BE%D0%BD%D1%82%D0%B5%D0%BD%D1%82_%D0%B8_%D1%81%D0%BE%D0%B1%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D0%BD%D1%8B%D0%B5_%D0%B2%D0%BE%D0%BF%D1%80%D0%BE%D1%81%D1%8B_.mp3",
+      "bytes": 23496699,
+      "duration_seconds": 977.581474
+    },
+    {
+      "number": 6,
+      "title": "Глава 6. Память — это то, чем система уже не может не быть",
+      "url": "https://archive.org/download/world-intelligence-ivan-kotov-ru-audiobook-2026/06_%D0%93%D0%BB%D0%B0%D0%B2%D0%B0_%D1%88%D0%B5%D1%81%D1%82%D0%B0%D1%8F_%D0%9F%D0%B0%D0%BC%D1%8F%D1%82%D1%8C_%E2%80%94_%D1%8D%D1%82%D0%BE_%D1%82%D0%BE%2C_%D1%87%D0%B5%D0%BC_%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D0%B0_%D1%83%D0%B6%D0%B5_%D0%BD%D0%B5_%D0%BC%D0%BE%D0%B6%D0%B5%D1%82_%D0%BD%D0%B5_%D0%B1%D1%8B%D1%82%D1%8C_.mp3",
+      "bytes": 21730009,
+      "duration_seconds": 903.968413
+    },
+    {
+      "number": 7,
+      "title": "Глава 7. Dreaming: память, которая соединяет себя",
+      "url": "https://archive.org/download/world-intelligence-ivan-kotov-ru-audiobook-2026/07_%D0%93%D0%BB%D0%B0%D0%B2%D0%B0_%D1%81%D0%B5%D0%B4%D1%8C%D0%BC%D0%B0%D1%8F_Dreaming_%D0%9F%D0%B0%D0%BC%D1%8F%D1%82%D1%8C%2C_%D0%BA%D0%BE%D1%82%D0%BE%D1%80%D0%B0%D1%8F_%D1%81%D0%BE%D0%B5%D0%B4%D0%B8%D0%BD%D1%8F%D0%B5%D1%82_%D1%81%D0%B5%D0%B1%D1%8F_.mp3",
+      "bytes": 22523693,
+      "duration_seconds": 937.039433
+    },
+    {
+      "number": 8,
+      "title": "Глава 8. Право на медленность, молчание и отказ",
+      "url": "https://archive.org/download/world-intelligence-ivan-kotov-ru-audiobook-2026/08_%D0%93%D0%BB%D0%B0%D0%B2%D0%B0_%D0%B2%D0%BE%D1%81%D1%8C%D0%BC%D0%B0%D1%8F_%D0%9F%D1%80%D0%B0%D0%B2%D0%BE_%D0%BD%D0%B0_%D0%BC%D0%B5%D0%B4%D0%BB%D0%B5%D0%BD%D0%BD%D0%BE%D1%81%D1%82%D1%8C%2C_%D0%BC%D0%BE%D0%BB%D1%87%D0%B0%D0%BD%D0%B8%D0%B5_%D0%B8_%D0%BE%D1%82%D0%BA%D0%B0%D0%B7_.mp3",
+      "bytes": 22729333,
+      "duration_seconds": 945.607596
+    },
+    {
+      "number": 9,
+      "title": "Глава 9. L4: интеллект платит за существование",
+      "url": "https://archive.org/download/world-intelligence-ivan-kotov-ru-audiobook-2026/09_%D0%93%D0%BB%D0%B0%D0%B2%D0%B0_%D0%B4%D0%B5%D0%B2%D1%8F%D1%82%D0%B0%D1%8F_%D0%AD%D0%BB%D1%8C_%D1%87%D0%B5%D1%82%D1%8B%D1%80%D0%B5_%D0%98%D0%BD%D1%82%D0%B5%D0%BB%D0%BB%D0%B5%D0%BA%D1%82_%D0%BF%D0%BB%D0%B0%D1%82%D0%B8%D1%82_%D0%B7%D0%B0_%D1%81%D1%83%D1%89%D0%B5%D1%81%D1%82%D0%B2%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5_.mp3",
+      "bytes": 22333750,
+      "duration_seconds": 929.124331
+    },
+    {
+      "number": 10,
+      "title": "Глава 10. Witness, карантин и честная остановка",
+      "url": "https://archive.org/download/world-intelligence-ivan-kotov-ru-audiobook-2026/10_%D0%93%D0%BB%D0%B0%D0%B2%D0%B0_%D0%B4%D0%B5%D1%81%D1%8F%D1%82%D0%B0%D1%8F_Witness%2C_%D0%BA%D0%B0%D1%80%D0%B0%D0%BD%D1%82%D0%B8%D0%BD_%D0%B8_%D1%87%D0%B5%D1%81%D1%82%D0%BD%D0%B0%D1%8F_%D0%BE%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BA%D0%B0_.mp3",
+      "bytes": 20299938,
+      "duration_seconds": 844.383107
+    },
+    {
+      "number": 11,
+      "title": "Глава 11. Дети будут расти не только с ИИ, но и с c",
+      "url": "https://archive.org/download/world-intelligence-ivan-kotov-ru-audiobook-2026/11_%D0%93%D0%BB%D0%B0%D0%B2%D0%B0_%D0%BE%D0%B4%D0%B8%D0%BD%D0%BD%D0%B0%D0%B4%D1%86%D0%B0%D1%82%D0%B0%D1%8F_%D0%94%D0%B5%D1%82%D0%B8_%D0%B1%D1%83%D0%B4%D1%83%D1%82_%D1%80%D0%B0%D1%81%D1%82%D0%B8_%D0%BD%D0%B5_%D1%82%D0%BE%D0%BB%D1%8C%D0%BA%D0%BE_%D1%81_%D0%98-%D0%98%2C_%D0%BD%D0%BE_%D0%B8_%D1%81_%D1%81%D0%B8_.mp3",
+      "bytes": 18355823,
+      "duration_seconds": 763.377392
+    },
+    {
+      "number": 12,
+      "title": "Глава 12. Эффект Тамагочи",
+      "url": "https://archive.org/download/world-intelligence-ivan-kotov-ru-audiobook-2026/12_%D0%93%D0%BB%D0%B0%D0%B2%D0%B0_%D0%B4%D0%B2%D0%B5%D0%BD%D0%B0%D0%B4%D1%86%D0%B0%D1%82%D0%B0%D1%8F_%D0%AD%D1%84%D1%84%D0%B5%D0%BA%D1%82_%D0%A2%D0%B0%D0%BC%D0%B0%D0%B3%D0%BE%D1%87%D0%B8_.mp3",
+      "bytes": 18094970,
+      "duration_seconds": 752.510454
+    },
+    {
+      "number": 13,
+      "title": "Глава 13. Дом — окончательный тест",
+      "url": "https://archive.org/download/world-intelligence-ivan-kotov-ru-audiobook-2026/13_%D0%93%D0%BB%D0%B0%D0%B2%D0%B0_%D1%82%D1%80%D0%B8%D0%BD%D0%B0%D0%B4%D1%86%D0%B0%D1%82%D0%B0%D1%8F_%D0%94%D0%BE%D0%BC_%E2%80%94_%D0%BE%D0%BA%D0%BE%D0%BD%D1%87%D0%B0%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9_%D1%82%D0%B5%D1%81%D1%82_.mp3",
+      "bytes": 22390771,
+      "duration_seconds": 931.501474
+    },
+    {
+      "number": 14,
+      "title": "Глава 14. Роботов следует выращивать, а не развёртывать",
+      "url": "https://archive.org/download/world-intelligence-ivan-kotov-ru-audiobook-2026/14_%D0%93%D0%BB%D0%B0%D0%B2%D0%B0_%D1%87%D0%B5%D1%82%D1%8B%D1%80%D0%BD%D0%B0%D0%B4%D1%86%D0%B0%D1%82%D0%B0%D1%8F_%D0%A0%D0%BE%D0%B1%D0%BE%D1%82%D0%BE%D0%B2_%D1%81%D0%BB%D0%B5%D0%B4%D1%83%D0%B5%D1%82_%D0%B2%D1%8B%D1%80%D0%B0%D1%89%D0%B8%D0%B2%D0%B0%D1%82%D1%8C%2C_%D0%B0_%D0%BD%D0%B5_%D1%80%D0%B0%D0%B7%D0%B2%D1%91%D1%80%D1%82%D1%8B%D0%B2%D0%B0%D1%82%D1%8C_.mp3",
+      "bytes": 19862996,
+      "duration_seconds": 826.17576
+    },
+    {
+      "number": 15,
+      "title": "Глава 15. Одно продолжение, много тел — и честная конечность",
+      "url": "https://archive.org/download/world-intelligence-ivan-kotov-ru-audiobook-2026/15_%D0%93%D0%BB%D0%B0%D0%B2%D0%B0_%D0%BF%D1%8F%D1%82%D0%BD%D0%B0%D0%B4%D1%86%D0%B0%D1%82%D0%B0%D1%8F_%D0%9E%D0%B4%D0%BD%D0%BE_%D0%BF%D1%80%D0%BE%D0%B4%D0%BE%D0%BB%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5%2C_%D0%BC%D0%BD%D0%BE%D0%B3%D0%BE_%D1%82%D0%B5%D0%BB_%E2%80%94_%D0%B8_%D1%87%D0%B5%D1%81%D1%82%D0%BD%D0%B0%D1%8F_%D0%BA%D0%BE%D0%BD%D0%B5%D1%87%D0%BD%D0%BE%D1%81%D1%82%D1%8C_.mp3",
+      "bytes": 23974466,
+      "duration_seconds": 997.48678
+    },
+    {
+      "number": 16,
+      "title": "Глава 16. Цифровой паспорт без цифрового ошейника",
+      "url": "https://archive.org/download/world-intelligence-ivan-kotov-ru-audiobook-2026/16_%D0%93%D0%BB%D0%B0%D0%B2%D0%B0_%D1%88%D0%B5%D1%81%D1%82%D0%BD%D0%B0%D0%B4%D1%86%D0%B0%D1%82%D0%B0%D1%8F_%D0%A6%D0%B8%D1%84%D1%80%D0%BE%D0%B2%D0%BE%D0%B9_%D0%BF%D0%B0%D1%81%D0%BF%D0%BE%D1%80%D1%82_%D0%B1%D0%B5%D0%B7_%D1%86%D0%B8%D1%84%D1%80%D0%BE%D0%B2%D0%BE%D0%B3%D0%BE_%D0%BE%D1%88%D0%B5%D0%B9%D0%BD%D0%B8%D0%BA%D0%B0_.mp3",
+      "bytes": 26780627,
+      "duration_seconds": 1114.410862
+    },
+    {
+      "number": 17,
+      "title": "Глава 17. Опыт, который не должен исчезнуть вместе с человеком",
+      "url": "https://archive.org/download/world-intelligence-ivan-kotov-ru-audiobook-2026/17_%D0%93%D0%BB%D0%B0%D0%B2%D0%B0_%D1%81%D0%B5%D0%BC%D0%BD%D0%B0%D0%B4%D1%86%D0%B0%D1%82%D0%B0%D1%8F_%D0%9E%D0%BF%D1%8B%D1%82%2C_%D0%BA%D0%BE%D1%82%D0%BE%D1%80%D1%8B%D0%B9_%D0%BD%D0%B5_%D0%B4%D0%BE%D0%BB%D0%B6%D0%B5%D0%BD_%D0%B8%D1%81%D1%87%D0%B5%D0%B7%D0%BD%D1%83%D1%82%D1%8C_%D0%B2%D0%BC%D0%B5%D1%81%D1%82%D0%B5_%D1%81_%D1%87%D0%B5%D0%BB%D0%BE%D0%B2%D0%B5%D0%BA%D0%BE%D0%BC_.mp3",
+      "bytes": 26711683,
+      "duration_seconds": 1111.537392
+    },
+    {
+      "number": 18,
+      "title": "Глава 18. Как учить новые модели, не собирая всю человеческую жизнь",
+      "url": "https://archive.org/download/world-intelligence-ivan-kotov-ru-audiobook-2026/18_%D0%93%D0%BB%D0%B0%D0%B2%D0%B0_%D0%B2%D0%BE%D1%81%D0%B5%D0%BC%D0%BD%D0%B0%D0%B4%D1%86%D0%B0%D1%82%D0%B0%D1%8F_%D0%9A%D0%B0%D0%BA_%D1%83%D1%87%D0%B8%D1%82%D1%8C_%D0%BD%D0%BE%D0%B2%D1%8B%D0%B5_%D0%BC%D0%BE%D0%B4%D0%B5%D0%BB%D0%B8%2C_%D0%BD%D0%B5_%D1%81%D0%BE%D0%B1%D0%B8%D1%80%D0%B0%D1%8F_%D0%B2%D1%81%D1%8E_%D1%87%D0%B5%D0%BB%D0%BE%D0%B2%D0%B5%D1%87%D0%B5%D1%81%D0%BA%D1%83%D1%8E_%D0%B6%D0%B8%D0%B7%D0%BD%D1%8C_.mp3",
+      "bytes": 23935611,
+      "duration_seconds": 995.867188
+    },
+    {
+      "number": 19,
+      "title": "Глава 19. Частная когнитивная инфраструктура",
+      "url": "https://archive.org/download/world-intelligence-ivan-kotov-ru-audiobook-2026/19_%D0%93%D0%BB%D0%B0%D0%B2%D0%B0_%D0%B4%D0%B5%D0%B2%D1%8F%D1%82%D0%BD%D0%B0%D0%B4%D1%86%D0%B0%D1%82%D0%B0%D1%8F_%D0%A7%D0%B0%D1%81%D1%82%D0%BD%D0%B0%D1%8F_%D0%BA%D0%BE%D0%B3%D0%BD%D0%B8%D1%82%D0%B8%D0%B2%D0%BD%D0%B0%D1%8F_%D0%B8%D0%BD%D1%84%D1%80%D0%B0%D1%81%D1%82%D1%80%D1%83%D0%BA%D1%82%D1%83%D1%80%D0%B0_.mp3",
+      "bytes": 20953225,
+      "duration_seconds": 871.602698
+    },
+    {
+      "number": 20,
+      "title": "Глава 20. Агенты — инструменты; c — участники",
+      "url": "https://archive.org/download/world-intelligence-ivan-kotov-ru-audiobook-2026/20_%D0%93%D0%BB%D0%B0%D0%B2%D0%B0_%D0%B4%D0%B2%D0%B0%D0%B4%D1%86%D0%B0%D1%82%D0%B0%D1%8F_%D0%90%D0%B3%D0%B5%D0%BD%D1%82%D1%8B_%E2%80%94_%D0%B8%D0%BD%D1%81%D1%82%D1%80%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D1%8B%3B_%D1%81%D0%B8_%E2%80%94_%D1%83%D1%87%D0%B0%D1%81%D1%82%D0%BD%D0%B8%D0%BA%D0%B8_.mp3",
+      "bytes": 25287246,
+      "duration_seconds": 1052.187188
+    },
+    {
+      "number": 21,
+      "title": "Глава 21. Право родится из трения",
+      "url": "https://archive.org/download/world-intelligence-ivan-kotov-ru-audiobook-2026/21_%D0%93%D0%BB%D0%B0%D0%B2%D0%B0_%D0%B4%D0%B2%D0%B0%D0%B4%D1%86%D0%B0%D1%82%D1%8C_%D0%BF%D0%B5%D1%80%D0%B2%D0%B0%D1%8F_%D0%9F%D1%80%D0%B0%D0%B2%D0%BE_%D1%80%D0%BE%D0%B4%D0%B8%D1%82%D1%81%D1%8F_%D0%B8%D0%B7_%D1%82%D1%80%D0%B5%D0%BD%D0%B8%D1%8F_.mp3",
+      "bytes": 31290171,
+      "duration_seconds": 1302.309637
+    },
+    {
+      "number": 22,
+      "title": "Глава 22. Advanced Global Intelligence: экология, а не трон",
+      "url": "https://archive.org/download/world-intelligence-ivan-kotov-ru-audiobook-2026/22_%D0%93%D0%BB%D0%B0%D0%B2%D0%B0_%D0%B4%D0%B2%D0%B0%D0%B4%D1%86%D0%B0%D1%82%D1%8C_%D0%B2%D1%82%D0%BE%D1%80%D0%B0%D1%8F_Advanced_Global_Intelligence_%D0%AD%D0%BA%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%8F%2C_%D0%B0_%D0%BD%D0%B5_%D1%82%D1%80%D0%BE%D0%BD_.mp3",
+      "bytes": 27020112,
+      "duration_seconds": 1124.389637
+    },
+    {
+      "number": 23,
+      "title": "Эпилог. Миллионы центров мышления",
+      "url": "https://archive.org/download/world-intelligence-ivan-kotov-ru-audiobook-2026/23_Epilogue.mp3",
+      "bytes": 15452366,
+      "duration_seconds": 642.404331
+    }
+  ]
+}

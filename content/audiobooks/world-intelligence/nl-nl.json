@@ -1,0 +1,182 @@
+{
+  "title": "Wereldintelligentie",
+  "author": "Ivan Kotov",
+  "owner_email": "ester.legal@proton.me",
+  "language": "nl-NL",
+  "description": "Volledig Nederlandstalig luisterboek van Ivan Kotov met de proloog, hoofdstuk 1 tot en met 22 en de epiloog.\n\nHet boek verkent het geheugen en de continuïteit van AI, menselijke verantwoordelijkheid en de grenzen van de bevoegdheden van agentsystemen. Het introduceert het concept van temporele AI-aanwezigheid (TAP/c).\n\nSynthetische stem gegenereerd met ElevenLabs onder leiding van Ivan Kotov.",
+  "copyright": "© 2026 Ivan Kotov. Alle rechten voorbehouden. Gratis luisteren en downloaden voor persoonlijk, niet-commercieel gebruik.",
+  "book_url": "https://ivankotov.eu/world-intelligence/",
+  "cover_url": "https://archive.org/download/world-intelligence-ivan-kotov-nl-audiobook-2026/WORLD_INTELLIGENCE_COVER_ART_NL_3000x3000.png",
+  "published_at": "2026-11-22T19:16:30Z",
+  "explicit": false,
+  "tracks": [
+    {
+      "number": 0,
+      "title": "Proloog. Het boek dat ik miste",
+      "url": "https://archive.org/download/world-intelligence-ivan-kotov-nl-audiobook-2026/00_Proloog.mp3",
+      "bytes": 13235669,
+      "duration_seconds": 550.035351
+    },
+    {
+      "number": 1,
+      "title": "Hoofdstuk 1. Het kind, AI en het geprinte onderdeel",
+      "url": "https://archive.org/download/world-intelligence-ivan-kotov-nl-audiobook-2026/01_Het_kind%2C_A-I_en_het_geprinte_onderdeel_.mp3",
+      "bytes": 25041586,
+      "duration_seconds": 1041.947188
+    },
+    {
+      "number": 2,
+      "title": "Hoofdstuk 2. Het model berekent. De agent voert uit. c duurt voort",
+      "url": "https://archive.org/download/world-intelligence-ivan-kotov-nl-audiobook-2026/02_Het_model_berekent_De_agent_voert_uit_C_duurt_voort_.mp3",
+      "bytes": 25647850,
+      "duration_seconds": 1067.207596
+    },
+    {
+      "number": 3,
+      "title": "Hoofdstuk 3. Een miljoen tokens is nog steeds één ademtocht",
+      "url": "https://archive.org/download/world-intelligence-ivan-kotov-nl-audiobook-2026/03_Een_miljoen_tokens_is_nog_steeds_%C3%A9%C3%A9n_ademtocht_.mp3",
+      "bytes": 21975865,
+      "duration_seconds": 914.208413
+    },
+    {
+      "number": 4,
+      "title": "Hoofdstuk 4. c = a + b: geen optelsom, maar gereguleerde koppeling",
+      "url": "https://archive.org/download/world-intelligence-ivan-kotov-nl-audiobook-2026/04_C_is_gelijk_aan_A_plus_B_geen_optelsom%2C_maar_gereguleerde_koppeling_.mp3",
+      "bytes": 27605169,
+      "duration_seconds": 1148.761882
+    },
+    {
+      "number": 5,
+      "title": "Hoofdstuk 5. ANCHOR, inhoud en eigen vragen",
+      "url": "https://archive.org/download/world-intelligence-ivan-kotov-nl-audiobook-2026/05_Anchor%2C_inhoud_en_eigen_vragen_.mp3",
+      "bytes": 24070449,
+      "duration_seconds": 1001.483515
+    },
+    {
+      "number": 6,
+      "title": "Hoofdstuk 6. Geheugen is wat het systeem niet langer níét kan zijn",
+      "url": "https://archive.org/download/world-intelligence-ivan-kotov-nl-audiobook-2026/06_Geheugen_is_wat_het_systeem_niet_langer_n%C3%AD%C3%A9t_kan_zijn_.mp3",
+      "bytes": 22622247,
+      "duration_seconds": 941.140658
+    },
+    {
+      "number": 7,
+      "title": "Hoofdstuk 7. Dreaming: geheugen dat zichzelf verbindt",
+      "url": "https://archive.org/download/world-intelligence-ivan-kotov-nl-audiobook-2026/07_Dreaming_geheugen_dat_zichzelf_verbindt_.mp3",
+      "bytes": 22960778,
+      "duration_seconds": 955.24678
+    },
+    {
+      "number": 8,
+      "title": "Hoofdstuk 8. Het recht op traagheid, stilte en weigering",
+      "url": "https://archive.org/download/world-intelligence-ivan-kotov-nl-audiobook-2026/08_Het_recht_op_traagheid%2C_stilte_en_weigering_.mp3",
+      "bytes": 23125666,
+      "duration_seconds": 962.116984
+    },
+    {
+      "number": 9,
+      "title": "Hoofdstuk 9. L4: intelligentie betaalt voor haar bestaan",
+      "url": "https://archive.org/download/world-intelligence-ivan-kotov-nl-audiobook-2026/09_L4_intelligentie_betaalt_voor_haar_bestaan_.mp3",
+      "bytes": 22695588,
+      "duration_seconds": 944.196984
+    },
+    {
+      "number": 10,
+      "title": "Hoofdstuk 10. Witness, quarantaine en eerlijk stoppen",
+      "url": "https://archive.org/download/world-intelligence-ivan-kotov-nl-audiobook-2026/10_Witness%2C_quarantaine_en_eerlijk_stoppen_.mp3",
+      "bytes": 20627312,
+      "duration_seconds": 858.019025
+    },
+    {
+      "number": 11,
+      "title": "Hoofdstuk 11. Kinderen zullen niet alleen met AI, maar ook met c opgroeien",
+      "url": "https://archive.org/download/world-intelligence-ivan-kotov-nl-audiobook-2026/11_Kinderen_zullen_niet_alleen_met_A-I%2C_maar_ook_met_C_opgroeien_.mp3",
+      "bytes": 19100738,
+      "duration_seconds": 794.410862
+    },
+    {
+      "number": 12,
+      "title": "Hoofdstuk 12. Het Tamagotchi-effect",
+      "url": "https://archive.org/download/world-intelligence-ivan-kotov-nl-audiobook-2026/12_Het_Tamagotchi-effect_.mp3",
+      "bytes": 18602908,
+      "duration_seconds": 773.669637
+    },
+    {
+      "number": 13,
+      "title": "Hoofdstuk 13. Het huis is de ultieme test",
+      "url": "https://archive.org/download/world-intelligence-ivan-kotov-nl-audiobook-2026/13_Het_huis_is_de_ultieme_test_.mp3",
+      "bytes": 23463571,
+      "duration_seconds": 976.196984
+    },
+    {
+      "number": 14,
+      "title": "Hoofdstuk 14. Robots moeten worden opgevoed, niet uitgerold",
+      "url": "https://archive.org/download/world-intelligence-ivan-kotov-nl-audiobook-2026/14_Robots_moeten_worden_opgevoed%2C_niet_uitgerold_.mp3",
+      "bytes": 20396604,
+      "duration_seconds": 848.405964
+    },
+    {
+      "number": 15,
+      "title": "Hoofdstuk 15. Eén continuity, vele lichamen — en eerlijke eindigheid",
+      "url": "https://archive.org/download/world-intelligence-ivan-kotov-nl-audiobook-2026/15_E%C3%A9n_continuity%2C_vele_lichamen_%E2%80%94_en_eerlijke_eindigheid_.mp3",
+      "bytes": 25351313,
+      "duration_seconds": 1054.851678
+    },
+    {
+      "number": 16,
+      "title": "Hoofdstuk 16. Een digitaal paspoort zonder digitale halsband",
+      "url": "https://archive.org/download/world-intelligence-ivan-kotov-nl-audiobook-2026/16_Een_digitaal_paspoort_zonder_digitale_halsband_.mp3",
+      "bytes": 28225190,
+      "duration_seconds": 1174.596984
+    },
+    {
+      "number": 17,
+      "title": "Hoofdstuk 17. Ervaring die niet samen met de mens mag verdwijnen",
+      "url": "https://archive.org/download/world-intelligence-ivan-kotov-nl-audiobook-2026/17_Ervaring_die_niet_samen_met_de_mens_mag_verdwijnen_.mp3",
+      "bytes": 26961912,
+      "duration_seconds": 1121.960249
+    },
+    {
+      "number": 18,
+      "title": "Hoofdstuk 18. Nieuwe modellen trainen zonder het menselijk leven te oogsten",
+      "url": "https://archive.org/download/world-intelligence-ivan-kotov-nl-audiobook-2026/18_Nieuwe_modellen_trainen_zonder_het_menselijk_leven_te_oogsten_.mp3",
+      "bytes": 24266713,
+      "duration_seconds": 1009.659841
+    },
+    {
+      "number": 19,
+      "title": "Hoofdstuk 19. Private cognitieve infrastructuur",
+      "url": "https://archive.org/download/world-intelligence-ivan-kotov-nl-audiobook-2026/19_Private_cognitieve_infrastructuur_.mp3",
+      "bytes": 21192177,
+      "duration_seconds": 881.555351
+    },
+    {
+      "number": 20,
+      "title": "Hoofdstuk 20. Agenten zijn instrumenten; c zijn deelnemers",
+      "url": "https://archive.org/download/world-intelligence-ivan-kotov-nl-audiobook-2026/20_Agenten_zijn_instrumenten%3B_C_zijn_deelnemers_.mp3",
+      "bytes": 25484838,
+      "duration_seconds": 1060.41576
+    },
+    {
+      "number": 21,
+      "title": "Hoofdstuk 21. Het recht zal uit wrijving ontstaan",
+      "url": "https://archive.org/download/world-intelligence-ivan-kotov-nl-audiobook-2026/21_Het_recht_zal_uit_wrijving_ontstaan_.mp3",
+      "bytes": 31974272,
+      "duration_seconds": 1330.809229
+    },
+    {
+      "number": 22,
+      "title": "Hoofdstuk 22. Advanced Global Intelligence: een ecologie, geen troon",
+      "url": "https://archive.org/download/world-intelligence-ivan-kotov-nl-audiobook-2026/22_Advanced_Global_Intelligence_een_ecologie%2C_geen_troon_.mp3",
+      "bytes": 28096048,
+      "duration_seconds": 1169.21576
+    },
+    {
+      "number": 23,
+      "title": "Epiloog. Miljoenen centra van denken",
+      "url": "https://archive.org/download/world-intelligence-ivan-kotov-nl-audiobook-2026/23_Epiloog_Miljoenen_centra_van_denken_.mp3",
+      "bytes": 15531550,
+      "duration_seconds": 645.69576
+    }
+  ]
+}
