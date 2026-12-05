@@ -254,11 +254,34 @@
 }
 
 .section-links a:focus-visible,
+.wi-audio-catalogs summary:focus-visible,
 .archive-chip:focus-visible,
 .diary-search input:focus-visible,
 .diary-search-results a:focus-visible {
   outline: 3px solid color-mix(in srgb, var(--accent) 72%, #111);
   outline-offset: 3px;
+}
+
+.wi-audio-catalogs {
+  min-width: 0;
+  margin-block-start: 1rem;
+  border-block-start: 1px solid var(--line);
+}
+
+.wi-audio-catalogs summary {
+  min-block-size: 44px;
+  padding-block: 0.625rem;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.wi-audio-catalogs p {
+  margin: 0.25rem 0 0;
+  color: var(--muted);
+}
+
+.wi-audio-catalogs .section-links {
+  margin-block-start: 0.625rem;
 }
 
 .home-hero {
