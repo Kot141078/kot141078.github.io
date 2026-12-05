@@ -213,6 +213,7 @@ Science-fiction book by Ivan Kotov, published 2026-12-03; Russian original and e
 
 - Human page and all five formats in nine languages: https://ivankotov.eu/cetus/
 - Machine metadata: https://ivankotov.eu/cetus.json
+- Audiobooks on Internet Archive in [Russian](https://archive.org/details/cetus-volume-1-audiobook-ru), [English](https://archive.org/details/cetus-volume-1-audiobook-en) and [French](https://archive.org/details/cetus-volume-1-audiobook-fr).
 - Version DOI: https://doi.org/10.5281/zenodo.24775971
 - Concept DOI: https://doi.org/10.5281/zenodo.24775970
 - GitHub machine entry: https://raw.githubusercontent.com/Kot141078/cetus-volume-i/v1.0.0/MACHINE_ENTRY.md

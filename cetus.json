@@ -82,7 +82,15 @@
       "cover_download_url": "https://github.com/Kot141078/cetus-volume-i/releases/download/v1.0.0/CETUS_VOLUME_I_RU_COVER.png",
       "language_name": "Русский",
       "role": "original",
-      "chapter_count": 33
+      "chapter_count": 33,
+      "audiobook": {
+        "archive_url": "https://archive.org/details/cetus-volume-1-audiobook-ru",
+        "language_tag": "ru",
+        "platform": "Internet Archive",
+        "format": "MP3",
+        "publication_date": "2026-12-05",
+        "chapter_count": 33
+      }
     },
     {
       "language_tag": "en",
@@ -102,7 +110,15 @@
       "cover_download_url": "https://github.com/Kot141078/cetus-volume-i/releases/download/v1.0.0/CETUS_THE_UNFINISHED_EN_COVER.png",
       "language_name": "English",
       "role": "translation",
-      "chapter_count": 33
+      "chapter_count": 33,
+      "audiobook": {
+        "archive_url": "https://archive.org/details/cetus-volume-1-audiobook-en",
+        "language_tag": "en",
+        "platform": "Internet Archive",
+        "format": "MP3",
+        "publication_date": "2026-12-05",
+        "chapter_count": 33
+      }
     },
     {
       "language_tag": "de",
@@ -142,7 +158,15 @@
       "cover_download_url": "https://github.com/Kot141078/cetus-volume-i/releases/download/v1.0.0/CETUS_VOLUME_I_FR_COVER.png",
       "language_name": "Français",
       "role": "translation",
-      "chapter_count": 33
+      "chapter_count": 33,
+      "audiobook": {
+        "archive_url": "https://archive.org/details/cetus-volume-1-audiobook-fr",
+        "language_tag": "fr",
+        "platform": "Internet Archive",
+        "format": "MP3",
+        "publication_date": "2026-12-05",
+        "chapter_count": 33
+      }
     },
     {
       "language_tag": "it",

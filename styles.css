@@ -157,6 +157,21 @@
   background: transparent;
 }
 
+.cetus-page .cetus-edition-actions .cetus-audiobook-actions {
+  align-items: center;
+  flex-wrap: nowrap;
+}
+
+.cetus-page .cetus-edition-actions .cetus-audiobook-actions a {
+  flex: 0 1 auto;
+}
+
+.cetus-page .cetus-audiobook-platform {
+  color: var(--muted);
+  flex-shrink: 0;
+  font-size: 0.875rem;
+}
+
 @media (max-width: 900px) {
   .cetus-page .cetus-edition-grid {
     grid-template-columns: minmax(0, 1fr);
