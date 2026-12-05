@@ -1,0 +1,182 @@
+{
+  "title": "世界智能",
+  "author": "Ivan Kotov",
+  "owner_email": "ester.legal@proton.me",
+  "language": "zh-CN",
+  "description": "Ivan Kotov 创作的简体中文完整有声书，收录序言、第 1 至第 22 章和尾声。\n\n本书探讨人工智能的记忆与连续性、人类的责任以及智能体系统的权限边界，并介绍时间性 AI 在场（TAP/c）的概念。\n\n使用 ElevenLabs 合成语音，在作者 Ivan Kotov 指导下制作。",
+  "copyright": "© 2026 Ivan Kotov. 保留所有权利。可免费收听和下载，供个人非商业使用。",
+  "book_url": "https://ivankotov.eu/world-intelligence/",
+  "cover_url": "https://archive.org/download/world-intelligence-ivan-kotov-zh-cn-audiobook-2026/WORLD_INTELLIGENCE_COVER_ART_ZH-CN_3000x3000.png",
+  "published_at": "2026-11-22T17:12:40Z",
+  "explicit": false,
+  "tracks": [
+    {
+      "number": 0,
+      "title": "序言　我曾经缺少的那本书",
+      "url": "https://archive.org/download/world-intelligence-ivan-kotov-zh-cn-audiobook-2026/00_%E5%BA%8F%E8%A8%80%E3%80%82%E6%88%91%E6%9B%BE%E7%BB%8F%E7%BC%BA%E5%B0%91%E7%9A%84%E9%82%A3%E6%9C%AC%E4%B9%A6%E3%80%82.mp3",
+      "bytes": 11787072,
+      "duration_seconds": 489.744739
+    },
+    {
+      "number": 1,
+      "title": "第 1 章　孩子、AI 与打印出来的零件",
+      "url": "https://archive.org/download/world-intelligence-ivan-kotov-zh-cn-audiobook-2026/01_%E7%AC%AC%E4%B8%80%E7%AB%A0%E3%80%82%E5%AD%A9%E5%AD%90%E3%80%81%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E4%B8%8E%E6%89%93%E5%8D%B0%E5%87%BA%E6%9D%A5%E7%9A%84%E9%9B%B6%E4%BB%B6%E3%80%82.mp3",
+      "bytes": 22808676,
+      "duration_seconds": 948.977392
+    },
+    {
+      "number": 2,
+      "title": "第 2 章　模型计算。智能体执行。c 延续",
+      "url": "https://archive.org/download/world-intelligence-ivan-kotov-zh-cn-audiobook-2026/02_%E7%AC%AC%E4%BA%8C%E7%AB%A0%E3%80%82%E6%A8%A1%E5%9E%8B%E8%AE%A1%E7%AE%97%E3%80%82%E6%99%BA%E8%83%BD%E4%BD%93%E6%89%A7%E8%A1%8C%E3%80%82C_%E5%BB%B6%E7%BB%AD%E3%80%82.mp3",
+      "bytes": 23680117,
+      "duration_seconds": 985.287596
+    },
+    {
+      "number": 3,
+      "title": "第 3 章　一百万个 token，依然只是一口气",
+      "url": "https://archive.org/download/world-intelligence-ivan-kotov-zh-cn-audiobook-2026/03_%E7%AC%AC%E4%B8%89%E7%AB%A0%E3%80%82%E4%B8%80%E7%99%BE%E4%B8%87%E4%B8%AA%E8%AF%8D%E5%85%83%EF%BC%8C%E4%BE%9D%E7%84%B6%E5%8F%AA%E6%98%AF%E4%B8%80%E5%8F%A3%E6%B0%94%E3%80%82.mp3",
+      "bytes": 19782440,
+      "duration_seconds": 822.884331
+    },
+    {
+      "number": 4,
+      "title": "第 4 章　c = a + b：不是相加，而是受治理的绑定",
+      "url": "https://archive.org/download/world-intelligence-ivan-kotov-zh-cn-audiobook-2026/04_%E7%AC%AC%E5%9B%9B%E7%AB%A0%E3%80%82C_%E7%AD%89%E4%BA%8E_A_%E5%8A%A0_B%EF%BC%9A%E4%B8%8D%E6%98%AF%E7%9B%B8%E5%8A%A0%EF%BC%8C%E8%80%8C%E6%98%AF%E5%8F%97%E6%B2%BB%E7%90%86%E7%9A%84%E7%BB%91%E5%AE%9A%E3%80%82.mp3",
+      "bytes": 24204255,
+      "duration_seconds": 1007.125964
+    },
+    {
+      "number": 5,
+      "title": "第 5 章　ANCHOR、内容与自身的问题",
+      "url": "https://archive.org/download/world-intelligence-ivan-kotov-zh-cn-audiobook-2026/05_%E7%AC%AC%E4%BA%94%E7%AB%A0%E3%80%82%E9%94%9A%E7%82%B9%E3%80%81%E5%86%85%E5%AE%B9%E4%B8%8E%E8%87%AA%E8%BA%AB%E7%9A%84%E9%97%AE%E9%A2%98%E3%80%82.mp3",
+      "bytes": 21676413,
+      "duration_seconds": 901.800249
+    },
+    {
+      "number": 6,
+      "title": "第 6 章　记忆，是系统已经无法不成为的那一部分",
+      "url": "https://archive.org/download/world-intelligence-ivan-kotov-zh-cn-audiobook-2026/06_%E7%AC%AC%E5%85%AD%E7%AB%A0%E3%80%82%E8%AE%B0%E5%BF%86%EF%BC%8C%E6%98%AF%E7%B3%BB%E7%BB%9F%E5%B7%B2%E7%BB%8F%E6%97%A0%E6%B3%95%E4%B8%8D%E6%88%90%E4%B8%BA%E7%9A%84%E9%82%A3%E4%B8%80%E9%83%A8%E5%88%86%E3%80%82.mp3",
+      "bytes": 19156767,
+      "duration_seconds": 796.814127
+    },
+    {
+      "number": 7,
+      "title": "第 7 章　Dreaming：记忆把自身连接起来",
+      "url": "https://archive.org/download/world-intelligence-ivan-kotov-zh-cn-audiobook-2026/07_%E7%AC%AC%E4%B8%83%E7%AB%A0%E3%80%82%E6%A2%A6%E5%A2%83%E6%A8%A1%E5%BC%8F%EF%BC%9A%E8%AE%B0%E5%BF%86%E6%8A%8A%E8%87%AA%E8%BA%AB%E8%BF%9E%E6%8E%A5%E8%B5%B7%E6%9D%A5%E3%80%82.mp3",
+      "bytes": 20197473,
+      "duration_seconds": 840.177392
+    },
+    {
+      "number": 8,
+      "title": "第 8 章　缓慢、沉默与拒绝的权利",
+      "url": "https://archive.org/download/world-intelligence-ivan-kotov-zh-cn-audiobook-2026/08_%E7%AC%AC%E5%85%AB%E7%AB%A0%E3%80%82%E7%BC%93%E6%85%A2%E3%80%81%E6%B2%89%E9%BB%98%E4%B8%8E%E6%8B%92%E7%BB%9D%E7%9A%84%E6%9D%83%E5%88%A9%E3%80%82.mp3",
+      "bytes": 19932896,
+      "duration_seconds": 829.153719
+    },
+    {
+      "number": 9,
+      "title": "第 9 章　L4：智能为自身存在付出代价",
+      "url": "https://archive.org/download/world-intelligence-ivan-kotov-zh-cn-audiobook-2026/09_%E7%AC%AC%E4%B9%9D%E7%AB%A0%E3%80%82L_%E5%9B%9B%EF%BC%9A%E6%99%BA%E8%83%BD%E4%B8%BA%E8%87%AA%E8%BA%AB%E5%AD%98%E5%9C%A8%E4%BB%98%E5%87%BA%E4%BB%A3%E4%BB%B7%E3%80%82.mp3",
+      "bytes": 19965506,
+      "duration_seconds": 830.512086
+    },
+    {
+      "number": 10,
+      "title": "第 10 章　Witness（见证记录）、隔离与诚实停止",
+      "url": "https://archive.org/download/world-intelligence-ivan-kotov-zh-cn-audiobook-2026/10_%E7%AC%AC%E5%8D%81%E7%AB%A0%E3%80%82%E8%A7%81%E8%AF%81%E8%AE%B0%E5%BD%95%E3%80%81%E9%9A%94%E7%A6%BB%E4%B8%8E%E8%AF%9A%E5%AE%9E%E5%81%9C%E6%AD%A2%E3%80%82.mp3",
+      "bytes": 18437024,
+      "duration_seconds": 766.825556
+    },
+    {
+      "number": 11,
+      "title": "第 11 章　孩子将不只与 AI 一起长大，也会与 c 一起长大",
+      "url": "https://archive.org/download/world-intelligence-ivan-kotov-zh-cn-audiobook-2026/11_%E7%AC%AC%E5%8D%81%E4%B8%80%E7%AB%A0%E3%80%82%E5%AD%A9%E5%AD%90%E5%B0%86%E4%B8%8D%E5%8F%AA%E4%B8%8E%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E4%B8%80%E8%B5%B7%E9%95%BF%E5%A4%A7%EF%BC%8C%E4%B9%9F%E4%BC%9A%E4%B8%8E_C_%E4%B8%80%E8%B5%B7%E9%95%BF%E5%A4%A7%E3%80%82.mp3",
+      "bytes": 16990086,
+      "duration_seconds": 706.534943
+    },
+    {
+      "number": 12,
+      "title": "第 12 章　拓麻歌子效应",
+      "url": "https://archive.org/download/world-intelligence-ivan-kotov-zh-cn-audiobook-2026/12_%E7%AC%AC%E5%8D%81%E4%BA%8C%E7%AB%A0%E3%80%82%E6%8B%93%E9%BA%BB%E6%AD%8C%E5%AD%90%E6%95%88%E5%BA%94%E3%80%82.mp3",
+      "bytes": 16433313,
+      "duration_seconds": 683.338209
+    },
+    {
+      "number": 13,
+      "title": "第 13 章　家是最终的检验",
+      "url": "https://archive.org/download/world-intelligence-ivan-kotov-zh-cn-audiobook-2026/13_%E7%AC%AC%E5%8D%81%E4%B8%89%E7%AB%A0%E3%80%82%E5%AE%B6%E6%98%AF%E6%9C%80%E7%BB%88%E7%9A%84%E6%A3%80%E9%AA%8C%E3%80%82.mp3",
+      "bytes": 20835053,
+      "duration_seconds": 866.743923
+    },
+    {
+      "number": 14,
+      "title": "第 14 章　机器人应当被培养，而不是被部署",
+      "url": "https://archive.org/download/world-intelligence-ivan-kotov-zh-cn-audiobook-2026/14_%E7%AC%AC%E5%8D%81%E5%9B%9B%E7%AB%A0%E3%80%82%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%BA%94%E5%BD%93%E8%A2%AB%E5%9F%B9%E5%85%BB%EF%BC%8C%E8%80%8C%E4%B8%8D%E6%98%AF%E8%A2%AB%E9%83%A8%E7%BD%B2%E3%80%82.mp3",
+      "bytes": 17623897,
+      "duration_seconds": 732.944739
+    },
+    {
+      "number": 15,
+      "title": "第 15 章　同一延续，多个身体——以及诚实的有限性",
+      "url": "https://archive.org/download/world-intelligence-ivan-kotov-zh-cn-audiobook-2026/15_%E7%AC%AC%E5%8D%81%E4%BA%94%E7%AB%A0%E3%80%82%E5%90%8C%E4%B8%80%E5%BB%B6%E7%BB%AD%EF%BC%8C%E5%A4%9A%E4%B8%AA%E8%BA%AB%E4%BD%93%E2%80%94%E2%80%94%E4%BB%A5%E5%8F%8A%E8%AF%9A%E5%AE%9E%E7%9A%84%E6%9C%89%E9%99%90%E6%80%A7%E3%80%82.mp3",
+      "bytes": 21991791,
+      "duration_seconds": 914.939841
+    },
+    {
+      "number": 16,
+      "title": "第 16 章　数字护照，而非数字项圈",
+      "url": "https://archive.org/download/world-intelligence-ivan-kotov-zh-cn-audiobook-2026/16_%E7%AC%AC%E5%8D%81%E5%85%AD%E7%AB%A0%E3%80%82%E6%95%B0%E5%AD%97%E6%8A%A4%E7%85%A7%EF%BC%8C%E8%80%8C%E9%9D%9E%E6%95%B0%E5%AD%97%E9%A1%B9%E5%9C%88%E3%80%82.mp3",
+      "bytes": 24026810,
+      "duration_seconds": 999.733311
+    },
+    {
+      "number": 17,
+      "title": "第 17 章　不应随人一同消失的经验",
+      "url": "https://archive.org/download/world-intelligence-ivan-kotov-zh-cn-audiobook-2026/17_%E7%AC%AC%E5%8D%81%E4%B8%83%E7%AB%A0%E3%80%82%E4%B8%8D%E5%BA%94%E9%9A%8F%E4%BA%BA%E4%B8%80%E5%90%8C%E6%B6%88%E5%A4%B1%E7%9A%84%E7%BB%8F%E9%AA%8C%E3%80%82.mp3",
+      "bytes": 23503316,
+      "duration_seconds": 977.921066
+    },
+    {
+      "number": 18,
+      "title": "第 18 章　如何训练新模型，而不收集人的全部生活",
+      "url": "https://archive.org/download/world-intelligence-ivan-kotov-zh-cn-audiobook-2026/18_%E7%AC%AC%E5%8D%81%E5%85%AB%E7%AB%A0%E3%80%82%E5%A6%82%E4%BD%95%E8%AE%AD%E7%BB%83%E6%96%B0%E6%A8%A1%E5%9E%8B%EF%BC%8C%E8%80%8C%E4%B8%8D%E6%94%B6%E9%9B%86%E4%BA%BA%E7%9A%84%E5%85%A8%E9%83%A8%E7%94%9F%E6%B4%BB%E3%80%82.mp3",
+      "bytes": 21232565,
+      "duration_seconds": 883.305556
+    },
+    {
+      "number": 19,
+      "title": "第 19 章　私人认知基础设施",
+      "url": "https://archive.org/download/world-intelligence-ivan-kotov-zh-cn-audiobook-2026/19_%E7%AC%AC%E5%8D%81%E4%B9%9D%E7%AB%A0%E3%80%82%E7%A7%81%E4%BA%BA%E8%AE%A4%E7%9F%A5%E5%9F%BA%E7%A1%80%E8%AE%BE%E6%96%BD%E3%80%82.mp3",
+      "bytes": 18462720,
+      "duration_seconds": 767.896576
+    },
+    {
+      "number": 20,
+      "title": "第 20 章　智能体是工具；c 是参与者",
+      "url": "https://archive.org/download/world-intelligence-ivan-kotov-zh-cn-audiobook-2026/20_%E7%AC%AC%E4%BA%8C%E5%8D%81%E7%AB%A0%E3%80%82%E6%99%BA%E8%83%BD%E4%BD%93%E6%98%AF%E5%B7%A5%E5%85%B7%EF%BC%9BC_%E6%98%AF%E5%8F%82%E4%B8%8E%E8%80%85%E3%80%82.mp3",
+      "bytes": 22678894,
+      "duration_seconds": 943.570045
+    },
+    {
+      "number": 21,
+      "title": "第 21 章　法律将从摩擦中诞生",
+      "url": "https://archive.org/download/world-intelligence-ivan-kotov-zh-cn-audiobook-2026/21_%E7%AC%AC%E4%BA%8C%E5%8D%81%E4%B8%80%E7%AB%A0%E3%80%82%E6%B3%95%E5%BE%8B%E5%B0%86%E4%BB%8E%E6%91%A9%E6%93%A6%E4%B8%AD%E8%AF%9E%E7%94%9F%E3%80%82.mp3",
+      "bytes": 27570265,
+      "duration_seconds": 1147.377392
+    },
+    {
+      "number": 22,
+      "title": "第 22 章　Advanced Global Intelligence：生态，而非王座",
+      "url": "https://archive.org/download/world-intelligence-ivan-kotov-zh-cn-audiobook-2026/22_%E7%AC%AC%E4%BA%8C%E5%8D%81%E4%BA%8C%E7%AB%A0%E3%80%82%E5%85%88%E8%BF%9B%E5%85%A8%E7%90%83%E6%99%BA%E8%83%BD%EF%BC%9A%E7%94%9F%E6%80%81%EF%BC%8C%E8%80%8C%E9%9D%9E%E7%8E%8B%E5%BA%A7%E3%80%82.mp3",
+      "bytes": 24626176,
+      "duration_seconds": 1024.706372
+    },
+    {
+      "number": 23,
+      "title": "尾声　数百万个思想中心",
+      "url": "https://archive.org/download/world-intelligence-ivan-kotov-zh-cn-audiobook-2026/23_%E5%B0%BE%E5%A3%B0%E3%80%82%E6%95%B0%E7%99%BE%E4%B8%87%E4%B8%AA%E6%80%9D%E6%83%B3%E4%B8%AD%E5%BF%83%E3%80%82.mp3",
+      "bytes": 14434005,
+      "duration_seconds": 600.033719
+    }
+  ]
+}

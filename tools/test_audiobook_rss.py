@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+import hashlib
 import json
 import unittest
 from xml.etree import ElementTree as ET
@@ -34,14 +35,18 @@ class AudiobookRSSTest(unittest.TestCase):
         return render_feed("test-book", "zh-cn", self.metadata)
 
     def test_utf8_escaping_and_deterministic_output(self) -> None:
+        url = "https://example.org/%E5%BA%8F%E8%A8%80.mp3?edition=zh-CN&track=00"
+        self.metadata["tracks"][0]["url"] = url
         data = self.render()
         self.assertEqual(data, self.render())
         self.assertTrue(data.startswith(b'<?xml version="1.0" encoding="UTF-8"?>'))
         self.assertIn("序言 &amp; вступление".encode(), data)
         self.assertIn("Эпилог &lt;结束语&gt;".encode(), data)
+        self.assertIn(url.replace("&", "&amp;").encode(), data)
         root = ET.fromstring(data)
         self.assertEqual(root.get("version"), "2.0")
         self.assertEqual(root.findtext("channel/description"), self.metadata["description"])
+        self.assertEqual(root.find("channel/item/enclosure").get("url"), url)
         self.assertEqual(
             [x.text for x in root.findall("channel/item/title")],
             [x["title"] for x in self.metadata["tracks"]],
@@ -101,7 +106,10 @@ class AudiobookRSSTest(unittest.TestCase):
     def test_english_pilot_is_one_complete_book(self) -> None:
         source = ROOT / "content/audiobooks/world-intelligence/en-gb.json"
         config = json.loads(source.read_text(encoding="utf-8"))
-        root = ET.fromstring(render_feed("world-intelligence", "en-gb", config))
+        data = render_feed("world-intelligence", "en-gb", config)
+        self.assertEqual(hashlib.sha256(data).hexdigest(),
+                         "0d3402a919ba872873801868eab2b0ca8bd18ef320500f8f3d4eaaf23be8d415")
+        root = ET.fromstring(data)
         self.assertEqual(root.findtext("channel/language"), "en-GB")
         items = root.findall("channel/item")
         self.assertEqual(len(items), 24)
@@ -110,6 +118,32 @@ class AudiobookRSSTest(unittest.TestCase):
         self.assertEqual(len({x.findtext("guid") for x in items}), 24)
         self.assertTrue(items[0].findtext("title").startswith("Prologue. "))
         self.assertTrue(items[-1].findtext("title").startswith("Epilogue. "))
+
+    def test_world_intelligence_has_nine_complete_feeds_with_unique_guids(self) -> None:
+        languages = {"en-GB", "ru", "fr-FR", "de", "es", "nl-NL", "it-IT", "zh-CN", "pt-BR"}
+        locales = {language.lower() for language in languages}
+        configs = ROOT / "content/audiobooks/world-intelligence"
+        feeds = ROOT / "rss/world-intelligence"
+        self.assertEqual({path.stem for path in configs.glob("*.json")}, locales)
+        self.assertEqual({path.stem for path in feeds.glob("*.xml")}, locales)
+
+        guids = []
+        for language in sorted(languages):
+            with self.subTest(language=language):
+                path = feeds / f"{language.lower()}.xml"
+                channel = ET.parse(path).getroot().find("channel")
+                self.assertEqual(channel.findtext("language"), language)
+                self.assertEqual(channel.findtext("itunes:type", namespaces=NS), "serial")
+                items = channel.findall("item")
+                self.assertEqual([item.findtext("itunes:episode", namespaces=NS) for item in items],
+                                 [str(n) for n in range(1, 25)])
+                for item in items:
+                    guid = item.find("guid")
+                    self.assertIsNotNone(guid)
+                    self.assertEqual(guid.get("isPermaLink"), "false")
+                    self.assertTrue(guid.text and guid.text.startswith("urn:uuid:"))
+                    guids.append(guid.text)
+        self.assertEqual(len(set(guids)), 216)
 
 
 if __name__ == "__main__":

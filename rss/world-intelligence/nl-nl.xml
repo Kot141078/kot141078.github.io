@@ -1,0 +1,272 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Wereldintelligentie</title>
+    <description>Volledig Nederlandstalig luisterboek van Ivan Kotov met de proloog, hoofdstuk 1 tot en met 22 en de epiloog.
+
+Het boek verkent het geheugen en de continuïteit van AI, menselijke verantwoordelijkheid en de grenzen van de bevoegdheden van agentsystemen. Het introduceert het concept van temporele AI-aanwezigheid (TAP/c).
+
+Synthetische stem gegenereerd met ElevenLabs onder leiding van Ivan Kotov.</description>
+    <language>nl-NL</language>
+    <copyright>© 2026 Ivan Kotov. Alle rechten voorbehouden. Gratis luisteren en downloaden voor persoonlijk, niet-commercieel gebruik.</copyright>
+    <link>https://ivankotov.eu/world-intelligence/</link>
+    <pubDate>Sun, 22 Nov 2026 19:16:30 +0000</pubDate>
+    <atom:link href="https://ivankotov.eu/rss/world-intelligence/nl-nl.xml" rel="self" type="application/rss+xml" />
+    <image>
+      <url>https://archive.org/download/world-intelligence-ivan-kotov-nl-audiobook-2026/WORLD_INTELLIGENCE_COVER_ART_NL_3000x3000.png</url>
+      <title>Wereldintelligentie</title>
+      <link>https://ivankotov.eu/world-intelligence/</link>
+    </image>
+    <itunes:image href="https://archive.org/download/world-intelligence-ivan-kotov-nl-audiobook-2026/WORLD_INTELLIGENCE_COVER_ART_NL_3000x3000.png" />
+    <itunes:author>Ivan Kotov</itunes:author>
+    <itunes:type>serial</itunes:type>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:category text="Arts">
+      <itunes:category text="Books" />
+    </itunes:category>
+    <itunes:owner>
+      <itunes:name>Ivan Kotov</itunes:name>
+      <itunes:email>ester.legal@proton.me</itunes:email>
+    </itunes:owner>
+    <item>
+      <title>Proloog. Het boek dat ik miste</title>
+      <guid isPermaLink="false">urn:uuid:373e40fc-3cbc-598e-9a6d-c02453c29537</guid>
+      <pubDate>Sun, 22 Nov 2026 19:16:30 +0000</pubDate>
+      <enclosure url="https://archive.org/download/world-intelligence-ivan-kotov-nl-audiobook-2026/00_Proloog.mp3" length="13235669" type="audio/mpeg" />
+      <itunes:season>1</itunes:season>
+      <itunes:episode>1</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>550</itunes:duration>
+    </item>
+    <item>
+      <title>Hoofdstuk 1. Het kind, AI en het geprinte onderdeel</title>
+      <guid isPermaLink="false">urn:uuid:8928ec97-2958-5fa4-b67d-cb49a88e853c</guid>
+      <pubDate>Sun, 22 Nov 2026 19:16:30 +0000</pubDate>
+      <enclosure url="https://archive.org/download/world-intelligence-ivan-kotov-nl-audiobook-2026/01_Het_kind%2C_A-I_en_het_geprinte_onderdeel_.mp3" length="25041586" type="audio/mpeg" />
+      <itunes:season>1</itunes:season>
+      <itunes:episode>2</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>1042</itunes:duration>
+    </item>
+    <item>
+      <title>Hoofdstuk 2. Het model berekent. De agent voert uit. c duurt voort</title>
+      <guid isPermaLink="false">urn:uuid:f4e1b665-6e3d-5a7e-99f5-b37b72556380</guid>
+      <pubDate>Sun, 22 Nov 2026 19:16:30 +0000</pubDate>
+      <enclosure url="https://archive.org/download/world-intelligence-ivan-kotov-nl-audiobook-2026/02_Het_model_berekent_De_agent_voert_uit_C_duurt_voort_.mp3" length="25647850" type="audio/mpeg" />
+      <itunes:season>1</itunes:season>
+      <itunes:episode>3</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>1067</itunes:duration>
+    </item>
+    <item>
+      <title>Hoofdstuk 3. Een miljoen tokens is nog steeds één ademtocht</title>
+      <guid isPermaLink="false">urn:uuid:babf8d14-20c9-5c50-9d35-2f2130a9c132</guid>
+      <pubDate>Sun, 22 Nov 2026 19:16:30 +0000</pubDate>
+      <enclosure url="https://archive.org/download/world-intelligence-ivan-kotov-nl-audiobook-2026/03_Een_miljoen_tokens_is_nog_steeds_%C3%A9%C3%A9n_ademtocht_.mp3" length="21975865" type="audio/mpeg" />
+      <itunes:season>1</itunes:season>
+      <itunes:episode>4</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>914</itunes:duration>
+    </item>
+    <item>
+      <title>Hoofdstuk 4. c = a + b: geen optelsom, maar gereguleerde koppeling</title>
+      <guid isPermaLink="false">urn:uuid:26e61d0d-5c0b-5b52-97a7-f79980dff018</guid>
+      <pubDate>Sun, 22 Nov 2026 19:16:30 +0000</pubDate>
+      <enclosure url="https://archive.org/download/world-intelligence-ivan-kotov-nl-audiobook-2026/04_C_is_gelijk_aan_A_plus_B_geen_optelsom%2C_maar_gereguleerde_koppeling_.mp3" length="27605169" type="audio/mpeg" />
+      <itunes:season>1</itunes:season>
+      <itunes:episode>5</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>1149</itunes:duration>
+    </item>
+    <item>
+      <title>Hoofdstuk 5. ANCHOR, inhoud en eigen vragen</title>
+      <guid isPermaLink="false">urn:uuid:a5403a84-3327-5d3a-9d31-1164c8afdf9b</guid>
+      <pubDate>Sun, 22 Nov 2026 19:16:30 +0000</pubDate>
+      <enclosure url="https://archive.org/download/world-intelligence-ivan-kotov-nl-audiobook-2026/05_Anchor%2C_inhoud_en_eigen_vragen_.mp3" length="24070449" type="audio/mpeg" />
+      <itunes:season>1</itunes:season>
+      <itunes:episode>6</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>1001</itunes:duration>
+    </item>
+    <item>
+      <title>Hoofdstuk 6. Geheugen is wat het systeem niet langer níét kan zijn</title>
+      <guid isPermaLink="false">urn:uuid:937407fd-2a97-5254-9e05-4bac8781fc9d</guid>
+      <pubDate>Sun, 22 Nov 2026 19:16:30 +0000</pubDate>
+      <enclosure url="https://archive.org/download/world-intelligence-ivan-kotov-nl-audiobook-2026/06_Geheugen_is_wat_het_systeem_niet_langer_n%C3%AD%C3%A9t_kan_zijn_.mp3" length="22622247" type="audio/mpeg" />
+      <itunes:season>1</itunes:season>
+      <itunes:episode>7</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>941</itunes:duration>
+    </item>
+    <item>
+      <title>Hoofdstuk 7. Dreaming: geheugen dat zichzelf verbindt</title>
+      <guid isPermaLink="false">urn:uuid:d5ec1c5b-a069-5ac4-97fd-591a5619a3cc</guid>
+      <pubDate>Sun, 22 Nov 2026 19:16:30 +0000</pubDate>
+      <enclosure url="https://archive.org/download/world-intelligence-ivan-kotov-nl-audiobook-2026/07_Dreaming_geheugen_dat_zichzelf_verbindt_.mp3" length="22960778" type="audio/mpeg" />
+      <itunes:season>1</itunes:season>
+      <itunes:episode>8</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>955</itunes:duration>
+    </item>
+    <item>
+      <title>Hoofdstuk 8. Het recht op traagheid, stilte en weigering</title>
+      <guid isPermaLink="false">urn:uuid:d824d811-4ab5-56f7-a56f-8206ec21a5d2</guid>
+      <pubDate>Sun, 22 Nov 2026 19:16:30 +0000</pubDate>
+      <enclosure url="https://archive.org/download/world-intelligence-ivan-kotov-nl-audiobook-2026/08_Het_recht_op_traagheid%2C_stilte_en_weigering_.mp3" length="23125666" type="audio/mpeg" />
+      <itunes:season>1</itunes:season>
+      <itunes:episode>9</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>962</itunes:duration>
+    </item>
+    <item>
+      <title>Hoofdstuk 9. L4: intelligentie betaalt voor haar bestaan</title>
+      <guid isPermaLink="false">urn:uuid:4d94aca4-6689-53c1-8d56-9dd3879ada0a</guid>
+      <pubDate>Sun, 22 Nov 2026 19:16:30 +0000</pubDate>
+      <enclosure url="https://archive.org/download/world-intelligence-ivan-kotov-nl-audiobook-2026/09_L4_intelligentie_betaalt_voor_haar_bestaan_.mp3" length="22695588" type="audio/mpeg" />
+      <itunes:season>1</itunes:season>
+      <itunes:episode>10</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>944</itunes:duration>
+    </item>
+    <item>
+      <title>Hoofdstuk 10. Witness, quarantaine en eerlijk stoppen</title>
+      <guid isPermaLink="false">urn:uuid:ecc558eb-06c9-5cfb-bac4-a3554763582e</guid>
+      <pubDate>Sun, 22 Nov 2026 19:16:30 +0000</pubDate>
+      <enclosure url="https://archive.org/download/world-intelligence-ivan-kotov-nl-audiobook-2026/10_Witness%2C_quarantaine_en_eerlijk_stoppen_.mp3" length="20627312" type="audio/mpeg" />
+      <itunes:season>1</itunes:season>
+      <itunes:episode>11</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>858</itunes:duration>
+    </item>
+    <item>
+      <title>Hoofdstuk 11. Kinderen zullen niet alleen met AI, maar ook met c opgroeien</title>
+      <guid isPermaLink="false">urn:uuid:a163ac68-a4e7-56ff-85e2-f37ee8426d3d</guid>
+      <pubDate>Sun, 22 Nov 2026 19:16:30 +0000</pubDate>
+      <enclosure url="https://archive.org/download/world-intelligence-ivan-kotov-nl-audiobook-2026/11_Kinderen_zullen_niet_alleen_met_A-I%2C_maar_ook_met_C_opgroeien_.mp3" length="19100738" type="audio/mpeg" />
+      <itunes:season>1</itunes:season>
+      <itunes:episode>12</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>794</itunes:duration>
+    </item>
+    <item>
+      <title>Hoofdstuk 12. Het Tamagotchi-effect</title>
+      <guid isPermaLink="false">urn:uuid:49e99035-364e-5226-9f9d-6ce49f1e0621</guid>
+      <pubDate>Sun, 22 Nov 2026 19:16:30 +0000</pubDate>
+      <enclosure url="https://archive.org/download/world-intelligence-ivan-kotov-nl-audiobook-2026/12_Het_Tamagotchi-effect_.mp3" length="18602908" type="audio/mpeg" />
+      <itunes:season>1</itunes:season>
+      <itunes:episode>13</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>774</itunes:duration>
+    </item>
+    <item>
+      <title>Hoofdstuk 13. Het huis is de ultieme test</title>
+      <guid isPermaLink="false">urn:uuid:95360b90-36ab-589b-9e99-9d9461bd3573</guid>
+      <pubDate>Sun, 22 Nov 2026 19:16:30 +0000</pubDate>
+      <enclosure url="https://archive.org/download/world-intelligence-ivan-kotov-nl-audiobook-2026/13_Het_huis_is_de_ultieme_test_.mp3" length="23463571" type="audio/mpeg" />
+      <itunes:season>1</itunes:season>
+      <itunes:episode>14</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>976</itunes:duration>
+    </item>
+    <item>
+      <title>Hoofdstuk 14. Robots moeten worden opgevoed, niet uitgerold</title>
+      <guid isPermaLink="false">urn:uuid:00d3b8b5-eb67-50f3-ba83-0d6cf4cd4a86</guid>
+      <pubDate>Sun, 22 Nov 2026 19:16:30 +0000</pubDate>
+      <enclosure url="https://archive.org/download/world-intelligence-ivan-kotov-nl-audiobook-2026/14_Robots_moeten_worden_opgevoed%2C_niet_uitgerold_.mp3" length="20396604" type="audio/mpeg" />
+      <itunes:season>1</itunes:season>
+      <itunes:episode>15</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>848</itunes:duration>
+    </item>
+    <item>
+      <title>Hoofdstuk 15. Eén continuity, vele lichamen — en eerlijke eindigheid</title>
+      <guid isPermaLink="false">urn:uuid:e3f7a10e-855f-57cb-ac6b-aecfaae2dd66</guid>
+      <pubDate>Sun, 22 Nov 2026 19:16:30 +0000</pubDate>
+      <enclosure url="https://archive.org/download/world-intelligence-ivan-kotov-nl-audiobook-2026/15_E%C3%A9n_continuity%2C_vele_lichamen_%E2%80%94_en_eerlijke_eindigheid_.mp3" length="25351313" type="audio/mpeg" />
+      <itunes:season>1</itunes:season>
+      <itunes:episode>16</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>1055</itunes:duration>
+    </item>
+    <item>
+      <title>Hoofdstuk 16. Een digitaal paspoort zonder digitale halsband</title>
+      <guid isPermaLink="false">urn:uuid:652b57a3-82a2-56a1-a633-f06b09c32ce4</guid>
+      <pubDate>Sun, 22 Nov 2026 19:16:30 +0000</pubDate>
+      <enclosure url="https://archive.org/download/world-intelligence-ivan-kotov-nl-audiobook-2026/16_Een_digitaal_paspoort_zonder_digitale_halsband_.mp3" length="28225190" type="audio/mpeg" />
+      <itunes:season>1</itunes:season>
+      <itunes:episode>17</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>1175</itunes:duration>
+    </item>
+    <item>
+      <title>Hoofdstuk 17. Ervaring die niet samen met de mens mag verdwijnen</title>
+      <guid isPermaLink="false">urn:uuid:bcb109fb-64d7-56e0-bd8c-831f6a0c7aee</guid>
+      <pubDate>Sun, 22 Nov 2026 19:16:30 +0000</pubDate>
+      <enclosure url="https://archive.org/download/world-intelligence-ivan-kotov-nl-audiobook-2026/17_Ervaring_die_niet_samen_met_de_mens_mag_verdwijnen_.mp3" length="26961912" type="audio/mpeg" />
+      <itunes:season>1</itunes:season>
+      <itunes:episode>18</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>1122</itunes:duration>
+    </item>
+    <item>
+      <title>Hoofdstuk 18. Nieuwe modellen trainen zonder het menselijk leven te oogsten</title>
+      <guid isPermaLink="false">urn:uuid:c780a7cd-15fc-5118-a342-c231c9240d6e</guid>
+      <pubDate>Sun, 22 Nov 2026 19:16:30 +0000</pubDate>
+      <enclosure url="https://archive.org/download/world-intelligence-ivan-kotov-nl-audiobook-2026/18_Nieuwe_modellen_trainen_zonder_het_menselijk_leven_te_oogsten_.mp3" length="24266713" type="audio/mpeg" />
+      <itunes:season>1</itunes:season>
+      <itunes:episode>19</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>1010</itunes:duration>
+    </item>
+    <item>
+      <title>Hoofdstuk 19. Private cognitieve infrastructuur</title>
+      <guid isPermaLink="false">urn:uuid:78fbda84-1133-54a9-a401-463aa24e4723</guid>
+      <pubDate>Sun, 22 Nov 2026 19:16:30 +0000</pubDate>
+      <enclosure url="https://archive.org/download/world-intelligence-ivan-kotov-nl-audiobook-2026/19_Private_cognitieve_infrastructuur_.mp3" length="21192177" type="audio/mpeg" />
+      <itunes:season>1</itunes:season>
+      <itunes:episode>20</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>882</itunes:duration>
+    </item>
+    <item>
+      <title>Hoofdstuk 20. Agenten zijn instrumenten; c zijn deelnemers</title>
+      <guid isPermaLink="false">urn:uuid:58b51471-b43c-5253-816a-90c72de0aff4</guid>
+      <pubDate>Sun, 22 Nov 2026 19:16:30 +0000</pubDate>
+      <enclosure url="https://archive.org/download/world-intelligence-ivan-kotov-nl-audiobook-2026/20_Agenten_zijn_instrumenten%3B_C_zijn_deelnemers_.mp3" length="25484838" type="audio/mpeg" />
+      <itunes:season>1</itunes:season>
+      <itunes:episode>21</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>1060</itunes:duration>
+    </item>
+    <item>
+      <title>Hoofdstuk 21. Het recht zal uit wrijving ontstaan</title>
+      <guid isPermaLink="false">urn:uuid:f8781206-5cd5-53f1-baaa-ed18ec36fdf4</guid>
+      <pubDate>Sun, 22 Nov 2026 19:16:30 +0000</pubDate>
+      <enclosure url="https://archive.org/download/world-intelligence-ivan-kotov-nl-audiobook-2026/21_Het_recht_zal_uit_wrijving_ontstaan_.mp3" length="31974272" type="audio/mpeg" />
+      <itunes:season>1</itunes:season>
+      <itunes:episode>22</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>1331</itunes:duration>
+    </item>
+    <item>
+      <title>Hoofdstuk 22. Advanced Global Intelligence: een ecologie, geen troon</title>
+      <guid isPermaLink="false">urn:uuid:4adeb7b2-78e4-5ec9-b204-06776e9101da</guid>
+      <pubDate>Sun, 22 Nov 2026 19:16:30 +0000</pubDate>
+      <enclosure url="https://archive.org/download/world-intelligence-ivan-kotov-nl-audiobook-2026/22_Advanced_Global_Intelligence_een_ecologie%2C_geen_troon_.mp3" length="28096048" type="audio/mpeg" />
+      <itunes:season>1</itunes:season>
+      <itunes:episode>23</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>1169</itunes:duration>
+    </item>
+    <item>
+      <title>Epiloog. Miljoenen centra van denken</title>
+      <guid isPermaLink="false">urn:uuid:8a714038-1611-5fa1-9f95-1c4010a46cf1</guid>
+      <pubDate>Sun, 22 Nov 2026 19:16:30 +0000</pubDate>
+      <enclosure url="https://archive.org/download/world-intelligence-ivan-kotov-nl-audiobook-2026/23_Epiloog_Miljoenen_centra_van_denken_.mp3" length="15531550" type="audio/mpeg" />
+      <itunes:season>1</itunes:season>
+      <itunes:episode>24</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>646</itunes:duration>
+    </item>
+  </channel>
+</rss>
