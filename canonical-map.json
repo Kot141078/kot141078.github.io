@@ -417,12 +417,13 @@
       "id": "qubit-of-hope-volume-ii",
       "title": "Qubit of Hope — Volume II",
       "url": "https://ivankotov.eu/qubit-of-hope-volume-ii/",
-      "summary": "Narrative continuation node for the second volume of Qubit of Hope.",
+      "summary": "Second volume of the Qubit of Hope trilogy, with seven reading editions and an English audiobook.",
       "version": "1.0.2",
       "version_doi": "10.5281/zenodo.21506200",
       "concept_doi": "10.5281/zenodo.21506199",
       "repository": "https://github.com/Kot141078/qubit-of-hope-volume-ii",
       "release": "https://github.com/Kot141078/qubit-of-hope-volume-ii/releases/tag/v1.0.2",
+      "machine_data": "https://ivankotov.eu/qubit-of-hope-volume-ii.json",
       "not": [
         "a detached standalone theory layer",
         "a substitute for the protocol layer"

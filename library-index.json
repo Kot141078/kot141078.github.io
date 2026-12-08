@@ -909,6 +909,7 @@
       "version": "1.0.2",
       "version_doi": "10.5281/zenodo.21506200",
       "concept_doi": "10.5281/zenodo.21506199",
+      "machine_data": "https://ivankotov.eu/qubit-of-hope-volume-ii.json",
       "type": "book"
     },
     {

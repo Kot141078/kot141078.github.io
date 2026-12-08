@@ -1071,6 +1071,22 @@
       "note": "Confirmed repository download matrix for seven language bundles."
     },
     {
+      "object": "Qubit of Hope — Volume II",
+      "surface": "Volume II reading page",
+      "format": "md + pdf + epub + fb2",
+      "language": "multilingual",
+      "url": "https://ivankotov.eu/qubit-of-hope-volume-ii/#editions",
+      "note": "Seven language editions."
+    },
+    {
+      "object": "Qubit of Hope — Volume II",
+      "surface": "Internet Archive audiobook",
+      "format": "audio/mpeg",
+      "language": "en",
+      "url": "https://archive.org/details/qubit-of-hope-volume-ii-english-audiobook",
+      "note": "34 chapter tracks."
+    },
+    {
       "object": "Qubit of Hope — Volume III",
       "surface": "GitHub release v1.0.2",
       "format": "release page",

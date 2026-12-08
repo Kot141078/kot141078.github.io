@@ -5,7 +5,7 @@
   "volume": 2,
   "series": "Qubit of Hope / Кубит надежды",
   "series_page": "https://ivankotov.eu/qubit-of-hope/",
-  "summary": "Volume II of the separately published three-volume Qubit of Hope trilogy.",
+  "summary": "Mark investigates the mysterious Line in his glass in Ivan Kotov’s science-fiction trilogy. Read Volume II in seven languages or listen in English.",
   "source_repo": "https://github.com/Kot141078/qubit-of-hope-volume-ii",
   "current_release": "https://github.com/Kot141078/qubit-of-hope-volume-ii/releases/tag/v1.0.2",
   "first_release": "https://github.com/Kot141078/qubit-of-hope-volume-ii/releases/tag/v1.0.0",
@@ -14,7 +14,7 @@
   "version_doi": "10.5281/zenodo.21506200",
   "concept_doi": "10.5281/zenodo.21506199",
   "zenodo": "https://zenodo.org/records/21506200",
-  "downloads": "https://github.com/Kot141078/qubit-of-hope-volume-ii/blob/main/DOWNLOADS.md",
+  "downloads": "https://github.com/Kot141078/qubit-of-hope-volume-ii/blob/v1.0.2/DOWNLOADS.md",
   "previous_page": "https://ivankotov.eu/qubit-of-hope-volume-i/",
   "next_page": "https://ivankotov.eu/qubit-of-hope-volume-iii/",
   "related_pages": [
@@ -25,7 +25,7 @@
     "https://ivankotov.eu/downloads/",
     "https://ivankotov.eu/reading-path/"
   ],
-  "cover": "https://ivankotov.eu/assets/media/qubit-of-hope-volume-ii-cover.png",
+  "cover": "https://ivankotov.eu/assets/media/qubit-of-hope-volume-ii/cover-en.webp",
   "languages": [
     "ru",
     "en",
@@ -44,5 +44,140 @@
   "license_title": "All Rights Reserved",
   "license_url": "https://github.com/Kot141078/qubit-of-hope-volume-ii/blob/main/LICENSE.txt",
   "rights_summary": "Public reading and personal local download are allowed. Redistribution, mirroring, translation, derivative works, audiobook or synthetic-voice production, media adaptation, republication under another license, and commercial reuse require prior written permission.",
-  "post_deposit_note": "Post-deposit DOI synchronization. No literary text or cover artwork changed."
+  "post_deposit_note": "Post-deposit DOI synchronization. No literary text or cover artwork changed.",
+  "description": "In his Amsterdam workshop, Mark continues to investigate the mysterious Line that appeared within his glass. Reproducing its unusual behaviour proves far more difficult than he imagined, and records of abandoned experiments from decades earlier suggest that he may not be the first to encounter it.\n\nWith Esther and their non-biological companions, Mark begins to uncover the history behind the phenomenon. As their investigation progresses, questions of memory, identity and continuity acquire consequences that reach far beyond the workshop.\n\nMeanwhile, Mark remains a father struggling with the absence of his daughter. His ordinary life continues alongside a discovery that demands increasingly difficult decisions.\n\nAs institutional pressure grows, Mark and Esther must confront a fundamental question: can a living presence be preserved without replacing it with a copy?\n\nQubit of Hope — Volume II continues Ivan Kotov’s literary science-fiction trilogy.",
+  "author": "Ivan Kotov",
+  "genre": "Science fiction",
+  "first_publication_date": "2026-04-17",
+  "release_date": "2026-07-22",
+  "source_commit": "69f774a15ece23a0922a97faff4fd0ce803e470f",
+  "hero_image": {
+    "url": "https://ivankotov.eu/assets/media/qubit-of-hope-volume-ii/hero.webp",
+    "width": 1200,
+    "height": 1200,
+    "alt": "Qubit of Hope, Volume II artwork with two people beside an Amsterdam canal at night"
+  },
+  "editions": [
+    {
+      "language_tag": "ru",
+      "language_name": "Русский",
+      "title": "Кубит надежды — Том II",
+      "page_url": "https://ivankotov.eu/qubit-of-hope-volume-ii/#ru",
+      "role": "original",
+      "read_url": "https://github.com/Kot141078/qubit-of-hope-volume-ii/blob/v1.0.2/editions/ru/md/Kubit_nadezhdy_Tom_II_ru.md",
+      "raw_markdown_url": "https://raw.githubusercontent.com/Kot141078/qubit-of-hope-volume-ii/v1.0.2/editions/ru/md/Kubit_nadezhdy_Tom_II_ru.md",
+      "download_urls": {
+        "md": "https://raw.githubusercontent.com/Kot141078/qubit-of-hope-volume-ii/v1.0.2/editions/ru/md/Kubit_nadezhdy_Tom_II_ru.md",
+        "pdf": "https://raw.githubusercontent.com/Kot141078/qubit-of-hope-volume-ii/v1.0.2/editions/ru/pdf/Kubit_nadezhdy_Tom_II_ru.pdf",
+        "epub": "https://raw.githubusercontent.com/Kot141078/qubit-of-hope-volume-ii/v1.0.2/editions/ru/epub/Kubit_nadezhdy_Tom_II_ru.epub",
+        "fb2": "https://raw.githubusercontent.com/Kot141078/qubit-of-hope-volume-ii/v1.0.2/editions/ru/fb2/Kubit_nadezhdy_Tom_II_ru.fb2"
+      },
+      "cover_url": "https://ivankotov.eu/assets/media/qubit-of-hope-volume-ii/cover-ru.webp"
+    },
+    {
+      "language_tag": "en",
+      "language_name": "English",
+      "title": "Qubit of Hope — Volume II",
+      "page_url": "https://ivankotov.eu/qubit-of-hope-volume-ii/#en",
+      "role": "translation",
+      "read_url": "https://github.com/Kot141078/qubit-of-hope-volume-ii/blob/v1.0.2/editions/en/md/Qubit_of_Hope_Volume_II_en.md",
+      "raw_markdown_url": "https://raw.githubusercontent.com/Kot141078/qubit-of-hope-volume-ii/v1.0.2/editions/en/md/Qubit_of_Hope_Volume_II_en.md",
+      "download_urls": {
+        "md": "https://raw.githubusercontent.com/Kot141078/qubit-of-hope-volume-ii/v1.0.2/editions/en/md/Qubit_of_Hope_Volume_II_en.md",
+        "pdf": "https://raw.githubusercontent.com/Kot141078/qubit-of-hope-volume-ii/v1.0.2/editions/en/pdf/Qubit_of_Hope_Volume_II_en.pdf",
+        "epub": "https://raw.githubusercontent.com/Kot141078/qubit-of-hope-volume-ii/v1.0.2/editions/en/epub/Qubit_of_Hope_Volume_II_en.epub",
+        "fb2": "https://raw.githubusercontent.com/Kot141078/qubit-of-hope-volume-ii/v1.0.2/editions/en/fb2/Qubit_of_Hope_Volume_II_en.fb2"
+      },
+      "cover_url": "https://ivankotov.eu/assets/media/qubit-of-hope-volume-ii/cover-en.webp",
+      "audiobook": {
+        "archive_url": "https://archive.org/details/qubit-of-hope-volume-ii-english-audiobook",
+        "language_tag": "en",
+        "platform": "Internet Archive",
+        "format": "MP3",
+        "chapter_count": 34,
+        "narration": "ElevenLabs",
+        "archive_upload_date": "2026-12-08"
+      }
+    },
+    {
+      "language_tag": "fr",
+      "language_name": "Français",
+      "title": "Qubit de l’espoir — Tome II",
+      "page_url": "https://ivankotov.eu/qubit-of-hope-volume-ii/#fr",
+      "role": "translation",
+      "read_url": "https://github.com/Kot141078/qubit-of-hope-volume-ii/blob/v1.0.2/editions/fr/md/Qubit_d_espoir_Tome_II_fr.md",
+      "raw_markdown_url": "https://raw.githubusercontent.com/Kot141078/qubit-of-hope-volume-ii/v1.0.2/editions/fr/md/Qubit_d_espoir_Tome_II_fr.md",
+      "download_urls": {
+        "md": "https://raw.githubusercontent.com/Kot141078/qubit-of-hope-volume-ii/v1.0.2/editions/fr/md/Qubit_d_espoir_Tome_II_fr.md",
+        "pdf": "https://raw.githubusercontent.com/Kot141078/qubit-of-hope-volume-ii/v1.0.2/editions/fr/pdf/Qubit_d_espoir_Tome_II_fr.pdf",
+        "epub": "https://raw.githubusercontent.com/Kot141078/qubit-of-hope-volume-ii/v1.0.2/editions/fr/epub/Qubit_d_espoir_Tome_II_fr.epub",
+        "fb2": "https://raw.githubusercontent.com/Kot141078/qubit-of-hope-volume-ii/v1.0.2/editions/fr/fb2/Qubit_d_espoir_Tome_II_fr.fb2"
+      },
+      "cover_url": "https://ivankotov.eu/assets/media/qubit-of-hope-volume-ii/cover-fr.webp"
+    },
+    {
+      "language_tag": "es",
+      "language_name": "Español",
+      "title": "Qubit de la esperanza — Tomo II",
+      "page_url": "https://ivankotov.eu/qubit-of-hope-volume-ii/#es",
+      "role": "translation",
+      "read_url": "https://github.com/Kot141078/qubit-of-hope-volume-ii/blob/v1.0.2/editions/es/md/Qubit_de_la_esperanza_Tomo_II_es.md",
+      "raw_markdown_url": "https://raw.githubusercontent.com/Kot141078/qubit-of-hope-volume-ii/v1.0.2/editions/es/md/Qubit_de_la_esperanza_Tomo_II_es.md",
+      "download_urls": {
+        "md": "https://raw.githubusercontent.com/Kot141078/qubit-of-hope-volume-ii/v1.0.2/editions/es/md/Qubit_de_la_esperanza_Tomo_II_es.md",
+        "pdf": "https://raw.githubusercontent.com/Kot141078/qubit-of-hope-volume-ii/v1.0.2/editions/es/pdf/Qubit_de_la_esperanza_Tomo_II_es.pdf",
+        "epub": "https://raw.githubusercontent.com/Kot141078/qubit-of-hope-volume-ii/v1.0.2/editions/es/epub/Qubit_de_la_esperanza_Tomo_II_es.epub",
+        "fb2": "https://raw.githubusercontent.com/Kot141078/qubit-of-hope-volume-ii/v1.0.2/editions/es/fb2/Qubit_de_la_esperanza_Tomo_II_es.fb2"
+      },
+      "cover_url": "https://ivankotov.eu/assets/media/qubit-of-hope-volume-ii/cover-es.webp"
+    },
+    {
+      "language_tag": "de",
+      "language_name": "Deutsch",
+      "title": "Qubit der Hoffnung — Band II",
+      "page_url": "https://ivankotov.eu/qubit-of-hope-volume-ii/#de",
+      "role": "translation",
+      "read_url": "https://github.com/Kot141078/qubit-of-hope-volume-ii/blob/v1.0.2/editions/de/md/Qubit_der_Hoffnung_Band_II_de.md",
+      "raw_markdown_url": "https://raw.githubusercontent.com/Kot141078/qubit-of-hope-volume-ii/v1.0.2/editions/de/md/Qubit_der_Hoffnung_Band_II_de.md",
+      "download_urls": {
+        "md": "https://raw.githubusercontent.com/Kot141078/qubit-of-hope-volume-ii/v1.0.2/editions/de/md/Qubit_der_Hoffnung_Band_II_de.md",
+        "pdf": "https://raw.githubusercontent.com/Kot141078/qubit-of-hope-volume-ii/v1.0.2/editions/de/pdf/Qubit_der_Hoffnung_Band_II_de.pdf",
+        "epub": "https://raw.githubusercontent.com/Kot141078/qubit-of-hope-volume-ii/v1.0.2/editions/de/epub/Qubit_der_Hoffnung_Band_II_de.epub",
+        "fb2": "https://raw.githubusercontent.com/Kot141078/qubit-of-hope-volume-ii/v1.0.2/editions/de/fb2/Qubit_der_Hoffnung_Band_II_de.fb2"
+      },
+      "cover_url": "https://ivankotov.eu/assets/media/qubit-of-hope-volume-ii/cover-de.webp"
+    },
+    {
+      "language_tag": "nl",
+      "language_name": "Nederlands",
+      "title": "Qubit van hoop — Deel II",
+      "page_url": "https://ivankotov.eu/qubit-of-hope-volume-ii/#nl",
+      "role": "translation",
+      "read_url": "https://github.com/Kot141078/qubit-of-hope-volume-ii/blob/v1.0.2/editions/nl/md/Qubit_van_hoop_Deel_II_nl.md",
+      "raw_markdown_url": "https://raw.githubusercontent.com/Kot141078/qubit-of-hope-volume-ii/v1.0.2/editions/nl/md/Qubit_van_hoop_Deel_II_nl.md",
+      "download_urls": {
+        "md": "https://raw.githubusercontent.com/Kot141078/qubit-of-hope-volume-ii/v1.0.2/editions/nl/md/Qubit_van_hoop_Deel_II_nl.md",
+        "pdf": "https://raw.githubusercontent.com/Kot141078/qubit-of-hope-volume-ii/v1.0.2/editions/nl/pdf/Qubit_van_hoop_Deel_II_nl.pdf",
+        "epub": "https://raw.githubusercontent.com/Kot141078/qubit-of-hope-volume-ii/v1.0.2/editions/nl/epub/Qubit_van_hoop_Deel_II_nl_2026.epub",
+        "fb2": "https://raw.githubusercontent.com/Kot141078/qubit-of-hope-volume-ii/v1.0.2/editions/nl/fb2/Qubit_van_hoop_Deel_II_nl.fb2"
+      },
+      "cover_url": "https://ivankotov.eu/assets/media/qubit-of-hope-volume-ii/cover-nl.webp"
+    },
+    {
+      "language_tag": "zh-CN",
+      "language_name": "简体中文",
+      "title": "希望的Qubit——第二卷",
+      "page_url": "https://ivankotov.eu/qubit-of-hope-volume-ii/#zh-cn",
+      "role": "translation",
+      "read_url": "https://github.com/Kot141078/qubit-of-hope-volume-ii/blob/v1.0.2/editions/zh-CN/md/Qubit_xiwang_Tom_II_zh-CN.md",
+      "raw_markdown_url": "https://raw.githubusercontent.com/Kot141078/qubit-of-hope-volume-ii/v1.0.2/editions/zh-CN/md/Qubit_xiwang_Tom_II_zh-CN.md",
+      "download_urls": {
+        "md": "https://raw.githubusercontent.com/Kot141078/qubit-of-hope-volume-ii/v1.0.2/editions/zh-CN/md/Qubit_xiwang_Tom_II_zh-CN.md",
+        "pdf": "https://raw.githubusercontent.com/Kot141078/qubit-of-hope-volume-ii/v1.0.2/editions/zh-CN/pdf/Qubit_xiwang_Tom_II_zh-CN.pdf",
+        "epub": "https://raw.githubusercontent.com/Kot141078/qubit-of-hope-volume-ii/v1.0.2/editions/zh-CN/epub/Qubit_xiwang_Tom_II_zh-CN.epub",
+        "fb2": "https://raw.githubusercontent.com/Kot141078/qubit-of-hope-volume-ii/v1.0.2/editions/zh-CN/fb2/Qubit_xiwang_Tom_II_zh-CN.fb2"
+      },
+      "cover_url": "https://ivankotov.eu/assets/media/qubit-of-hope-volume-ii/cover-zh-cn.webp"
+    }
+  ]
 }
