@@ -585,7 +585,7 @@
       "termCode": "qubit-of-hope-volume-ii",
       "name": "Qubit of Hope — Volume II",
       "alternateName": [],
-      "description": "Narrative continuation node for the second volume of Qubit of Hope.",
+      "description": "Second volume of the Qubit of Hope trilogy, with seven reading editions and an English audiobook.",
       "inDefinedTermSet": {
         "@id": "https://ivankotov.eu/term-registry.jsonld"
       },
