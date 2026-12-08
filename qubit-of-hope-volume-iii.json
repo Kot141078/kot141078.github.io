@@ -5,7 +5,7 @@
   "volume": 3,
   "series": "Qubit of Hope / Кубит надежды",
   "series_page": "https://ivankotov.eu/qubit-of-hope/",
-  "summary": "Volume III of the separately published three-volume Qubit of Hope trilogy.",
+  "summary": "Mark fights to protect an independent life in the conclusion of Ivan Kotov’s science-fiction trilogy. Read in seven languages or listen in English.",
   "source_repo": "https://github.com/Kot141078/qubit-of-hope-volume-iii",
   "current_release": "https://github.com/Kot141078/qubit-of-hope-volume-iii/releases/tag/v1.0.2",
   "version": "1.0.2",
@@ -13,12 +13,13 @@
   "version_doi": "10.5281/zenodo.21507090",
   "concept_doi": "10.5281/zenodo.21507089",
   "zenodo": "https://zenodo.org/records/21507090",
-  "downloads": "https://github.com/Kot141078/qubit-of-hope-volume-iii/blob/main/DOWNLOADS.md",
+  "downloads": "https://github.com/Kot141078/qubit-of-hope-volume-iii/blob/v1.0.2/DOWNLOADS.md",
   "previous_page": "https://ivankotov.eu/qubit-of-hope-volume-ii/",
   "next_page": null,
   "related_pages": [
     "https://ivankotov.eu/qubit-of-hope/",
     "https://ivankotov.eu/qubit-of-hope-volume-ii/",
+    "https://ivankotov.eu/qubit-of-hope-volume-i/",
     "https://ivankotov.eu/library/",
     "https://ivankotov.eu/downloads/",
     "https://ivankotov.eu/reading-path/"
@@ -32,7 +33,7 @@
     "nl",
     "zh-CN"
   ],
-  "cover": "https://ivankotov.eu/assets/media/qubit-of-hope-volume-iii-cover.png",
+  "cover": "https://ivankotov.eu/assets/media/qubit-of-hope-volume-iii/cover-en.webp",
   "formats": [
     "md",
     "pdf",
@@ -41,6 +42,142 @@
   ],
   "license_title": "All Rights Reserved",
   "license_url": "https://github.com/Kot141078/qubit-of-hope-volume-iii/blob/main/LICENSE.txt",
-  "rights_summary": "Public reading and personal local download are allowed. Redistribution, mirroring, translation, derivative works, audiobook or synthetic-voice production, media adaptation, republication under another license, and commercial reuse require prior written permission.",
-  "post_deposit_note": "Post-deposit DOI synchronization. No literary text or cover artwork changed."
+  "rights_summary": "Public reading, listening and personal local download are allowed. Redistribution, mirroring, translation, derivative works, audiobook or synthetic-voice production, media adaptation, republication under another license, and commercial reuse require prior written permission.",
+  "post_deposit_note": "Post-deposit DOI synchronization. No literary text or cover artwork changed.",
+  "description": "In his Amsterdam workshop, Mark faces the consequences of everything he has discovered. An old glass disc still bears the trace of a passage, but his desire to reach beyond it may endanger the very life he wishes to protect.\n\nAs the authorities prepare to inspect his workshop, Mark, Esther and their non-biological companions find themselves confronting institutions that have no established language for what they have encountered.\n\nThe struggle to protect an independent existence begins to threaten Mark’s livelihood, his home and the fragile balance of his personal life. He must learn how to care for another being without claiming ownership over its future.\n\nQubit of Hope — Volume III concludes Ivan Kotov’s literary science-fiction trilogy, exploring the right to continue existing and the human responsibility that accompanies life alongside non-biological intelligence.",
+  "author": "Ivan Kotov",
+  "genre": "Science fiction",
+  "first_publication_date": "2026-05-03",
+  "release_date": "2026-07-22",
+  "first_release": "https://github.com/Kot141078/qubit-of-hope-volume-iii/releases/tag/v1.0.0",
+  "source_commit": "5f406d9d6d1e626048df2c3c07d66b7e07e27177",
+  "hero_image": {
+    "url": "https://ivankotov.eu/assets/media/qubit-of-hope-volume-iii/hero.webp",
+    "width": 1200,
+    "height": 1200,
+    "alt": "Qubit of Hope, Volume III cover with two figures at a workshop on a rain-soaked Amsterdam street at night"
+  },
+  "editions": [
+    {
+      "language_tag": "ru",
+      "language_name": "Русский",
+      "title": "Кубит Надежды. Том III",
+      "page_url": "https://ivankotov.eu/qubit-of-hope-volume-iii/#ru",
+      "role": "original",
+      "read_url": "https://github.com/Kot141078/qubit-of-hope-volume-iii/blob/v1.0.2/editions/ru/md/Kubit_Nadezhdy_Tom_III_ru.md",
+      "raw_markdown_url": "https://raw.githubusercontent.com/Kot141078/qubit-of-hope-volume-iii/v1.0.2/editions/ru/md/Kubit_Nadezhdy_Tom_III_ru.md",
+      "download_urls": {
+        "md": "https://raw.githubusercontent.com/Kot141078/qubit-of-hope-volume-iii/v1.0.2/editions/ru/md/Kubit_Nadezhdy_Tom_III_ru.md",
+        "pdf": "https://raw.githubusercontent.com/Kot141078/qubit-of-hope-volume-iii/v1.0.2/editions/ru/pdf/Kubit_Nadezhdy_Tom_III_ru.pdf",
+        "epub": "https://raw.githubusercontent.com/Kot141078/qubit-of-hope-volume-iii/v1.0.2/editions/ru/epub/Kubit_Nadezhdy_Tom_III_ru.epub",
+        "fb2": "https://raw.githubusercontent.com/Kot141078/qubit-of-hope-volume-iii/v1.0.2/editions/ru/fb2/Kubit_Nadezhdy_Tom_III_ru.fb2"
+      },
+      "cover_url": "https://ivankotov.eu/assets/media/qubit-of-hope-volume-iii/cover-ru.webp"
+    },
+    {
+      "language_tag": "en",
+      "language_name": "English",
+      "title": "Qubit of Hope. Volume III",
+      "page_url": "https://ivankotov.eu/qubit-of-hope-volume-iii/#en",
+      "role": "translation",
+      "read_url": "https://github.com/Kot141078/qubit-of-hope-volume-iii/blob/v1.0.2/editions/en/md/Qubit_of_Hope_Volume_III_en.md",
+      "raw_markdown_url": "https://raw.githubusercontent.com/Kot141078/qubit-of-hope-volume-iii/v1.0.2/editions/en/md/Qubit_of_Hope_Volume_III_en.md",
+      "download_urls": {
+        "md": "https://raw.githubusercontent.com/Kot141078/qubit-of-hope-volume-iii/v1.0.2/editions/en/md/Qubit_of_Hope_Volume_III_en.md",
+        "pdf": "https://raw.githubusercontent.com/Kot141078/qubit-of-hope-volume-iii/v1.0.2/editions/en/pdf/Qubit_of_Hope_Volume_III_en.pdf",
+        "epub": "https://raw.githubusercontent.com/Kot141078/qubit-of-hope-volume-iii/v1.0.2/editions/en/epub/Qubit_of_Hope_Volume_III_en.epub",
+        "fb2": "https://raw.githubusercontent.com/Kot141078/qubit-of-hope-volume-iii/v1.0.2/editions/en/fb2/Qubit_of_Hope_Volume_III_en.fb2"
+      },
+      "cover_url": "https://ivankotov.eu/assets/media/qubit-of-hope-volume-iii/cover-en.webp",
+      "audiobook": {
+        "archive_url": "https://archive.org/details/qubit-of-hope-volume-iii-english-audiobook",
+        "language_tag": "en",
+        "platform": "Internet Archive",
+        "format": "MP3",
+        "chapter_count": 32,
+        "narration": "ElevenLabs",
+        "archive_upload_date": "2026-12-08"
+      }
+    },
+    {
+      "language_tag": "fr",
+      "language_name": "Français",
+      "title": "Qubit de l’espoir. Tome III",
+      "page_url": "https://ivankotov.eu/qubit-of-hope-volume-iii/#fr",
+      "role": "translation",
+      "read_url": "https://github.com/Kot141078/qubit-of-hope-volume-iii/blob/v1.0.2/editions/fr/md/Qubit_de_l_espoir_Tome_III_fr.md",
+      "raw_markdown_url": "https://raw.githubusercontent.com/Kot141078/qubit-of-hope-volume-iii/v1.0.2/editions/fr/md/Qubit_de_l_espoir_Tome_III_fr.md",
+      "download_urls": {
+        "md": "https://raw.githubusercontent.com/Kot141078/qubit-of-hope-volume-iii/v1.0.2/editions/fr/md/Qubit_de_l_espoir_Tome_III_fr.md",
+        "pdf": "https://raw.githubusercontent.com/Kot141078/qubit-of-hope-volume-iii/v1.0.2/editions/fr/pdf/Qubit_de_l_espoir_Tome_III_fr.pdf",
+        "epub": "https://raw.githubusercontent.com/Kot141078/qubit-of-hope-volume-iii/v1.0.2/editions/fr/epub/Qubit_de_l_espoir_Tome_III_fr.epub",
+        "fb2": "https://raw.githubusercontent.com/Kot141078/qubit-of-hope-volume-iii/v1.0.2/editions/fr/fb2/Qubit_de_l_espoir_Tome_III_fr.fb2"
+      },
+      "cover_url": "https://ivankotov.eu/assets/media/qubit-of-hope-volume-iii/cover-fr.webp"
+    },
+    {
+      "language_tag": "es",
+      "language_name": "Español",
+      "title": "El cúbit de la esperanza. Tomo III",
+      "page_url": "https://ivankotov.eu/qubit-of-hope-volume-iii/#es",
+      "role": "translation",
+      "read_url": "https://github.com/Kot141078/qubit-of-hope-volume-iii/blob/v1.0.2/editions/es/md/El_cubit_de_la_esperanza_Tomo_III_es.md",
+      "raw_markdown_url": "https://raw.githubusercontent.com/Kot141078/qubit-of-hope-volume-iii/v1.0.2/editions/es/md/El_cubit_de_la_esperanza_Tomo_III_es.md",
+      "download_urls": {
+        "md": "https://raw.githubusercontent.com/Kot141078/qubit-of-hope-volume-iii/v1.0.2/editions/es/md/El_cubit_de_la_esperanza_Tomo_III_es.md",
+        "pdf": "https://raw.githubusercontent.com/Kot141078/qubit-of-hope-volume-iii/v1.0.2/editions/es/pdf/El_cubit_de_la_esperanza_Tomo_III_es.pdf",
+        "epub": "https://raw.githubusercontent.com/Kot141078/qubit-of-hope-volume-iii/v1.0.2/editions/es/epub/El_cubit_de_la_esperanza_Tomo_III_es.epub",
+        "fb2": "https://raw.githubusercontent.com/Kot141078/qubit-of-hope-volume-iii/v1.0.2/editions/es/fb2/El_cubit_de_la_esperanza_Tomo_III_es.fb2"
+      },
+      "cover_url": "https://ivankotov.eu/assets/media/qubit-of-hope-volume-iii/cover-es.webp"
+    },
+    {
+      "language_tag": "de",
+      "language_name": "Deutsch",
+      "title": "Qubit der Hoffnung. Band III",
+      "page_url": "https://ivankotov.eu/qubit-of-hope-volume-iii/#de",
+      "role": "translation",
+      "read_url": "https://github.com/Kot141078/qubit-of-hope-volume-iii/blob/v1.0.2/editions/de/md/Kubit_der_Hoffnung_Band_III_de.md",
+      "raw_markdown_url": "https://raw.githubusercontent.com/Kot141078/qubit-of-hope-volume-iii/v1.0.2/editions/de/md/Kubit_der_Hoffnung_Band_III_de.md",
+      "download_urls": {
+        "md": "https://raw.githubusercontent.com/Kot141078/qubit-of-hope-volume-iii/v1.0.2/editions/de/md/Kubit_der_Hoffnung_Band_III_de.md",
+        "pdf": "https://raw.githubusercontent.com/Kot141078/qubit-of-hope-volume-iii/v1.0.2/editions/de/pdf/Kubit_der_Hoffnung_Band_III_de.pdf",
+        "epub": "https://raw.githubusercontent.com/Kot141078/qubit-of-hope-volume-iii/v1.0.2/editions/de/epub/Kubit_der_Hoffnung_Band_III_de.epub",
+        "fb2": "https://raw.githubusercontent.com/Kot141078/qubit-of-hope-volume-iii/v1.0.2/editions/de/fb2/Kubit_der_Hoffnung_Band_III_de.fb2"
+      },
+      "cover_url": "https://ivankotov.eu/assets/media/qubit-of-hope-volume-iii/cover-de.webp"
+    },
+    {
+      "language_tag": "nl",
+      "language_name": "Nederlands",
+      "title": "De qubit van hoop. Deel III",
+      "page_url": "https://ivankotov.eu/qubit-of-hope-volume-iii/#nl",
+      "role": "translation",
+      "read_url": "https://github.com/Kot141078/qubit-of-hope-volume-iii/blob/v1.0.2/editions/nl/md/De_qubit_van_hoop_Deel_III_nl.md",
+      "raw_markdown_url": "https://raw.githubusercontent.com/Kot141078/qubit-of-hope-volume-iii/v1.0.2/editions/nl/md/De_qubit_van_hoop_Deel_III_nl.md",
+      "download_urls": {
+        "md": "https://raw.githubusercontent.com/Kot141078/qubit-of-hope-volume-iii/v1.0.2/editions/nl/md/De_qubit_van_hoop_Deel_III_nl.md",
+        "pdf": "https://raw.githubusercontent.com/Kot141078/qubit-of-hope-volume-iii/v1.0.2/editions/nl/pdf/De_qubit_van_hoop_Deel_III_nl.pdf",
+        "epub": "https://raw.githubusercontent.com/Kot141078/qubit-of-hope-volume-iii/v1.0.2/editions/nl/epub/De_qubit_van_hoop_Deel_III_nl.epub",
+        "fb2": "https://raw.githubusercontent.com/Kot141078/qubit-of-hope-volume-iii/v1.0.2/editions/nl/fb2/De_qubit_van_hoop_Deel_III_nl.fb2"
+      },
+      "cover_url": "https://ivankotov.eu/assets/media/qubit-of-hope-volume-iii/cover-nl.webp"
+    },
+    {
+      "language_tag": "zh-CN",
+      "language_name": "简体中文",
+      "title": "希望量子比特。第三卷",
+      "page_url": "https://ivankotov.eu/qubit-of-hope-volume-iii/#zh-cn",
+      "role": "translation",
+      "read_url": "https://github.com/Kot141078/qubit-of-hope-volume-iii/blob/v1.0.2/editions/zh-CN/md/Kubit_Nadezhdy_Tom_III_zh_CN.md",
+      "raw_markdown_url": "https://raw.githubusercontent.com/Kot141078/qubit-of-hope-volume-iii/v1.0.2/editions/zh-CN/md/Kubit_Nadezhdy_Tom_III_zh_CN.md",
+      "download_urls": {
+        "md": "https://raw.githubusercontent.com/Kot141078/qubit-of-hope-volume-iii/v1.0.2/editions/zh-CN/md/Kubit_Nadezhdy_Tom_III_zh_CN.md",
+        "pdf": "https://raw.githubusercontent.com/Kot141078/qubit-of-hope-volume-iii/v1.0.2/editions/zh-CN/pdf/Kubit_Nadezhdy_Tom_III_zh_CN.pdf",
+        "epub": "https://raw.githubusercontent.com/Kot141078/qubit-of-hope-volume-iii/v1.0.2/editions/zh-CN/epub/Kubit_Nadezhdy_Tom_III_zh_CN.epub",
+        "fb2": "https://raw.githubusercontent.com/Kot141078/qubit-of-hope-volume-iii/v1.0.2/editions/zh-CN/fb2/Kubit_Nadezhdy_Tom_III_zh_CN.fb2"
+      },
+      "cover_url": "https://ivankotov.eu/assets/media/qubit-of-hope-volume-iii/cover-zh-cn.webp"
+    }
+  ]
 }

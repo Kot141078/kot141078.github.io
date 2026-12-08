@@ -1101,8 +1101,24 @@
       "surface": "Downloads page",
       "format": "md + pdf + epub + fb2",
       "language": "multilingual",
-      "url": "https://github.com/Kot141078/qubit-of-hope-volume-iii/blob/main/DOWNLOADS.md",
+      "url": "https://github.com/Kot141078/qubit-of-hope-volume-iii/blob/v1.0.2/DOWNLOADS.md",
       "note": "Repository download matrix for the Volume III public reading bundles."
+    },
+    {
+      "object": "Qubit of Hope — Volume III",
+      "surface": "Volume III reading page",
+      "format": "md + pdf + epub + fb2",
+      "language": "multilingual",
+      "url": "https://ivankotov.eu/qubit-of-hope-volume-iii/#editions",
+      "note": "Seven language editions."
+    },
+    {
+      "object": "Qubit of Hope — Volume III",
+      "surface": "Internet Archive audiobook",
+      "format": "audio/mpeg",
+      "language": "en",
+      "url": "https://archive.org/details/qubit-of-hope-volume-iii-english-audiobook",
+      "note": "32 chapter tracks."
     },
     {
       "object": "Qubit of Hope — Volume I",

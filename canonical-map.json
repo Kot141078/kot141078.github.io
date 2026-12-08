@@ -433,12 +433,13 @@
       "id": "qubit-of-hope-volume-iii",
       "title": "Qubit of Hope — Volume III",
       "url": "https://ivankotov.eu/qubit-of-hope-volume-iii/",
-      "summary": "Narrative continuation node for the third volume of Qubit of Hope.",
+      "summary": "Final volume of the Qubit of Hope trilogy, with seven reading editions and an English audiobook.",
       "version": "1.0.2",
       "version_doi": "10.5281/zenodo.21507090",
       "concept_doi": "10.5281/zenodo.21507089",
       "repository": "https://github.com/Kot141078/qubit-of-hope-volume-iii",
       "release": "https://github.com/Kot141078/qubit-of-hope-volume-iii/releases/tag/v1.0.2",
+      "machine_data": "https://ivankotov.eu/qubit-of-hope-volume-iii.json",
       "not": [
         "a detached standalone theory layer",
         "a substitute for the protocol layer"

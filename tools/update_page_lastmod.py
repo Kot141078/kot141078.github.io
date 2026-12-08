@@ -21,6 +21,7 @@ PAGE_SOURCES = {
     "https://ivankotov.eu/qubit-of-hope/": "qubit-of-hope/index.html",
     "https://ivankotov.eu/qubit-of-hope-volume-i/": "qubit-of-hope-volume-i/index.html",
     "https://ivankotov.eu/qubit-of-hope-volume-ii/": "qubit-of-hope-volume-ii/index.html",
+    "https://ivankotov.eu/qubit-of-hope-volume-iii/": "qubit-of-hope-volume-iii/index.html",
     "https://ivankotov.eu/corpus-map/": "corpus-map/index.html",
     "https://ivankotov.eu/library/": "library/index.html",
     "https://ivankotov.eu/about/": "about/index.html",

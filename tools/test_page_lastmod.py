@@ -25,6 +25,7 @@ INITIAL = b"""<?xml version="1.0" encoding="UTF-8"?>
   <url><loc>https://ivankotov.eu/qubit-of-hope/</loc><lastmod>2000-01-05</lastmod></url>
   <url><loc>https://ivankotov.eu/qubit-of-hope-volume-i/</loc><lastmod>2000-01-05</lastmod></url>
   <url><loc>https://ivankotov.eu/qubit-of-hope-volume-ii/</loc><lastmod>2000-01-05</lastmod></url>
+  <url><loc>https://ivankotov.eu/qubit-of-hope-volume-iii/</loc><lastmod>2000-01-05</lastmod></url>
   <url><loc>https://ivankotov.eu/corpus-map/</loc><lastmod>2000-01-05</lastmod></url>
   <url><loc>https://ivankotov.eu/library/</loc><lastmod>2000-01-05</lastmod></url>
   <url><loc>https://ivankotov.eu/about/</loc><lastmod>2000-01-05</lastmod></url>
