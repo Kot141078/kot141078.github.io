@@ -391,11 +391,23 @@
       "title": "Qubit of Hope",
       "url": "https://ivankotov.eu/qubit-of-hope/",
       "summary": "Book-layer hub for Volumes I, II, and III as the narrative/public trilogy surface complementary to AGI, L4, and SER.",
+      "not": [
+        "a substitute for the protocol layer",
+        "the canonical home of AGI, L4, or SER definitions"
+      ]
+    },
+    {
+      "id": "qubit-of-hope-volume-i",
+      "title": "Qubit of Hope — Volume I",
+      "url": "https://ivankotov.eu/qubit-of-hope-volume-i/",
+      "summary": "First volume of the Qubit of Hope trilogy, with seven reading editions and an English audiobook.",
       "version": "1.0.2",
       "version_doi": "10.5281/zenodo.21505133",
       "concept_doi": "10.5281/zenodo.21505132",
       "repository": "https://github.com/Kot141078/qubit-of-hope-volume-i",
       "release": "https://github.com/Kot141078/qubit-of-hope-volume-i/releases/tag/v1.0.2",
+      "machine_data": "https://ivankotov.eu/qubit-of-hope.json",
+      "series_page": "https://ivankotov.eu/qubit-of-hope/",
       "not": [
         "a substitute for the protocol layer",
         "the canonical home of AGI, L4, or SER definitions"
@@ -979,6 +991,7 @@
     "actor-grounding-layer",
     "ser",
     "qubit-of-hope",
+    "qubit-of-hope-volume-i",
     "qubit-of-hope-volume-ii",
     "qubit-of-hope-volume-iii"
   ],

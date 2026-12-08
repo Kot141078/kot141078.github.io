@@ -890,12 +890,13 @@
       "id": "qubit-of-hope-volume-i",
       "title": "Qubit of Hope — Volume I",
       "role": "narrative",
-      "primary_page": "https://ivankotov.eu/qubit-of-hope/",
+      "primary_page": "https://ivankotov.eu/qubit-of-hope-volume-i/",
       "repo_url": "https://github.com/Kot141078/qubit-of-hope-volume-i",
       "release_url": "https://github.com/Kot141078/qubit-of-hope-volume-i/releases/tag/v1.0.2",
       "version": "1.0.2",
       "version_doi": "10.5281/zenodo.21505133",
       "concept_doi": "10.5281/zenodo.21505132",
+      "machine_data": "https://ivankotov.eu/qubit-of-hope.json",
       "type": "book"
     },
     {

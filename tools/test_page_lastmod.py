@@ -22,6 +22,14 @@ INITIAL = b"""<?xml version="1.0" encoding="UTF-8"?>
   <url><loc>https://ivankotov.eu/world-intelligence/</loc><lastmod>2000-01-02</lastmod></url>
   <url><loc>https://ivankotov.eu/publications/</loc><lastmod>2000-01-03</lastmod></url>
   <url><loc>https://ivankotov.eu/cetus/</loc><lastmod>2000-01-04</lastmod></url>
+  <url><loc>https://ivankotov.eu/qubit-of-hope/</loc><lastmod>2000-01-05</lastmod></url>
+  <url><loc>https://ivankotov.eu/qubit-of-hope-volume-i/</loc><lastmod>2000-01-05</lastmod></url>
+  <url><loc>https://ivankotov.eu/qubit-of-hope-volume-ii/</loc><lastmod>2000-01-05</lastmod></url>
+  <url><loc>https://ivankotov.eu/corpus-map/</loc><lastmod>2000-01-05</lastmod></url>
+  <url><loc>https://ivankotov.eu/library/</loc><lastmod>2000-01-05</lastmod></url>
+  <url><loc>https://ivankotov.eu/about/</loc><lastmod>2000-01-05</lastmod></url>
+  <url><loc>https://ivankotov.eu/downloads/</loc><lastmod>2000-01-05</lastmod></url>
+  <url><loc>https://ivankotov.eu/reading-path/</loc><lastmod>2000-01-05</lastmod></url>
 </urlset>
 """.replace(b"\n", b"\r\n")
 
@@ -33,6 +41,7 @@ EXPECTED = (
     .replace(b"2000-01-02", WI_DATE.encode("ascii"))
     .replace(b"2000-01-03", PUBLICATIONS_DATE.encode("ascii"))
     .replace(b"2000-01-04", INITIAL_DATE.encode("ascii"))
+    .replace(b"2000-01-05", INITIAL_DATE.encode("ascii"))
 )
 
 
