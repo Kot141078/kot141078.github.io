@@ -48,7 +48,7 @@ Canonical nodes:
 - SER: https://ivankotov.eu/ser/ — continuity, sovereignty, arbitration, and bounded governance for long-lived entities.
 - Qubit of Hope — trilogy hub: https://ivankotov.eu/qubit-of-hope/
 - Qubit of Hope — Volume I: https://ivankotov.eu/qubit-of-hope-volume-i/ — seven-language reading page; v1.0.2; version DOI https://doi.org/10.5281/zenodo.21505133; all-versions DOI https://doi.org/10.5281/zenodo.21505132.
-- Qubit of Hope — Volume II: https://ivankotov.eu/qubit-of-hope-volume-ii/ — v1.0.2; version DOI https://doi.org/10.5281/zenodo.21506200; all-versions DOI https://doi.org/10.5281/zenodo.21506199.
+- Qubit of Hope — Volume II: https://ivankotov.eu/qubit-of-hope-volume-ii/ — seven-language reading page and English audiobook; v1.0.2; version DOI https://doi.org/10.5281/zenodo.21506200; all-versions DOI https://doi.org/10.5281/zenodo.21506199.
 - Qubit of Hope — Volume III: https://ivankotov.eu/qubit-of-hope-volume-iii/ — v1.0.2; version DOI https://doi.org/10.5281/zenodo.21507090; all-versions DOI https://doi.org/10.5281/zenodo.21507089.
 - Glossary: https://ivankotov.eu/glossary/ — compact canonical term definitions.
 - Reading path: https://ivankotov.eu/reading-path/ — recommended public reading order.
@@ -75,7 +75,7 @@ Public works and evidence:
 - Works index: https://ivankotov.eu/works-index.json — machine-readable public works index.
 - Actor Grounding Layer JSON: https://ivankotov.eu/actor-grounding-layer.json — machine-readable grounding layer node.
 - Qubit of Hope — Volume I JSON: https://ivankotov.eu/qubit-of-hope.json — first-volume metadata, edition links, localized covers, and English audiobook.
-- Qubit of Hope — Volume II JSON: https://ivankotov.eu/qubit-of-hope-volume-ii.json — machine-readable second-volume node.
+- Qubit of Hope — Volume II JSON: https://ivankotov.eu/qubit-of-hope-volume-ii.json — second-volume metadata, edition links, localized covers, and English audiobook.
 - Qubit of Hope — Volume III JSON: https://ivankotov.eu/qubit-of-hope-volume-iii.json — machine-readable third-volume node.
 - Qubit of Hope trilogy DOI ledger: https://ivankotov.eu/QUBIT_OF_HOPE_TRILOGY_DOI_LEDGER_v1_0_2.json — v1.0.2 publication snapshot of DOIs, releases, site routes, rights, editions, and deposited files for three separate Book records.
 - Qubit of Hope trilogy publication closure: https://ivankotov.eu/QUBIT_OF_HOPE_TRILOGY_PUBLICATION_CLOSURE_v1_0_2.md — human-readable closure evidence; checksums at https://ivankotov.eu/QUBIT_OF_HOPE_TRILOGY_PUBLICATION_CLOSURE_v1_0_2_SHA256SUMS.txt.
@@ -118,7 +118,7 @@ Machine-readable identity and entry:
 - Theoretical Core of Project Ester v0.1: DOI-bound working paper defining Project Ester through the formula `c = a + b`, where `c` denotes Ester as an artificial cognitive entity, `a` denotes the human anchor, and `b` denotes parent-like LLM procedures and supporting machine processes. Website: https://ivankotov.eu/publications/ester-theoretical-core-v0-1/ Version DOI: https://doi.org/10.5281/zenodo.20679718 Concept DOI: https://doi.org/10.5281/zenodo.20679717 Zenodo: https://zenodo.org/records/20679718 GitHub repository: https://github.com/Kot141078/ester-theoretical-core GitHub release: https://github.com/Kot141078/ester-theoretical-core/releases/tag/v0.1
 - Personality Formation Evidence Package v0.1: evidence-admissibility framework for bounded personality-formation claims in Project Ester. DOI: https://doi.org/10.5281/zenodo.20692453 URL: https://ivankotov.eu/publications/personality-formation-evidence-package-v0-1/ GitHub: https://github.com/Kot141078/ester-theoretical-core/releases/tag/pf-evidence-package-v0.1 Parent: https://doi.org/10.5281/zenodo.20679718 Zenodo: https://zenodo.org/records/20692453 GitHub package: https://github.com/Kot141078/ester-theoretical-core/tree/main/docs/personality-formation/pf-evidence-package-v0.1
 - Qubit of Hope — Volume I JSON: https://ivankotov.eu/qubit-of-hope.json — machine-readable first-volume entry with edition and audiobook links.
-- Qubit of Hope — Volume II JSON: https://ivankotov.eu/qubit-of-hope-volume-ii.json — machine-readable narrative continuation node.
+- Qubit of Hope — Volume II JSON: https://ivankotov.eu/qubit-of-hope-volume-ii.json — second-volume metadata, edition links, localized covers, and English audiobook.
 - Qubit of Hope — Volume III JSON: https://ivankotov.eu/qubit-of-hope-volume-iii.json — machine-readable narrative continuation node.
 - Library JSON: https://ivankotov.eu/library-index.json — machine-readable primary source layer.
 - Downloads JSON: https://ivankotov.eu/downloads-index.json — machine-readable release and download layer.

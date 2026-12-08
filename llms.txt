@@ -186,6 +186,15 @@ Science fiction by Ivan Kotov. First published 2026-04-11. The v1.0.2 edition me
 - English audiobook (29 chapters): https://archive.org/details/qubit-of-hope-volume-i-english-audiobook
 - Trilogy hub: https://ivankotov.eu/qubit-of-hope/
 
+## Qubit of Hope — Volume II
+
+Science fiction by Ivan Kotov. First formally published 2026-04-17. The v1.0.2 DOI edition metadata is dated 2026-07-23.
+
+- Volume II page and seven reading editions: https://ivankotov.eu/qubit-of-hope-volume-ii/
+- Volume II machine data: https://ivankotov.eu/qubit-of-hope-volume-ii.json
+- English audiobook (34 chapters): https://archive.org/details/qubit-of-hope-volume-ii-english-audiobook
+- Trilogy hub: https://ivankotov.eu/qubit-of-hope/
+
 ## CETUS. The Unfinished — Volume I
 
 Science-fiction book by Ivan Kotov, published 2026-12-03; Russian original and eight translations, 33 chapters each. Package 1.0; distribution v1.0.0. © Ivan Kotov. All rights reserved.
