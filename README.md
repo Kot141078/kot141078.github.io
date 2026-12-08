@@ -39,6 +39,7 @@ It also includes canonical, identity, authority/evidence, distinctions, and entr
 - `World Intelligence` — nine reading editions, including Português brasileiro (pt-BR); `world-intelligence.json` is the book/edition source
 - `Qubit of Hope — Volume I`
 - `Qubit of Hope — Volume II`
+- `Qubit of Hope — Volume III`
 - `glossary`
 - `reading-path`
 - `publications`
@@ -114,6 +115,7 @@ Diary engine surfaces are prepared through plain Markdown source files in `conte
 - `qubit-of-hope/index.html` — Qubit of Hope trilogy hub
 - `qubit-of-hope-volume-i/index.html` — Volume I reading page
 - `qubit-of-hope-volume-ii/index.html` — Volume II reading page
+- `qubit-of-hope-volume-iii/index.html` — Volume III reading page
 - `glossary/index.html`
 - `reading-path/index.html`
 - `publications/index.html`
@@ -140,6 +142,7 @@ Diary engine surfaces are prepared through plain Markdown source files in `conte
 - `actor-grounding-layer.json` — machine-readable grounding layer node
 - `qubit-of-hope.json` — Volume I edition, cover, format and audio metadata
 - `qubit-of-hope-volume-ii.json` — Volume II edition, cover, format and audio metadata
+- `qubit-of-hope-volume-iii.json` — Volume III edition, cover, format and audio metadata
 - `canonical-map.json` — canonical term and node map
 - `works-index.json` — machine-readable public works index
 - `library-index.json` — machine-readable primary source index

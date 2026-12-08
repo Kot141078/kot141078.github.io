@@ -922,6 +922,7 @@
       "version": "1.0.2",
       "version_doi": "10.5281/zenodo.21507090",
       "concept_doi": "10.5281/zenodo.21507089",
+      "machine_data": "https://ivankotov.eu/qubit-of-hope-volume-iii.json",
       "type": "book"
     },
     {
