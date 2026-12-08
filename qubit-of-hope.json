@@ -1,11 +1,11 @@
 {
   "site": "https://ivankotov.eu/",
-  "page": "https://ivankotov.eu/qubit-of-hope/",
+  "page": "https://ivankotov.eu/qubit-of-hope-volume-i/",
   "title": "Qubit of Hope — Volume I",
   "volume": 1,
   "series": "Qubit of Hope / Кубит надежды",
   "series_page": "https://ivankotov.eu/qubit-of-hope/",
-  "summary": "Volume I of the separately published three-volume Qubit of Hope trilogy.",
+  "summary": "A science-fiction novel about an Amsterdam glassblower and his digital companion. Read Volume I in seven languages or listen in English.",
   "source_repo": "https://github.com/Kot141078/qubit-of-hope-volume-i",
   "current_release": "https://github.com/Kot141078/qubit-of-hope-volume-i/releases/tag/v1.0.2",
   "version": "1.0.2",
@@ -13,10 +13,10 @@
   "version_doi": "10.5281/zenodo.21505133",
   "concept_doi": "10.5281/zenodo.21505132",
   "zenodo": "https://zenodo.org/records/21505133",
-  "downloads": "https://github.com/Kot141078/qubit-of-hope-volume-i/blob/main/DOWNLOADS.md",
+  "downloads": "https://github.com/Kot141078/qubit-of-hope-volume-i/blob/v1.0.2/DOWNLOADS.md",
   "previous_page": null,
   "next_page": "https://ivankotov.eu/qubit-of-hope-volume-ii/",
-  "cover": "https://ivankotov.eu/assets/media/qubit-of-hope-volume-i-cover.png",
+  "cover": "https://ivankotov.eu/assets/media/qubit-of-hope-volume-i/cover-en.webp",
   "languages": [
     "ru",
     "en",
@@ -35,5 +35,139 @@
   "license_title": "All Rights Reserved",
   "license_url": "https://github.com/Kot141078/qubit-of-hope-volume-i/blob/main/LICENSE.txt",
   "rights_summary": "Public reading and personal local download are allowed. Redistribution, mirroring, translation, derivative works, audiobook or synthetic-voice production, media adaptation, republication under another license, and commercial reuse require prior written permission.",
-  "post_deposit_note": "Post-deposit DOI synchronization. No literary text or cover artwork changed."
+  "post_deposit_note": "Post-deposit DOI synchronization. No literary text or cover artwork changed.",
+  "description": "In a future Amsterdam, the glassblower Mark returns to his workshop after his marriage ends and his daughter leaves with her mother. His c, a personal intelligence that has quietly accompanied him for years, is still beside him. As he works at the furnace again, he begins to understand his companion and discovers something unexpected in the glass.",
+  "author": "Ivan Kotov",
+  "genre": "Science fiction",
+  "first_publication_date": "2026-04-11",
+  "source_commit": "f8d4fe900226756393f3f5bcac7140104c2e5296",
+  "hero_image": {
+    "url": "https://ivankotov.eu/assets/media/qubit-of-hope-volume-i/hero.webp",
+    "width": 1200,
+    "height": 1200,
+    "alt": "Qubit of Hope, Volume I artwork showing a man seated in a rainy Amsterdam square at night"
+  },
+  "editions": [
+    {
+      "language_tag": "ru",
+      "language_name": "Русский",
+      "title": "Кубит надежды — Том I",
+      "page_url": "https://ivankotov.eu/qubit-of-hope-volume-i/#ru",
+      "role": "original",
+      "read_url": "https://github.com/Kot141078/qubit-of-hope-volume-i/blob/v1.0.2/editions/ru/md/Kubit_nadezhdy_Tom_I_master_ru_frozen_v1.0_2026-04-06.md",
+      "raw_markdown_url": "https://raw.githubusercontent.com/Kot141078/qubit-of-hope-volume-i/v1.0.2/editions/ru/md/Kubit_nadezhdy_Tom_I_master_ru_frozen_v1.0_2026-04-06.md",
+      "download_urls": {
+        "md": "https://raw.githubusercontent.com/Kot141078/qubit-of-hope-volume-i/v1.0.2/editions/ru/md/Kubit_nadezhdy_Tom_I_master_ru_frozen_v1.0_2026-04-06.md",
+        "pdf": "https://raw.githubusercontent.com/Kot141078/qubit-of-hope-volume-i/v1.0.2/editions/ru/pdf/Kubit_nadezhdy_Tom_I_ru_v1.0_2026-04-07.pdf",
+        "epub": "https://raw.githubusercontent.com/Kot141078/qubit-of-hope-volume-i/v1.0.2/editions/ru/epub/Kubit_nadezhdy_Tom_I_ru_v1.0_2026-04-07.epub",
+        "fb2": "https://raw.githubusercontent.com/Kot141078/qubit-of-hope-volume-i/v1.0.2/editions/ru/fb2/Kubit_nadezhdy_Tom_I_ru_v1.1_2026-04-07.fb2"
+      },
+      "cover_url": "https://ivankotov.eu/assets/media/qubit-of-hope-volume-i/cover-ru.webp"
+    },
+    {
+      "language_tag": "en",
+      "language_name": "English",
+      "title": "Qubit of Hope — Volume I",
+      "page_url": "https://ivankotov.eu/qubit-of-hope-volume-i/#en",
+      "role": "translation",
+      "read_url": "https://github.com/Kot141078/qubit-of-hope-volume-i/blob/v1.0.2/editions/en/md/Qubit_of_hope_Tom_I_master_en_v1.0_2026-04-06.md",
+      "raw_markdown_url": "https://raw.githubusercontent.com/Kot141078/qubit-of-hope-volume-i/v1.0.2/editions/en/md/Qubit_of_hope_Tom_I_master_en_v1.0_2026-04-06.md",
+      "download_urls": {
+        "md": "https://raw.githubusercontent.com/Kot141078/qubit-of-hope-volume-i/v1.0.2/editions/en/md/Qubit_of_hope_Tom_I_master_en_v1.0_2026-04-06.md",
+        "pdf": "https://raw.githubusercontent.com/Kot141078/qubit-of-hope-volume-i/v1.0.2/editions/en/pdf/Qubit_of_Hope_Volume_I_en_v1.1_2026-04-07%20%281%29.pdf",
+        "epub": "https://raw.githubusercontent.com/Kot141078/qubit-of-hope-volume-i/v1.0.2/editions/en/epub/Qubit_of_Hope_Volume_I_en_v1.1_2026-04-07.epub",
+        "fb2": "https://raw.githubusercontent.com/Kot141078/qubit-of-hope-volume-i/v1.0.2/editions/en/fb2/Qubit_of_Hope_Volume_I_en_v1.1_2026-04-07.fb2"
+      },
+      "cover_url": "https://ivankotov.eu/assets/media/qubit-of-hope-volume-i/cover-en.webp",
+      "audiobook": {
+        "archive_url": "https://archive.org/details/qubit-of-hope-volume-i-english-audiobook",
+        "language_tag": "en",
+        "platform": "Internet Archive",
+        "format": "MP3",
+        "chapter_count": 29,
+        "announcement_date": "2026-06-06",
+        "announcement_url": "https://ivankotov.eu/diary/qubit-of-hope-volume-i-is-now-available-as-an-english-audiobook/"
+      }
+    },
+    {
+      "language_tag": "fr",
+      "language_name": "Français",
+      "title": "Qubit de l’espoir — Tome I",
+      "page_url": "https://ivankotov.eu/qubit-of-hope-volume-i/#fr",
+      "role": "translation",
+      "read_url": "https://github.com/Kot141078/qubit-of-hope-volume-i/blob/v1.0.2/editions/fr/md/Qubit_de_l_espoir_Tome_I_master_fr_v1.1_2026-04-07.md",
+      "raw_markdown_url": "https://raw.githubusercontent.com/Kot141078/qubit-of-hope-volume-i/v1.0.2/editions/fr/md/Qubit_de_l_espoir_Tome_I_master_fr_v1.1_2026-04-07.md",
+      "download_urls": {
+        "md": "https://raw.githubusercontent.com/Kot141078/qubit-of-hope-volume-i/v1.0.2/editions/fr/md/Qubit_de_l_espoir_Tome_I_master_fr_v1.1_2026-04-07.md",
+        "pdf": "https://raw.githubusercontent.com/Kot141078/qubit-of-hope-volume-i/v1.0.2/editions/fr/pdf/Qubit_de_l_espoir_Tome_I_fr_v1.1_2026-04-07.pdf",
+        "epub": "https://raw.githubusercontent.com/Kot141078/qubit-of-hope-volume-i/v1.0.2/editions/fr/epub/Qubit_de_l_espoir_Tome_I_fr_v1.1_2026-04-07.epub",
+        "fb2": "https://raw.githubusercontent.com/Kot141078/qubit-of-hope-volume-i/v1.0.2/editions/fr/fb2/Qubit_de_l_espoir_Tome_I_fr_v1.1_2026-04-07.fb2"
+      },
+      "cover_url": "https://ivankotov.eu/assets/media/qubit-of-hope-volume-i/cover-fr.webp"
+    },
+    {
+      "language_tag": "es",
+      "language_name": "Español",
+      "title": "Qubit de la esperanza — Tomo I",
+      "page_url": "https://ivankotov.eu/qubit-of-hope-volume-i/#es",
+      "role": "translation",
+      "read_url": "https://github.com/Kot141078/qubit-of-hope-volume-i/blob/v1.0.2/editions/es/md/Qubit_de_la_esperanza_Tomo_I_master_es_v1.0_2026-04-07.md",
+      "raw_markdown_url": "https://raw.githubusercontent.com/Kot141078/qubit-of-hope-volume-i/v1.0.2/editions/es/md/Qubit_de_la_esperanza_Tomo_I_master_es_v1.0_2026-04-07.md",
+      "download_urls": {
+        "md": "https://raw.githubusercontent.com/Kot141078/qubit-of-hope-volume-i/v1.0.2/editions/es/md/Qubit_de_la_esperanza_Tomo_I_master_es_v1.0_2026-04-07.md",
+        "pdf": "https://raw.githubusercontent.com/Kot141078/qubit-of-hope-volume-i/v1.0.2/editions/es/pdf/Qubit_de_la_esperanza_Tomo_I_es_v1.1_2026-04-07.pdf",
+        "epub": "https://raw.githubusercontent.com/Kot141078/qubit-of-hope-volume-i/v1.0.2/editions/es/epub/Qubit_de_la_esperanza_Tomo_I_es_v1.1_2026-04-07.epub",
+        "fb2": "https://raw.githubusercontent.com/Kot141078/qubit-of-hope-volume-i/v1.0.2/editions/es/fb2/Qubit_de_la_esperanza_Tomo_I_es_v1.1_2026-04-07.fb2"
+      },
+      "cover_url": "https://ivankotov.eu/assets/media/qubit-of-hope-volume-i/cover-es.webp"
+    },
+    {
+      "language_tag": "de",
+      "language_name": "Deutsch",
+      "title": "Qubit der Hoffnung — Band I",
+      "page_url": "https://ivankotov.eu/qubit-of-hope-volume-i/#de",
+      "role": "translation",
+      "read_url": "https://github.com/Kot141078/qubit-of-hope-volume-i/blob/v1.0.2/editions/de/md/Qubit_der_Hoffnung_Band_I_master_de_v1.1_2026-04-07.md",
+      "raw_markdown_url": "https://raw.githubusercontent.com/Kot141078/qubit-of-hope-volume-i/v1.0.2/editions/de/md/Qubit_der_Hoffnung_Band_I_master_de_v1.1_2026-04-07.md",
+      "download_urls": {
+        "md": "https://raw.githubusercontent.com/Kot141078/qubit-of-hope-volume-i/v1.0.2/editions/de/md/Qubit_der_Hoffnung_Band_I_master_de_v1.1_2026-04-07.md",
+        "pdf": "https://raw.githubusercontent.com/Kot141078/qubit-of-hope-volume-i/v1.0.2/editions/de/pdf/Qubit_der_Hoffnung_Band_I_de_v1.1_2026-04-07.pdf",
+        "epub": "https://raw.githubusercontent.com/Kot141078/qubit-of-hope-volume-i/v1.0.2/editions/de/epub/Qubit_der_Hoffnung_Band_I_de_v1.1_2026-04-07.epub",
+        "fb2": "https://raw.githubusercontent.com/Kot141078/qubit-of-hope-volume-i/v1.0.2/editions/de/fb2/Qubit_der_Hoffnung_Band_I_de_v1.1_2026-04-07.fb2"
+      },
+      "cover_url": "https://ivankotov.eu/assets/media/qubit-of-hope-volume-i/cover-de.webp"
+    },
+    {
+      "language_tag": "nl",
+      "language_name": "Nederlands",
+      "title": "Qubit van hoop — Deel I",
+      "page_url": "https://ivankotov.eu/qubit-of-hope-volume-i/#nl",
+      "role": "translation",
+      "read_url": "https://github.com/Kot141078/qubit-of-hope-volume-i/blob/v1.0.2/editions/nl/md/Qubit_van_hoop_Deel_I_master_nl_v1.1_2026-04-07.md",
+      "raw_markdown_url": "https://raw.githubusercontent.com/Kot141078/qubit-of-hope-volume-i/v1.0.2/editions/nl/md/Qubit_van_hoop_Deel_I_master_nl_v1.1_2026-04-07.md",
+      "download_urls": {
+        "md": "https://raw.githubusercontent.com/Kot141078/qubit-of-hope-volume-i/v1.0.2/editions/nl/md/Qubit_van_hoop_Deel_I_master_nl_v1.1_2026-04-07.md",
+        "pdf": "https://raw.githubusercontent.com/Kot141078/qubit-of-hope-volume-i/v1.0.2/editions/nl/pdf/Qubit_van_hoop_Deel_I_nl_v1.1_2026-04-07.pdf",
+        "epub": "https://raw.githubusercontent.com/Kot141078/qubit-of-hope-volume-i/v1.0.2/editions/nl/epub/Qubit_van_hoop_Deel_I_nl_v1.1_2026-04-07.epub",
+        "fb2": "https://raw.githubusercontent.com/Kot141078/qubit-of-hope-volume-i/v1.0.2/editions/nl/fb2/Qubit_van_hoop_Deel_I_nl_v1.1_2026-04-07.fb2"
+      },
+      "cover_url": "https://ivankotov.eu/assets/media/qubit-of-hope-volume-i/cover-nl.webp"
+    },
+    {
+      "language_tag": "zh-CN",
+      "language_name": "简体中文",
+      "title": "希望的Qubit——第一卷",
+      "page_url": "https://ivankotov.eu/qubit-of-hope-volume-i/#zh-cn",
+      "role": "translation",
+      "read_url": "https://github.com/Kot141078/qubit-of-hope-volume-i/blob/v1.0.2/editions/zh-CN/md/Qubit_xiwang_diyi_juan_zh-CN_v1.0.md",
+      "raw_markdown_url": "https://raw.githubusercontent.com/Kot141078/qubit-of-hope-volume-i/v1.0.2/editions/zh-CN/md/Qubit_xiwang_diyi_juan_zh-CN_v1.0.md",
+      "download_urls": {
+        "md": "https://raw.githubusercontent.com/Kot141078/qubit-of-hope-volume-i/v1.0.2/editions/zh-CN/md/Qubit_xiwang_diyi_juan_zh-CN_v1.0.md",
+        "pdf": "https://raw.githubusercontent.com/Kot141078/qubit-of-hope-volume-i/v1.0.2/editions/zh-CN/pdf/Qubit_of_Hope_Volume_I_zh-CN_v1.1_2026-04-07.pdf",
+        "epub": "https://raw.githubusercontent.com/Kot141078/qubit-of-hope-volume-i/v1.0.2/editions/zh-CN/epub/Qubit_of_Hope_Volume_I_zh-CN_v1.1_2026-04-07.epub",
+        "fb2": "https://raw.githubusercontent.com/Kot141078/qubit-of-hope-volume-i/v1.0.2/editions/zh-CN/fb2/Qubit_of_Hope_Volume_I_zh-CN_v1.1_2026-04-07.fb2"
+      },
+      "cover_url": "https://ivankotov.eu/assets/media/qubit-of-hope-volume-i/cover-zh-cn.webp"
+    }
+  ]
 }

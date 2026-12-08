@@ -111,7 +111,8 @@ Diary engine surfaces are prepared through plain Markdown source files in `conte
 - `l4/index.html`
 - `actor-grounding-layer/index.html`
 - `ser/index.html`
-- `qubit-of-hope/index.html`
+- `qubit-of-hope/index.html` — Qubit of Hope trilogy hub
+- `qubit-of-hope-volume-i/index.html` — Volume I reading page
 - `qubit-of-hope-volume-ii/index.html`
 - `glossary/index.html`
 - `reading-path/index.html`
@@ -137,6 +138,7 @@ Diary engine surfaces are prepared through plain Markdown source files in `conte
 - `diary-tags.json` — machine-readable diary tag index
 - `diary-feed.xml` — machine-readable RSS feed for the diary archive
 - `actor-grounding-layer.json` — machine-readable grounding layer node
+- `qubit-of-hope.json` — Volume I edition, cover, format and audio metadata
 - `qubit-of-hope-volume-ii.json` — machine-readable narrative continuation node
 - `canonical-map.json` — canonical term and node map
 - `works-index.json` — machine-readable public works index

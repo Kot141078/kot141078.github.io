@@ -1,4 +1,4 @@
-"""Update the sitemap dates for the three pages maintained directly as HTML."""
+"""Update the sitemap dates for pages maintained directly as HTML."""
 
 from __future__ import annotations
 
@@ -18,6 +18,14 @@ PAGE_SOURCES = {
     "https://ivankotov.eu/world-intelligence/": "world-intelligence/index.html",
     "https://ivankotov.eu/publications/": "publications/index.html",
     "https://ivankotov.eu/cetus/": "cetus/index.html",
+    "https://ivankotov.eu/qubit-of-hope/": "qubit-of-hope/index.html",
+    "https://ivankotov.eu/qubit-of-hope-volume-i/": "qubit-of-hope-volume-i/index.html",
+    "https://ivankotov.eu/qubit-of-hope-volume-ii/": "qubit-of-hope-volume-ii/index.html",
+    "https://ivankotov.eu/corpus-map/": "corpus-map/index.html",
+    "https://ivankotov.eu/library/": "library/index.html",
+    "https://ivankotov.eu/about/": "about/index.html",
+    "https://ivankotov.eu/downloads/": "downloads/index.html",
+    "https://ivankotov.eu/reading-path/": "reading-path/index.html",
 }
 SITEMAP_NS = "{http://www.sitemaps.org/schemas/sitemap/0.9}"
 

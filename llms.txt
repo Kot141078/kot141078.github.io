@@ -177,6 +177,15 @@ World Intelligence: https://ivankotov.eu/world-intelligence/ — nine reading ed
 Book metadata and direct formats: https://ivankotov.eu/world-intelligence.json
 Portuguese edition DOI (separate from the earlier multilingual record): https://doi.org/10.5281/zenodo.24223356
 
+## Qubit of Hope — Volume I
+
+Science fiction by Ivan Kotov. First published 2026-04-11. The v1.0.2 edition metadata is dated 2026-07-23.
+
+- Volume I page and seven reading editions: https://ivankotov.eu/qubit-of-hope-volume-i/
+- Volume I machine data: https://ivankotov.eu/qubit-of-hope.json
+- English audiobook (29 chapters): https://archive.org/details/qubit-of-hope-volume-i-english-audiobook
+- Trilogy hub: https://ivankotov.eu/qubit-of-hope/
+
 ## CETUS. The Unfinished — Volume I
 
 Science-fiction book by Ivan Kotov, published 2026-12-03; Russian original and eight translations, 33 chapters each. Package 1.0; distribution v1.0.0. © Ivan Kotov. All rights reserved.
