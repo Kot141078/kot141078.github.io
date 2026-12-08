@@ -7,11 +7,11 @@
   "preferred_label_rule": "Use preferred_label in new machine-facing records. alternate_labels are discovery aliases, not strict equivalents outside the declared scope.",
   "claim_boundary": "These records are a machine-routing projection of cited public sources. They do not establish entity status, consciousness, personhood, validation, deployment authorization, or authority transfer.",
   "source_hashes": {
-    "canonical_map": "2f739f6dab224d4b59127bec92f796ad183e1b78225512f4f1ee216b7cee9042",
+    "canonical_map": "a5880cdd7da70715f855d69be63a9e1ac7d4763bae510fae7c0fcbd469d8d000",
     "core_terms": "44b2b6557b02eb7008e418e4ef3194bd2d624f0d74ffa8dfa9be77365636a2b5",
     "distinctions": "757ba3ef7241e273a57dc4569da1a93000c5ec1ed82ead832e2a4ad7f41fb18e"
   },
-  "term_count": 52,
+  "term_count": 53,
   "terms": [
     {
       "local_id": "a",
@@ -957,6 +957,24 @@
       "definition": "Book-layer hub for Volumes I, II, and III as the narrative/public trilogy surface complementary to AGI, L4, and SER.",
       "scope": "Public corpus routing definition.",
       "authoritative_source": "https://ivankotov.eu/qubit-of-hope/",
+      "source_version": null,
+      "status": "site-canonical-routing",
+      "non_equivalents": [
+        "a substitute for the protocol layer",
+        "the canonical home of AGI, L4, or SER definitions"
+      ],
+      "related_terms": [],
+      "language": "en"
+    },
+    {
+      "term_id": "https://ivankotov.eu/terms/qubit-of-hope-volume-i",
+      "local_id": "qubit-of-hope-volume-i",
+      "preferred_label": "Qubit of Hope — Volume I",
+      "alternate_labels": [],
+      "long_form": null,
+      "definition": "First volume of the Qubit of Hope trilogy, with seven reading editions and an English audiobook.",
+      "scope": "Public corpus routing definition.",
+      "authoritative_source": "https://ivankotov.eu/qubit-of-hope-volume-i/",
       "source_version": "1.0.2",
       "status": "site-canonical-routing",
       "non_equivalents": [

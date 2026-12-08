@@ -568,6 +568,19 @@
     },
     {
       "@type": "DefinedTerm",
+      "@id": "https://ivankotov.eu/terms/qubit-of-hope-volume-i",
+      "termCode": "qubit-of-hope-volume-i",
+      "name": "Qubit of Hope — Volume I",
+      "alternateName": [],
+      "description": "First volume of the Qubit of Hope trilogy, with seven reading editions and an English audiobook.",
+      "inDefinedTermSet": {
+        "@id": "https://ivankotov.eu/term-registry.jsonld"
+      },
+      "url": "https://ivankotov.eu/qubit-of-hope-volume-i/",
+      "inLanguage": "en"
+    },
+    {
+      "@type": "DefinedTerm",
       "@id": "https://ivankotov.eu/terms/qubit-of-hope-volume-ii",
       "termCode": "qubit-of-hope-volume-ii",
       "name": "Qubit of Hope — Volume II",
