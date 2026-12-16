@@ -194,6 +194,7 @@ Science fiction by Ivan Kotov. First formally published 2026-04-17. The v1.0.2 D
 - Volume II page and seven reading editions: https://ivankotov.eu/qubit-of-hope-volume-ii/
 - Volume II machine data: https://ivankotov.eu/qubit-of-hope-volume-ii.json
 - English audiobook (34 chapters): https://archive.org/details/qubit-of-hope-volume-ii-english-audiobook
+- French audiobook (34 chapters): https://archive.org/details/qubit-of-hope-volume-ii-french-audiobook
 - Trilogy hub: https://ivankotov.eu/qubit-of-hope/
 
 ## Qubit of Hope — Volume III
