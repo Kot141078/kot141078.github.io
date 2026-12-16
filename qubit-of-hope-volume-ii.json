@@ -5,7 +5,7 @@
   "volume": 2,
   "series": "Qubit of Hope / Кубит надежды",
   "series_page": "https://ivankotov.eu/qubit-of-hope/",
-  "summary": "Mark investigates the mysterious Line in his glass in Ivan Kotov’s science-fiction trilogy. Read Volume II in seven languages or listen in English.",
+  "summary": "Mark investigates the mysterious Line in his glass in Ivan Kotov’s science-fiction trilogy. Read Volume II in seven languages or listen in English and French.",
   "source_repo": "https://github.com/Kot141078/qubit-of-hope-volume-ii",
   "current_release": "https://github.com/Kot141078/qubit-of-hope-volume-ii/releases/tag/v1.0.2",
   "first_release": "https://github.com/Kot141078/qubit-of-hope-volume-ii/releases/tag/v1.0.0",
@@ -113,7 +113,14 @@
         "epub": "https://raw.githubusercontent.com/Kot141078/qubit-of-hope-volume-ii/v1.0.2/editions/fr/epub/Qubit_d_espoir_Tome_II_fr.epub",
         "fb2": "https://raw.githubusercontent.com/Kot141078/qubit-of-hope-volume-ii/v1.0.2/editions/fr/fb2/Qubit_d_espoir_Tome_II_fr.fb2"
       },
-      "cover_url": "https://ivankotov.eu/assets/media/qubit-of-hope-volume-ii/cover-fr.webp"
+      "cover_url": "https://ivankotov.eu/assets/media/qubit-of-hope-volume-ii/cover-fr.webp",
+      "audiobook": {
+        "archive_url": "https://archive.org/details/qubit-of-hope-volume-ii-french-audiobook",
+        "language_tag": "fr",
+        "platform": "Internet Archive",
+        "format": "MP3",
+        "chapter_count": 34
+      }
     },
     {
       "language_tag": "es",

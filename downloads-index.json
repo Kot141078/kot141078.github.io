@@ -1095,6 +1095,14 @@
       "note": "34 chapter tracks."
     },
     {
+      "object": "Qubit of Hope — Volume II",
+      "surface": "Internet Archive audiobook",
+      "format": "audio/mpeg",
+      "language": "fr",
+      "url": "https://archive.org/details/qubit-of-hope-volume-ii-french-audiobook",
+      "note": "34 chapter tracks."
+    },
+    {
       "object": "Qubit of Hope — Volume III",
       "surface": "GitHub release v1.0.2",
       "format": "release page",
