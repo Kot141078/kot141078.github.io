@@ -204,6 +204,7 @@ Science fiction by Ivan Kotov. First formally published 2026-05-03. The v1.0.2 D
 - Volume III page and seven reading editions: https://ivankotov.eu/qubit-of-hope-volume-iii/
 - Volume III machine data: https://ivankotov.eu/qubit-of-hope-volume-iii.json
 - English audiobook (32 chapters): https://archive.org/details/qubit-of-hope-volume-iii-english-audiobook
+- French audiobook (32 chapters): https://archive.org/details/qubit-of-hope-volume-iii-french-audiobook
 - Trilogy hub: https://ivankotov.eu/qubit-of-hope/
 
 ## CETUS. The Unfinished — Volume I
