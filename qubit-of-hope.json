@@ -5,7 +5,7 @@
   "volume": 1,
   "series": "Qubit of Hope / Кубит надежды",
   "series_page": "https://ivankotov.eu/qubit-of-hope/",
-  "summary": "A science-fiction novel about an Amsterdam glassblower and his digital companion. Read Volume I in seven languages or listen in English.",
+  "summary": "A science-fiction novel about an Amsterdam glassblower and his digital companion. Read Volume I in seven languages or listen in English and French.",
   "source_repo": "https://github.com/Kot141078/qubit-of-hope-volume-i",
   "current_release": "https://github.com/Kot141078/qubit-of-hope-volume-i/releases/tag/v1.0.2",
   "version": "1.0.2",
@@ -103,7 +103,14 @@
         "epub": "https://raw.githubusercontent.com/Kot141078/qubit-of-hope-volume-i/v1.0.2/editions/fr/epub/Qubit_de_l_espoir_Tome_I_fr_v1.1_2026-04-07.epub",
         "fb2": "https://raw.githubusercontent.com/Kot141078/qubit-of-hope-volume-i/v1.0.2/editions/fr/fb2/Qubit_de_l_espoir_Tome_I_fr_v1.1_2026-04-07.fb2"
       },
-      "cover_url": "https://ivankotov.eu/assets/media/qubit-of-hope-volume-i/cover-fr.webp"
+      "cover_url": "https://ivankotov.eu/assets/media/qubit-of-hope-volume-i/cover-fr.webp",
+      "audiobook": {
+        "archive_url": "https://archive.org/details/qubit-of-hope-volume-i-french-audiobook",
+        "language_tag": "fr",
+        "platform": "Internet Archive",
+        "format": "MP3",
+        "chapter_count": 29
+      }
     },
     {
       "language_tag": "es",
