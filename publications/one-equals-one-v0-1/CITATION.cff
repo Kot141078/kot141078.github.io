@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "Please cite the Zenodo working paper using the version DOI given below."
+title: "1=1. Does Retaining the Original Instance Matter in Defensive Deception?"
+authors:
+  - family-names: Kotov
+    given-names: Ivan
+    orcid: "https://orcid.org/0009-0009-6002-9845"
+version: "0.1"
+date-released: "2026-12-19"
+doi: "10.5281/zenodo.25429065"
+url: "https://doi.org/10.5281/zenodo.25429065"
+preferred-citation:
+  type: report
+  title: "1=1. Does Retaining the Original Instance Matter in Defensive Deception?"
+  authors:
+    - family-names: Kotov
+      given-names: Ivan
+      orcid: "https://orcid.org/0009-0009-6002-9845"
+  year: 2026
+  date-released: "2026-12-19"
+  version: "0.1"
+  doi: "10.5281/zenodo.25429065"
+  url: "https://doi.org/10.5281/zenodo.25429065"
+  publisher:
+    name: Zenodo
+  notes: "Working paper. English and Russian editions."

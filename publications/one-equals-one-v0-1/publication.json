@@ -1,0 +1,133 @@
+{
+  "id": "one-equals-one-v0-1",
+  "title": "1=1. Does Retaining the Original Instance Matter in Defensive Deception?",
+  "title_ru": "1=1. Важно ли сохранять исходный экземпляр, когда защита строится на обмане?",
+  "author": "Ivan Kotov",
+  "orcid": "https://orcid.org/0009-0009-6002-9845",
+  "version": "0.1",
+  "publication_date": "2026-12-19",
+  "publication_type": "Working paper",
+  "status": "published",
+  "languages": [
+    "en",
+    "ru"
+  ],
+  "keywords": [
+    "defensive deception",
+    "cyber deception",
+    "instance identity",
+    "provenance",
+    "decision-making under uncertainty",
+    "tabletop experiments",
+    "equivalence testing"
+  ],
+  "abstract": "An intruder spends an hour using a channel that appears to work. Did the intruder spend any of that hour looking for another way in? Time spent on the first channel cannot answer the question. I use 1=1 to express a stronger requirement than a convincing appearance of success. The particular instance that entered must continue in a changed role under the defender’s control. What does this buy? For a fixed decision rule, a hidden substitution that leaves all observations and choices unchanged cannot alter the probability of looking elsewhere. Retention could still matter to the defender through the cost of preserving a coherent history or the quality of a later judgment. I propose two offline comparisons that separate these effects and specify when to drop the requirement. This is a conceptual argument and a study proposal. No experimental results are reported.",
+  "abstract_ru": "Нарушитель целый час пользуется каналом, который, судя по всему, работает. Искал ли он за это время другой вход? По длительности сеанса этого не узнать. Формула 1=1 требует большего, чем убедительная видимость успеха. Тот самый экземпляр, который вошёл в систему, должен продолжить работу в новой роли под контролем защитника. Что это даёт? Допустим, человек по-прежнему видит то же самое, располагает тем же выбором и принимает решения по тому же правилу. Тогда сама скрытая замена не может повлиять на вероятность поиска другого пути. Для защитника разница всё же возможна. От сохранения оригинала может зависеть, сколько труда потребуется, чтобы вести непротиворечивую историю событий, и насколько обоснованным окажется следующее решение. Я предлагаю два эксперимента без подключения к сети, чтобы разделить эти эффекты, и указываю, когда от требования сохранять оригинал можно отказаться. В заметке изложены ход рассуждений и план исследования. Экспериментальных результатов пока нет.",
+  "summary": "Does an intruder who keeps using one channel also look for another? The paper separates that choice from the question of whether keeping the original instance helps the defender make a better decision. It proposes two offline studies. No experimental results are reported.",
+  "evidence_boundary": "The paper proposes two offline studies. It reports no experimental results and makes no claim of operational effectiveness.",
+  "version_doi": "10.5281/zenodo.25429065",
+  "concept_doi": "10.5281/zenodo.25429064",
+  "zenodo_record": "https://zenodo.org/records/25429065",
+  "canonical_url": "https://ivankotov.eu/publications/one-equals-one-v0-1/",
+  "github": "https://github.com/Kot141078/advanced-global-intelligence/tree/e24f6022c1cb2a20d663c4f199cbdf11c18a6bfa/publications/one-equals-one-v0-1",
+  "source_commit": "e24f6022c1cb2a20d663c4f199cbdf11c18a6bfa",
+  "source_publication_record": "https://raw.githubusercontent.com/Kot141078/advanced-global-intelligence/e24f6022c1cb2a20d663c4f199cbdf11c18a6bfa/publications/one-equals-one-v0-1/PUBLICATION_RECORD.json",
+  "rights": "© 2026 Ivan Kotov. All Rights Reserved.",
+  "rights_url": "https://github.com/Kot141078/advanced-global-intelligence/blob/e24f6022c1cb2a20d663c4f199cbdf11c18a6bfa/publications/one-equals-one-v0-1/RIGHTS.md",
+  "citation_cff": "https://ivankotov.eu/publications/one-equals-one-v0-1/CITATION.cff",
+  "files": [
+    {
+      "path": "files/One_Equals_One_v0.1_25429065_EN.md",
+      "role": "reader_markdown",
+      "language": "en",
+      "bytes": 17253,
+      "sha256": "619ce1cbbbef4f4b39514a53b28b78cf086f4a30fa2af3155fb1829a3f66b681",
+      "zenodo_content_url": "https://zenodo.org/records/25429065/files/One_Equals_One_v0.1_25429065_EN.md?download=1",
+      "url": "https://ivankotov.eu/publications/one-equals-one-v0-1/files/One_Equals_One_v0.1_25429065_EN.md",
+      "github_source_url": "https://raw.githubusercontent.com/Kot141078/advanced-global-intelligence/e24f6022c1cb2a20d663c4f199cbdf11c18a6bfa/publications/one-equals-one-v0-1/release/One_Equals_One_v0.1_25429065_EN.md"
+    },
+    {
+      "path": "files/One_Equals_One_v0.1_25429065_EN.pdf",
+      "role": "reader_pdf",
+      "language": "en",
+      "bytes": 190251,
+      "sha256": "593be6af91192f81f797fdaf598175fe3be5360c5910e013570c983397624a38",
+      "zenodo_content_url": "https://zenodo.org/records/25429065/files/One_Equals_One_v0.1_25429065_EN.pdf?download=1",
+      "url": "https://ivankotov.eu/publications/one-equals-one-v0-1/files/One_Equals_One_v0.1_25429065_EN.pdf",
+      "github_source_url": "https://raw.githubusercontent.com/Kot141078/advanced-global-intelligence/e24f6022c1cb2a20d663c4f199cbdf11c18a6bfa/publications/one-equals-one-v0-1/release/One_Equals_One_v0.1_25429065_EN.pdf"
+    },
+    {
+      "path": "files/One_Equals_One_v0.1_25429065_RU.md",
+      "role": "reader_markdown",
+      "language": "ru",
+      "bytes": 30523,
+      "sha256": "85c4f96034621b651dbc60f4accba52b3dd183246eeb130e4ea99dda22666b24",
+      "zenodo_content_url": "https://zenodo.org/records/25429065/files/One_Equals_One_v0.1_25429065_RU.md?download=1",
+      "url": "https://ivankotov.eu/publications/one-equals-one-v0-1/files/One_Equals_One_v0.1_25429065_RU.md",
+      "github_source_url": "https://raw.githubusercontent.com/Kot141078/advanced-global-intelligence/e24f6022c1cb2a20d663c4f199cbdf11c18a6bfa/publications/one-equals-one-v0-1/release/One_Equals_One_v0.1_25429065_RU.md"
+    },
+    {
+      "path": "files/One_Equals_One_v0.1_25429065_RU.pdf",
+      "role": "reader_pdf",
+      "language": "ru",
+      "bytes": 221109,
+      "sha256": "969db17259fdfe811f8bc390bf68edb2eeee057aa069236540f68190cf79bcc1",
+      "zenodo_content_url": "https://zenodo.org/records/25429065/files/One_Equals_One_v0.1_25429065_RU.pdf?download=1",
+      "url": "https://ivankotov.eu/publications/one-equals-one-v0-1/files/One_Equals_One_v0.1_25429065_RU.pdf",
+      "github_source_url": "https://raw.githubusercontent.com/Kot141078/advanced-global-intelligence/e24f6022c1cb2a20d663c4f199cbdf11c18a6bfa/publications/one-equals-one-v0-1/release/One_Equals_One_v0.1_25429065_RU.pdf"
+    },
+    {
+      "path": "files/SHA256SUMS.txt",
+      "role": "deposited_checksums",
+      "bytes": 406,
+      "sha256": "20f12c3512d0b3d3cffb2c0d50dce7f544dea15107ae59425f23362c901b1116",
+      "zenodo_content_url": "https://zenodo.org/records/25429065/files/SHA256SUMS.txt?download=1",
+      "url": "https://ivankotov.eu/publications/one-equals-one-v0-1/files/SHA256SUMS.txt",
+      "github_source_url": "https://raw.githubusercontent.com/Kot141078/advanced-global-intelligence/e24f6022c1cb2a20d663c4f199cbdf11c18a6bfa/publications/one-equals-one-v0-1/release/SHA256SUMS.txt"
+    }
+  ],
+  "distribution_note": "The four documents and the accompanying checksum list are the five deposited files. The citation file comes from the GitHub edition.",
+  "related_works": [
+    {
+      "title": "Instrumental-c / Enterprise Work-Bound c Public Concept Package",
+      "relation": "Cites",
+      "doi": "10.5281/zenodo.20334839",
+      "doi_url": "https://doi.org/10.5281/zenodo.20334839",
+      "purpose": "Reference [10] in section 6 distinguishes memory from permission.",
+      "url": "https://ivankotov.eu/publications/instrumental-c-public-portfolio/"
+    }
+  ],
+  "further_reading": [
+    {
+      "title": "Entity vs. Profile",
+      "url": "https://ivankotov.eu/publications/entity-vs-profile-v0-1-1/",
+      "question": "What can matching behaviour tell us about identity?"
+    },
+    {
+      "title": "AI social roles and memory custody",
+      "url": "https://ivankotov.eu/publications/ai-social-role-separation-memory-custody-v1-0/",
+      "question": "Who may use a record after a change of role?"
+    },
+    {
+      "title": "Shared Open Worlds",
+      "url": "https://ivankotov.eu/publications/shared-open-worlds-human-ai-dyads-v0-2/",
+      "question": "How can we test the value of a shared history separately from permission to act?"
+    },
+    {
+      "title": "Continuity Instrument",
+      "url": "https://ivankotov.eu/publications/continuity-instrument-v1-0-0/",
+      "question": "How do we distinguish a pause, a replay and a gap in the record?",
+      "corrigendum": "https://doi.org/10.5281/zenodo.24337031"
+    },
+    {
+      "title": "Beacon Profile",
+      "url": "https://ivankotov.eu/publications/beacon-profile-v0-1/",
+      "question": "What could help another observer recognise the same participant?"
+    },
+    {
+      "title": "C-Preservation",
+      "url": "https://ivankotov.eu/publications/c-preservation-v1-0/",
+      "question": "When is preserving a participant different from preserving a function?"
+    }
+  ]
+}

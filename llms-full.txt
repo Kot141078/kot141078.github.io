@@ -277,6 +277,19 @@ Science-fiction book by Ivan Kotov, published 2026-12-03; Russian original and e
 - Canonical Russian Markdown: https://raw.githubusercontent.com/Kot141078/cetus-volume-i/v1.0.0/editions/ru/md/CETUS_VOLUME_I_RU_FINAL.md
 - English Markdown: https://raw.githubusercontent.com/Kot141078/cetus-volume-i/v1.0.0/editions/en/md/CETUS_THE_UNFINISHED_EN_CLEAN_v1_0.md
 
+## 1=1. Does Retaining the Original Instance Matter in Defensive Deception?
+
+- [Working paper v0.1](https://ivankotov.eu/publications/one-equals-one-v0-1/) · Ivan Kotov · 2026-12-19 · English and Russian · All Rights Reserved.
+- [Version DOI](https://doi.org/10.5281/zenodo.25429065) · [All versions](https://doi.org/10.5281/zenodo.25429064) · [Zenodo](https://zenodo.org/records/25429065)
+- [English Markdown](https://ivankotov.eu/publications/one-equals-one-v0-1/files/One_Equals_One_v0.1_25429065_EN.md) · [English PDF](https://ivankotov.eu/publications/one-equals-one-v0-1/files/One_Equals_One_v0.1_25429065_EN.pdf)
+- [Russian Markdown](https://ivankotov.eu/publications/one-equals-one-v0-1/files/One_Equals_One_v0.1_25429065_RU.md) · [Russian PDF](https://ivankotov.eu/publications/one-equals-one-v0-1/files/One_Equals_One_v0.1_25429065_RU.pdf)
+- [Publication JSON](https://ivankotov.eu/publications/one-equals-one-v0-1/publication.json) · [Citation](https://ivankotov.eu/publications/one-equals-one-v0-1/CITATION.cff) · [SHA-256](https://ivankotov.eu/publications/one-equals-one-v0-1/files/SHA256SUMS.txt)
+- [GitHub at the publication commit](https://github.com/Kot141078/advanced-global-intelligence/tree/e24f6022c1cb2a20d663c4f199cbdf11c18a6bfa/publications/one-equals-one-v0-1) · [GitHub record](https://raw.githubusercontent.com/Kot141078/advanced-global-intelligence/e24f6022c1cb2a20d663c4f199cbdf11c18a6bfa/publications/one-equals-one-v0-1/PUBLICATION_RECORD.json) · [Rights](https://github.com/Kot141078/advanced-global-intelligence/blob/e24f6022c1cb2a20d663c4f199cbdf11c18a6bfa/publications/one-equals-one-v0-1/RIGHTS.md)
+- Section 6 cites [Instrumental-c / Enterprise Work-Bound c](https://doi.org/10.5281/zenodo.20334839) on memory and permission.
+- The paper proposes two offline studies. It reports no experimental results and makes no claim of operational effectiveness.
+- 1=1. Важно ли сохранять исходный экземпляр, когда защита строится на обмане?
+- The first proposed study concerns the decision to check a second route. The second asks how retaining an instance affects the work and accuracy of a later judgment.
+
 ## Preservation of Participants in a Shared System — v1.0
 
 - Human page: https://ivankotov.eu/publications/c-preservation-v1-0/
