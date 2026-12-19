@@ -14,7 +14,7 @@
   "claim_boundary": "Listing, normalization, or JSON-LD typing does not elevate scientific, technical, legal, empirical, continuity, entity, consciousness, personhood, safety, certification, or deployment claims.",
   "source": {
     "url": "https://ivankotov.eu/works-index.json",
-    "sha256": "d7a1a64d4f09486e4925be240df0c1d0d718d6fb8653835fb13f29184eaed2d5",
+    "sha256": "9c280d8c38468ffbb5749499c9cf878ec3ae8dc9011581fc801d1cb56e34de51",
     "record_count": 64
   },
   "work_count": 64,
@@ -4245,7 +4245,7 @@
       "schema_org_type": "ScholarlyArticle",
       "source_type": "paper",
       "title": "1=1. Does Retaining the Original Instance Matter in Defensive Deception?",
-      "alternative_title": "1=1. Важно ли сохранять исходный экземпляр, когда защита строится на обмане?",
+      "alternative_title": null,
       "role": "instance identity and decision-making in defensive deception",
       "summary": "Does an intruder who keeps using one channel also look for another? The paper separates that choice from the question of whether keeping the original instance helps the defender make a better decision. It proposes two offline studies. No experimental results are reported.",
       "primary_url": "https://ivankotov.eu/publications/one-equals-one-v0-1/",

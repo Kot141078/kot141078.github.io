@@ -287,7 +287,6 @@ Science-fiction book by Ivan Kotov, published 2026-12-03; Russian original and e
 - [GitHub at the publication commit](https://github.com/Kot141078/advanced-global-intelligence/tree/e24f6022c1cb2a20d663c4f199cbdf11c18a6bfa/publications/one-equals-one-v0-1) · [GitHub record](https://raw.githubusercontent.com/Kot141078/advanced-global-intelligence/e24f6022c1cb2a20d663c4f199cbdf11c18a6bfa/publications/one-equals-one-v0-1/PUBLICATION_RECORD.json) · [Rights](https://github.com/Kot141078/advanced-global-intelligence/blob/e24f6022c1cb2a20d663c4f199cbdf11c18a6bfa/publications/one-equals-one-v0-1/RIGHTS.md)
 - Section 6 cites [Instrumental-c / Enterprise Work-Bound c](https://doi.org/10.5281/zenodo.20334839) on memory and permission.
 - The paper proposes two offline studies. It reports no experimental results and makes no claim of operational effectiveness.
-- 1=1. Важно ли сохранять исходный экземпляр, когда защита строится на обмане?
 - The first proposed study concerns the decision to check a second route. The second asks how retaining an instance affects the work and accuracy of a later judgment.
 
 ## Preservation of Participants in a Shared System — v1.0

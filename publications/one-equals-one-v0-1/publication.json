@@ -1,7 +1,6 @@
 {
   "id": "one-equals-one-v0-1",
   "title": "1=1. Does Retaining the Original Instance Matter in Defensive Deception?",
-  "title_ru": "1=1. Важно ли сохранять исходный экземпляр, когда защита строится на обмане?",
   "author": "Ivan Kotov",
   "orcid": "https://orcid.org/0009-0009-6002-9845",
   "version": "0.1",
@@ -22,7 +21,6 @@
     "equivalence testing"
   ],
   "abstract": "An intruder spends an hour using a channel that appears to work. Did the intruder spend any of that hour looking for another way in? Time spent on the first channel cannot answer the question. I use 1=1 to express a stronger requirement than a convincing appearance of success. The particular instance that entered must continue in a changed role under the defender’s control. What does this buy? For a fixed decision rule, a hidden substitution that leaves all observations and choices unchanged cannot alter the probability of looking elsewhere. Retention could still matter to the defender through the cost of preserving a coherent history or the quality of a later judgment. I propose two offline comparisons that separate these effects and specify when to drop the requirement. This is a conceptual argument and a study proposal. No experimental results are reported.",
-  "abstract_ru": "Нарушитель целый час пользуется каналом, который, судя по всему, работает. Искал ли он за это время другой вход? По длительности сеанса этого не узнать. Формула 1=1 требует большего, чем убедительная видимость успеха. Тот самый экземпляр, который вошёл в систему, должен продолжить работу в новой роли под контролем защитника. Что это даёт? Допустим, человек по-прежнему видит то же самое, располагает тем же выбором и принимает решения по тому же правилу. Тогда сама скрытая замена не может повлиять на вероятность поиска другого пути. Для защитника разница всё же возможна. От сохранения оригинала может зависеть, сколько труда потребуется, чтобы вести непротиворечивую историю событий, и насколько обоснованным окажется следующее решение. Я предлагаю два эксперимента без подключения к сети, чтобы разделить эти эффекты, и указываю, когда от требования сохранять оригинал можно отказаться. В заметке изложены ход рассуждений и план исследования. Экспериментальных результатов пока нет.",
   "summary": "Does an intruder who keeps using one channel also look for another? The paper separates that choice from the question of whether keeping the original instance helps the defender make a better decision. It proposes two offline studies. No experimental results are reported.",
   "evidence_boundary": "The paper proposes two offline studies. It reports no experimental results and makes no claim of operational effectiveness.",
   "version_doi": "10.5281/zenodo.25429065",
