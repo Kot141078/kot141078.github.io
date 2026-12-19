@@ -2841,6 +2841,78 @@
         "The universal shared-system proposition and the directional temporal prediction are hypotheses, not established laws or safety guarantees.",
         "The realisation of c, formation of its own preserving motive, and same-c continuity through suspension remain unestablished."
       ]
+    },
+    {
+      "id": "one-equals-one-v0-1",
+      "title": "1=1. Does Retaining the Original Instance Matter in Defensive Deception?",
+      "alternative_title": "1=1. Важно ли сохранять исходный экземпляр, когда защита строится на обмане?",
+      "type": "paper",
+      "subtype": "working paper",
+      "role": "instance identity and decision-making in defensive deception",
+      "primary_url": "https://ivankotov.eu/publications/one-equals-one-v0-1/",
+      "github": "https://github.com/Kot141078/advanced-global-intelligence/tree/e24f6022c1cb2a20d663c4f199cbdf11c18a6bfa/publications/one-equals-one-v0-1",
+      "commit": "e24f6022c1cb2a20d663c4f199cbdf11c18a6bfa",
+      "repository_path": "publications/one-equals-one-v0-1",
+      "date": "2026-12-19",
+      "version": "0.1",
+      "version_doi": "10.5281/zenodo.25429065",
+      "concept_doi": "10.5281/zenodo.25429064",
+      "doi_role": "version",
+      "status": "published_working_paper",
+      "languages": [
+        "en",
+        "ru"
+      ],
+      "license": "All Rights Reserved",
+      "rights": "© 2026 Ivan Kotov. All Rights Reserved.",
+      "summary": "Does an intruder who keeps using one channel also look for another? The paper separates that choice from the question of whether keeping the original instance helps the defender make a better decision. It proposes two offline studies. No experimental results are reported.",
+      "publication_record": "https://raw.githubusercontent.com/Kot141078/advanced-global-intelligence/e24f6022c1cb2a20d663c4f199cbdf11c18a6bfa/publications/one-equals-one-v0-1/PUBLICATION_RECORD.json",
+      "website_metadata": "https://ivankotov.eu/publications/one-equals-one-v0-1/publication.json",
+      "citation_cff": "https://ivankotov.eu/publications/one-equals-one-v0-1/CITATION.cff",
+      "manifest_url": "https://ivankotov.eu/publications/one-equals-one-v0-1/files/SHA256SUMS.txt",
+      "sha256sums_url": "https://ivankotov.eu/publications/one-equals-one-v0-1/files/SHA256SUMS.txt",
+      "canonical_artifacts": [
+        {
+          "format": "Markdown",
+          "filename": "One_Equals_One_v0.1_25429065_EN.md",
+          "language": "en",
+          "media_type": "text/markdown",
+          "bytes": 17253,
+          "sha256": "619ce1cbbbef4f4b39514a53b28b78cf086f4a30fa2af3155fb1829a3f66b681",
+          "url": "https://ivankotov.eu/publications/one-equals-one-v0-1/files/One_Equals_One_v0.1_25429065_EN.md"
+        },
+        {
+          "format": "PDF",
+          "filename": "One_Equals_One_v0.1_25429065_EN.pdf",
+          "language": "en",
+          "media_type": "application/pdf",
+          "bytes": 190251,
+          "sha256": "593be6af91192f81f797fdaf598175fe3be5360c5910e013570c983397624a38",
+          "url": "https://ivankotov.eu/publications/one-equals-one-v0-1/files/One_Equals_One_v0.1_25429065_EN.pdf"
+        },
+        {
+          "format": "Markdown",
+          "filename": "One_Equals_One_v0.1_25429065_RU.md",
+          "language": "ru",
+          "media_type": "text/markdown",
+          "bytes": 30523,
+          "sha256": "85c4f96034621b651dbc60f4accba52b3dd183246eeb130e4ea99dda22666b24",
+          "url": "https://ivankotov.eu/publications/one-equals-one-v0-1/files/One_Equals_One_v0.1_25429065_RU.md"
+        },
+        {
+          "format": "PDF",
+          "filename": "One_Equals_One_v0.1_25429065_RU.pdf",
+          "language": "ru",
+          "media_type": "application/pdf",
+          "bytes": 221109,
+          "sha256": "969db17259fdfe811f8bc390bf68edb2eeee057aa069236540f68190cf79bcc1",
+          "url": "https://ivankotov.eu/publications/one-equals-one-v0-1/files/One_Equals_One_v0.1_25429065_RU.pdf"
+        }
+      ],
+      "non_claims": [
+        "No experimental results are reported.",
+        "The paper does not establish operational effectiveness or provide a deployable system."
+      ]
     }
   ]
 }

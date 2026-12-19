@@ -4,7 +4,7 @@
   "@id": "https://ivankotov.eu/scientific-corpus.jsonld",
   "url": "https://ivankotov.eu/scientific-corpus-index.json",
   "name": "Ivan Kotov public authored corpus — normalized machine index",
-  "numberOfItems": 63,
+  "numberOfItems": 64,
   "itemListOrder": "https://schema.org/ItemListOrderAscending",
   "itemListElement": [
     {
@@ -1233,6 +1233,30 @@
         "identifier": [
           "https://doi.org/10.5281/zenodo.24818361",
           "https://doi.org/10.5281/zenodo.24818360"
+        ]
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 64,
+      "item": {
+        "@type": "ScholarlyArticle",
+        "@id": "https://ivankotov.eu/id/work/one-equals-one-v0-1",
+        "name": "1=1. Does Retaining the Original Instance Matter in Defensive Deception?",
+        "url": "https://ivankotov.eu/publications/one-equals-one-v0-1/",
+        "creator": {
+          "@id": "https://ivankotov.eu/about/#person"
+        },
+        "version": "0.1",
+        "datePublished": "2026-12-19",
+        "description": "Does an intruder who keeps using one channel also look for another? The paper separates that choice from the question of whether keeping the original instance helps the defender make a better decision. It proposes two offline studies. No experimental results are reported.",
+        "inLanguage": [
+          "en",
+          "ru"
+        ],
+        "identifier": [
+          "https://doi.org/10.5281/zenodo.25429065",
+          "https://doi.org/10.5281/zenodo.25429064"
         ]
       }
     }

@@ -14,10 +14,10 @@
   "claim_boundary": "Listing, normalization, or JSON-LD typing does not elevate scientific, technical, legal, empirical, continuity, entity, consciousness, personhood, safety, certification, or deployment claims.",
   "source": {
     "url": "https://ivankotov.eu/works-index.json",
-    "sha256": "4802aafc76635acdeaf6fdee3bc13adeedd1b99bf9a3a86f6a37f47faf6f9b29",
-    "record_count": 63
+    "sha256": "d7a1a64d4f09486e4925be240df0c1d0d718d6fb8653835fb13f29184eaed2d5",
+    "record_count": 64
   },
-  "work_count": 63,
+  "work_count": 64,
   "works": [
     {
       "id": "boundary-preserving-ai-composition-v0-4",
@@ -4238,6 +4238,74 @@
         "unknown": []
       },
       "legacy_source_pointer": "/works-index.json#/works/62"
+    },
+    {
+      "id": "one-equals-one-v0-1",
+      "@id": "https://ivankotov.eu/id/work/one-equals-one-v0-1",
+      "schema_org_type": "ScholarlyArticle",
+      "source_type": "paper",
+      "title": "1=1. Does Retaining the Original Instance Matter in Defensive Deception?",
+      "alternative_title": "1=1. Важно ли сохранять исходный экземпляр, когда защита строится на обмане?",
+      "role": "instance identity and decision-making in defensive deception",
+      "summary": "Does an intruder who keeps using one channel also look for another? The paper separates that choice from the question of whether keeping the original instance helps the defender make a better decision. It proposes two offline studies. No experimental results are reported.",
+      "primary_url": "https://ivankotov.eu/publications/one-equals-one-v0-1/",
+      "version": "0.1",
+      "date": "2026-12-19",
+      "status": "published_working_paper",
+      "languages": [
+        "en",
+        "ru"
+      ],
+      "source_language_labels": [],
+      "identifiers": {
+        "published_doi": "https://doi.org/10.5281/zenodo.25429065",
+        "doi_role": "version",
+        "version_doi": "https://doi.org/10.5281/zenodo.25429065",
+        "concept_doi": "https://doi.org/10.5281/zenodo.25429064",
+        "other": []
+      },
+      "source": {
+        "repository_url": "https://github.com/Kot141078/advanced-global-intelligence",
+        "repository_detail_url": "https://github.com/Kot141078/advanced-global-intelligence/tree/e24f6022c1cb2a20d663c4f199cbdf11c18a6bfa/publications/one-equals-one-v0-1",
+        "repository_path": "publications/one-equals-one-v0-1",
+        "release_url": null,
+        "release_tag": null,
+        "commit": "e24f6022c1cb2a20d663c4f199cbdf11c18a6bfa"
+      },
+      "licenses": {
+        "overall": "All Rights Reserved",
+        "software": null,
+        "documentation": null,
+        "machine_metadata": null,
+        "rights": "© 2026 Ivan Kotov. All Rights Reserved."
+      },
+      "integrity": {
+        "sha256": null,
+        "archive_sha256": null,
+        "manifest_url": "https://ivankotov.eu/publications/one-equals-one-v0-1/files/SHA256SUMS.txt",
+        "checksums_url": "https://ivankotov.eu/publications/one-equals-one-v0-1/files/SHA256SUMS.txt"
+      },
+      "claim_boundary": {
+        "non_claims": [
+          "No experimental results are reported.",
+          "The paper does not establish operational effectiveness or provide a deployable system."
+        ],
+        "source_field": "non_claims",
+        "rule": "Publication, DOI, repository presence, checksum, or internal review does not by itself establish implementation, reproduction, validation, safety, entity status, consciousness, personhood, or deployment authorization."
+      },
+      "metadata_completeness": {
+        "known": [
+          "version",
+          "date",
+          "version_doi",
+          "languages",
+          "license",
+          "repository",
+          "claim_boundary"
+        ],
+        "unknown": []
+      },
+      "legacy_source_pointer": "/works-index.json#/works/63"
     }
   ]
 }

@@ -1,0 +1,5 @@
+files/** -text
+/CITATION.cff -text
+/index.html text eol=lf
+/publication.json text eol=lf
+/.gitattributes text eol=lf
