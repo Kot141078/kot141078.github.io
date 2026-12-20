@@ -1111,6 +1111,14 @@
       "note": "34 chapter tracks."
     },
     {
+      "object": "Qubit of Hope — Volume II",
+      "surface": "Internet Archive audiobook",
+      "format": "audio/mpeg",
+      "language": "de",
+      "url": "https://archive.org/details/qubit-of-hope-volume-ii-german-audiobook",
+      "note": "34 chapter tracks."
+    },
+    {
       "object": "Qubit of Hope — Volume III",
       "surface": "GitHub release v1.0.2",
       "format": "release page",
