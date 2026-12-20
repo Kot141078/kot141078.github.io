@@ -5,7 +5,7 @@
   "volume": 3,
   "series": "Qubit of Hope / Кубит надежды",
   "series_page": "https://ivankotov.eu/qubit-of-hope/",
-  "summary": "Mark fights to protect an independent life in the conclusion of Ivan Kotov’s science-fiction trilogy. Read in seven languages or listen in English, French and German.",
+  "summary": "Mark fights to protect an independent life in the conclusion of Ivan Kotov’s science-fiction trilogy. Read in seven languages or listen in English, French, German and Spanish.",
   "source_repo": "https://github.com/Kot141078/qubit-of-hope-volume-iii",
   "current_release": "https://github.com/Kot141078/qubit-of-hope-volume-iii/releases/tag/v1.0.2",
   "version": "1.0.2",
@@ -136,7 +136,14 @@
         "epub": "https://raw.githubusercontent.com/Kot141078/qubit-of-hope-volume-iii/v1.0.2/editions/es/epub/El_cubit_de_la_esperanza_Tomo_III_es.epub",
         "fb2": "https://raw.githubusercontent.com/Kot141078/qubit-of-hope-volume-iii/v1.0.2/editions/es/fb2/El_cubit_de_la_esperanza_Tomo_III_es.fb2"
       },
-      "cover_url": "https://ivankotov.eu/assets/media/qubit-of-hope-volume-iii/cover-es.webp"
+      "cover_url": "https://ivankotov.eu/assets/media/qubit-of-hope-volume-iii/cover-es.webp",
+      "audiobook": {
+        "archive_url": "https://archive.org/details/qubit-of-hope-volume-iii-spanish-audiobook",
+        "language_tag": "es",
+        "platform": "Internet Archive",
+        "format": "MP3",
+        "chapter_count": 32
+      }
     },
     {
       "language_tag": "de",
