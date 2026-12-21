@@ -5,7 +5,7 @@
     {
       "tag": "AI Architecture",
       "slug": "ai-architecture",
-      "count": 131,
+      "count": 132,
       "page": "https://ivankotov.eu/diary/tags/ai-architecture/",
       "aliases": [
         "AI Architecture",
@@ -36,6 +36,16 @@
       ]
     },
     {
+      "tag": "AI",
+      "slug": "ai",
+      "count": 119,
+      "page": "https://ivankotov.eu/diary/tags/ai/",
+      "aliases": [
+        "AI",
+        "Artificial Intelligence"
+      ]
+    },
+    {
       "tag": "AI Safety",
       "slug": "ai-safety",
       "count": 117,
@@ -44,16 +54,6 @@
         "AI Safety",
         "AISafety",
         "AIsafety"
-      ]
-    },
-    {
-      "tag": "AI",
-      "slug": "ai",
-      "count": 116,
-      "page": "https://ivankotov.eu/diary/tags/ai/",
-      "aliases": [
-        "AI",
-        "Artificial Intelligence"
       ]
     },
     {
@@ -71,7 +71,7 @@
     {
       "tag": "AI Governance",
       "slug": "ai-governance",
-      "count": 77,
+      "count": 78,
       "page": "https://ivankotov.eu/diary/tags/ai-governance/",
       "aliases": [
         "AI Governance",
@@ -83,7 +83,7 @@
     {
       "tag": "Systems Thinking",
       "slug": "systems-thinking",
-      "count": 67,
+      "count": 68,
       "page": "https://ivankotov.eu/diary/tags/systems-thinking/",
       "aliases": [
         "Systems Thinking",
@@ -93,7 +93,7 @@
     {
       "tag": "ArtificialIntelligence",
       "slug": "artificialintelligence",
-      "count": 52,
+      "count": 53,
       "page": "https://ivankotov.eu/diary/tags/artificialintelligence/",
       "aliases": [
         "ArtificialIntelligence"
@@ -155,7 +155,7 @@
     {
       "tag": "AI Infrastructure",
       "slug": "ai-infrastructure",
-      "count": 34,
+      "count": 35,
       "page": "https://ivankotov.eu/diary/tags/ai-infrastructure/",
       "aliases": [
         "AI Infrastructure",
@@ -196,7 +196,7 @@
     {
       "tag": "LocalAI",
       "slug": "localai",
-      "count": 31,
+      "count": 32,
       "page": "https://ivankotov.eu/diary/tags/localai/",
       "aliases": [
         "LocalAI"
@@ -227,7 +227,7 @@
     {
       "tag": "Digital Sovereignty",
       "slug": "digital-sovereignty",
-      "count": 25,
+      "count": 26,
       "page": "https://ivankotov.eu/diary/tags/digital-sovereignty/",
       "aliases": [
         "Digital Sovereignty",
@@ -237,11 +237,20 @@
     {
       "tag": "Future of Work",
       "slug": "future-of-work",
-      "count": 25,
+      "count": 26,
       "page": "https://ivankotov.eu/diary/tags/future-of-work/",
       "aliases": [
         "Future of Work",
         "FutureOfWork"
+      ]
+    },
+    {
+      "tag": "TemporalAIPresence",
+      "slug": "temporalaipresence",
+      "count": 23,
+      "page": "https://ivankotov.eu/diary/tags/temporalaipresence/",
+      "aliases": [
+        "TemporalAIPresence"
       ]
     },
     {
@@ -263,15 +272,6 @@
       ]
     },
     {
-      "tag": "TemporalAIPresence",
-      "slug": "temporalaipresence",
-      "count": 22,
-      "page": "https://ivankotov.eu/diary/tags/temporalaipresence/",
-      "aliases": [
-        "TemporalAIPresence"
-      ]
-    },
-    {
       "tag": "Accountability",
       "slug": "accountability",
       "count": 20,
@@ -283,7 +283,7 @@
     {
       "tag": "AI Agents",
       "slug": "ai-agents",
-      "count": 19,
+      "count": 20,
       "page": "https://ivankotov.eu/diary/tags/ai-agents/",
       "aliases": [
         "AI Agents",
@@ -421,6 +421,16 @@
       ]
     },
     {
+      "tag": "Persistent AI",
+      "slug": "persistent-ai",
+      "count": 13,
+      "page": "https://ivankotov.eu/diary/tags/persistent-ai/",
+      "aliases": [
+        "Persistent AI",
+        "PersistentAI"
+      ]
+    },
+    {
       "tag": "Provenance",
       "slug": "provenance",
       "count": 13,
@@ -437,16 +447,6 @@
       "page": "https://ivankotov.eu/diary/tags/llm/",
       "aliases": [
         "LLM"
-      ]
-    },
-    {
-      "tag": "Persistent AI",
-      "slug": "persistent-ai",
-      "count": 12,
-      "page": "https://ivankotov.eu/diary/tags/persistent-ai/",
-      "aliases": [
-        "Persistent AI",
-        "PersistentAI"
       ]
     },
     {
@@ -489,6 +489,16 @@
       ]
     },
     {
+      "tag": "Responsible AI",
+      "slug": "responsible-ai",
+      "count": 11,
+      "page": "https://ivankotov.eu/diary/tags/responsible-ai/",
+      "aliases": [
+        "Responsible AI",
+        "ResponsibleAI"
+      ]
+    },
+    {
       "tag": "Audit Trail",
       "slug": "audit-trail",
       "count": 10,
@@ -505,16 +515,6 @@
       "page": "https://ivankotov.eu/diary/tags/engineering/",
       "aliases": [
         "Engineering"
-      ]
-    },
-    {
-      "tag": "Responsible AI",
-      "slug": "responsible-ai",
-      "count": 10,
-      "page": "https://ivankotov.eu/diary/tags/responsible-ai/",
-      "aliases": [
-        "Responsible AI",
-        "ResponsibleAI"
       ]
     },
     {
@@ -662,6 +662,15 @@
       ]
     },
     {
+      "tag": "AIMemory",
+      "slug": "aimemory",
+      "count": 6,
+      "page": "https://ivankotov.eu/diary/tags/aimemory/",
+      "aliases": [
+        "AIMemory"
+      ]
+    },
+    {
       "tag": "Complex Systems",
       "slug": "complex-systems",
       "count": 6,
@@ -678,6 +687,16 @@
       "aliases": [
         "Embodied AI",
         "EmbodiedAI"
+      ]
+    },
+    {
+      "tag": "Human Agency",
+      "slug": "human-agency",
+      "count": 6,
+      "page": "https://ivankotov.eu/diary/tags/human-agency/",
+      "aliases": [
+        "Human Agency",
+        "HumanAgency"
       ]
     },
     {
@@ -776,31 +795,21 @@
       ]
     },
     {
+      "tag": "AIContinuity",
+      "slug": "aicontinuity",
+      "count": 5,
+      "page": "https://ivankotov.eu/diary/tags/aicontinuity/",
+      "aliases": [
+        "AIContinuity"
+      ]
+    },
+    {
       "tag": "AIHardware",
       "slug": "aihardware",
       "count": 5,
       "page": "https://ivankotov.eu/diary/tags/aihardware/",
       "aliases": [
         "AIHardware"
-      ]
-    },
-    {
-      "tag": "AIMemory",
-      "slug": "aimemory",
-      "count": 5,
-      "page": "https://ivankotov.eu/diary/tags/aimemory/",
-      "aliases": [
-        "AIMemory"
-      ]
-    },
-    {
-      "tag": "Human Agency",
-      "slug": "human-agency",
-      "count": 5,
-      "page": "https://ivankotov.eu/diary/tags/human-agency/",
-      "aliases": [
-        "Human Agency",
-        "HumanAgency"
       ]
     },
     {
@@ -869,15 +878,6 @@
       ]
     },
     {
-      "tag": "AIContinuity",
-      "slug": "aicontinuity",
-      "count": 4,
-      "page": "https://ivankotov.eu/diary/tags/aicontinuity/",
-      "aliases": [
-        "AIContinuity"
-      ]
-    },
-    {
       "tag": "AIProductivity",
       "slug": "aiproductivity",
       "count": 4,
@@ -930,6 +930,15 @@
       "page": "https://ivankotov.eu/diary/tags/compliance/",
       "aliases": [
         "Compliance"
+      ]
+    },
+    {
+      "tag": "Construction",
+      "slug": "construction",
+      "count": 4,
+      "page": "https://ivankotov.eu/diary/tags/construction/",
+      "aliases": [
+        "Construction"
       ]
     },
     {
@@ -1056,6 +1065,15 @@
       "page": "https://ivankotov.eu/diary/tags/selfevo/",
       "aliases": [
         "SelfEvo"
+      ]
+    },
+    {
+      "tag": "Skills",
+      "slug": "skills",
+      "count": 4,
+      "page": "https://ivankotov.eu/diary/tags/skills/",
+      "aliases": [
+        "Skills"
       ]
     },
     {
@@ -1205,15 +1223,6 @@
       "page": "https://ivankotov.eu/diary/tags/compute/",
       "aliases": [
         "Compute"
-      ]
-    },
-    {
-      "tag": "Construction",
-      "slug": "construction",
-      "count": 3,
-      "page": "https://ivankotov.eu/diary/tags/construction/",
-      "aliases": [
-        "Construction"
       ]
     },
     {
@@ -1411,15 +1420,6 @@
       ]
     },
     {
-      "tag": "Skills",
-      "slug": "skills",
-      "count": 3,
-      "page": "https://ivankotov.eu/diary/tags/skills/",
-      "aliases": [
-        "Skills"
-      ]
-    },
-    {
       "tag": "Slow Intelligence",
       "slug": "slow-intelligence",
       "count": 3,
@@ -1499,6 +1499,16 @@
       "page": "https://ivankotov.eu/diary/tags/ai-reality/",
       "aliases": [
         "AI Reality"
+      ]
+    },
+    {
+      "tag": "AIAndSociety",
+      "slug": "aiandsociety",
+      "count": 2,
+      "page": "https://ivankotov.eu/diary/tags/aiandsociety/",
+      "aliases": [
+        "AIAndSociety",
+        "AIandSociety"
       ]
     },
     {
@@ -2237,6 +2247,15 @@
       ]
     },
     {
+      "tag": "Adaptability",
+      "slug": "adaptability",
+      "count": 1,
+      "page": "https://ivankotov.eu/diary/tags/adaptability/",
+      "aliases": [
+        "Adaptability"
+      ]
+    },
+    {
       "tag": "Age Tech",
       "slug": "age-tech",
       "count": 1,
@@ -2360,15 +2379,6 @@
       "page": "https://ivankotov.eu/diary/tags/aiagency/",
       "aliases": [
         "AIAgency"
-      ]
-    },
-    {
-      "tag": "AIAndSociety",
-      "slug": "aiandsociety",
-      "count": 1,
-      "page": "https://ivankotov.eu/diary/tags/aiandsociety/",
-      "aliases": [
-        "AIAndSociety"
       ]
     },
     {
@@ -3281,6 +3291,15 @@
       ]
     },
     {
+      "tag": "EconomicTransformation",
+      "slug": "economictransformation",
+      "count": 1,
+      "page": "https://ivankotov.eu/diary/tags/economictransformation/",
+      "aliases": [
+        "EconomicTransformation"
+      ]
+    },
+    {
       "tag": "Economy",
       "slug": "economy",
       "count": 1,
@@ -3368,6 +3387,15 @@
       "page": "https://ivankotov.eu/diary/tags/english-edition/",
       "aliases": [
         "English Edition"
+      ]
+    },
+    {
+      "tag": "EntrepreneurialMindset",
+      "slug": "entrepreneurialmindset",
+      "count": 1,
+      "page": "https://ivankotov.eu/diary/tags/entrepreneurialmindset/",
+      "aliases": [
+        "EntrepreneurialMindset"
       ]
     },
     {
@@ -3602,6 +3630,15 @@
       "page": "https://ivankotov.eu/diary/tags/future-tech/",
       "aliases": [
         "Future Tech"
+      ]
+    },
+    {
+      "tag": "FutureGenerations",
+      "slug": "futuregenerations",
+      "count": 1,
+      "page": "https://ivankotov.eu/diary/tags/futuregenerations/",
+      "aliases": [
+        "FutureGenerations"
       ]
     },
     {
@@ -3893,6 +3930,15 @@
       ]
     },
     {
+      "tag": "HumanDignity",
+      "slug": "humandignity",
+      "count": 1,
+      "page": "https://ivankotov.eu/diary/tags/humandignity/",
+      "aliases": [
+        "HumanDignity"
+      ]
+    },
+    {
       "tag": "HumanMachine",
       "slug": "humanmachine",
       "count": 1,
@@ -4025,6 +4071,15 @@
       "page": "https://ivankotov.eu/diary/tags/lego/",
       "aliases": [
         "LEGO"
+      ]
+    },
+    {
+      "tag": "LifelongLearning",
+      "slug": "lifelonglearning",
+      "count": 1,
+      "page": "https://ivankotov.eu/diary/tags/lifelonglearning/",
+      "aliases": [
+        "LifelongLearning"
       ]
     },
     {
@@ -4412,6 +4467,15 @@
       "page": "https://ivankotov.eu/diary/tags/personalcomputing/",
       "aliases": [
         "PersonalComputing"
+      ]
+    },
+    {
+      "tag": "PersonalDevelopment",
+      "slug": "personaldevelopment",
+      "count": 1,
+      "page": "https://ivankotov.eu/diary/tags/personaldevelopment/",
+      "aliases": [
+        "PersonalDevelopment"
       ]
     },
     {

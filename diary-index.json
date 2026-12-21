@@ -1,35 +1,174 @@
 {
   "site": "https://ivankotov.eu/",
   "page": "https://ivankotov.eu/diary/",
-  "count": 276,
+  "count": 281,
   "latest": {
-    "title": "Domino Drift: When AI Argues With a Claim You Never Made",
-    "date": "2026-11-04",
-    "slug": "domino-drift-when-ai-argues-with-a-claim-you-never-made",
-    "summary": "A discussion of premise substitution in AI conversations, the limits of causal inference, and revising dependent conclusions after errors.",
+    "title": "Claudius got an AI boss.",
+    "date": "2026-11-30",
+    "slug": "claudius-got-an-ai-boss",
+    "summary": "Anthropic and Andon Labs added an AI CEO to a shop run by an agent. The experiment raises a question about how past mistakes affect later decisions.",
     "tags": [
       "AI",
-      "AIReasoning",
-      "LocalAI",
-      "Human AI",
-      "AIAccountability"
+      "AI Agents",
+      "TemporalAIPresence",
+      "AIMemory"
     ],
     "raw_tags": [
       "AI",
-      "AIReasoning",
-      "LocalAI",
-      "HumanAI",
-      "AIAccountability"
+      "AIAgents",
+      "TemporalAIPresence",
+      "AIMemory"
     ],
-    "page": "https://ivankotov.eu/diary/domino-drift-when-ai-argues-with-a-claim-you-never-made/",
-    "canonical_page": "https://ivankotov.eu/diary/domino-drift-when-ai-argues-with-a-claim-you-never-made/",
-    "identifier": "urn:ivankotov:diary:domino-drift-when-ai-argues-with-a-claim-you-never-made",
+    "page": "https://ivankotov.eu/diary/claudius-got-an-ai-boss/",
+    "canonical_page": "https://ivankotov.eu/diary/claudius-got-an-ai-boss/",
+    "identifier": "urn:ivankotov:diary:claudius-got-an-ai-boss",
     "is_canonical": true,
-    "primary_image": "https://ivankotov.eu/assets/diary/domino-drift-when-ai-argues-with-a-claim-you-never-made/cover.jpg",
-    "image_alt": "Rows of dominoes form branching paths across a long wooden table in a sunlit room.",
-    "linkedin_url": "https://lnkd.in/p/ewyUKhPh"
+    "primary_image": "https://ivankotov.eu/assets/diary/claudius-got-an-ai-boss/cover.jpg",
+    "image_alt": "A robotic gripper drops a coin into a jar labelled NEXT GPU beside a metal cube in a shop.",
+    "linkedin_url": "https://lnkd.in/p/eBAhxEPP"
   },
   "items": [
+    {
+      "title": "Claudius got an AI boss.",
+      "date": "2026-11-30",
+      "slug": "claudius-got-an-ai-boss",
+      "summary": "Anthropic and Andon Labs added an AI CEO to a shop run by an agent. The experiment raises a question about how past mistakes affect later decisions.",
+      "tags": [
+        "AI",
+        "AI Agents",
+        "TemporalAIPresence",
+        "AIMemory"
+      ],
+      "raw_tags": [
+        "AI",
+        "AIAgents",
+        "TemporalAIPresence",
+        "AIMemory"
+      ],
+      "page": "https://ivankotov.eu/diary/claudius-got-an-ai-boss/",
+      "canonical_page": "https://ivankotov.eu/diary/claudius-got-an-ai-boss/",
+      "identifier": "urn:ivankotov:diary:claudius-got-an-ai-boss",
+      "is_canonical": true,
+      "primary_image": "https://ivankotov.eu/assets/diary/claudius-got-an-ai-boss/cover.jpg",
+      "image_alt": "A robotic gripper drops a coin into a jar labelled NEXT GPU beside a metal cube in a shop.",
+      "linkedin_url": "https://lnkd.in/p/eBAhxEPP"
+    },
+    {
+      "title": "A Profession Can Be a Foundation, Not a Boundary.",
+      "date": "2026-11-20",
+      "slug": "a-profession-can-be-a-foundation-not-a-boundary",
+      "summary": "An experienced technician learning electronics can draw on years of diagnosing mechanical faults.",
+      "tags": [
+        "Human Agency",
+        "Skills",
+        "LifelongLearning",
+        "Future of Work",
+        "Adaptability",
+        "PersonalDevelopment",
+        "EntrepreneurialMindset"
+      ],
+      "raw_tags": [
+        "HumanAgency",
+        "Skills",
+        "LifelongLearning",
+        "FutureOfWork",
+        "Adaptability",
+        "PersonalDevelopment",
+        "EntrepreneurialMindset"
+      ],
+      "page": "https://ivankotov.eu/diary/a-profession-can-be-a-foundation-not-a-boundary/",
+      "canonical_page": "https://ivankotov.eu/diary/a-profession-can-be-a-foundation-not-a-boundary/",
+      "identifier": "urn:ivankotov:diary:a-profession-can-be-a-foundation-not-a-boundary",
+      "is_canonical": true,
+      "primary_image": "https://ivankotov.eu/assets/diary/a-profession-can-be-a-foundation-not-a-boundary/cover.jpg",
+      "image_alt": "Trees and plants growing among old industrial machinery inside a large glass-roofed hall.",
+      "linkedin_url": "https://lnkd.in/p/eRSg4PW3"
+    },
+    {
+      "title": "The future already has its designated culprit",
+      "date": "2026-11-15",
+      "slug": "the-future-already-has-its-designated-culprit",
+      "summary": "A video about a robot walking past impoverished professionals leaves out the people who decide how to use the technology and share the gains.",
+      "tags": [
+        "AI",
+        "HumanDignity",
+        "AIAndSociety",
+        "Responsible AI",
+        "EconomicTransformation",
+        "FutureGenerations"
+      ],
+      "raw_tags": [
+        "AI",
+        "HumanDignity",
+        "AIandSociety",
+        "ResponsibleAI",
+        "EconomicTransformation",
+        "FutureGenerations"
+      ],
+      "page": "https://ivankotov.eu/diary/the-future-already-has-its-designated-culprit/",
+      "canonical_page": "https://ivankotov.eu/diary/the-future-already-has-its-designated-culprit/",
+      "identifier": "urn:ivankotov:diary:the-future-already-has-its-designated-culprit",
+      "is_canonical": true,
+      "primary_image": "https://ivankotov.eu/assets/diary/the-future-already-has-its-designated-culprit/cover.jpg",
+      "image_alt": "A humanoid robot on a pedestal, with pointing hands and a group discussing plans in the background.",
+      "linkedin_url": "https://lnkd.in/p/ebvuxzsU"
+    },
+    {
+      "title": "The Next AI Monopoly May Be Your History",
+      "date": "2026-11-10",
+      "slug": "the-next-ai-monopoly-may-be-your-history",
+      "summary": "How much of a working relationship with an AI platform can a customer take along when switching providers?",
+      "tags": [
+        "ArtificialIntelligence",
+        "AI Architecture",
+        "Persistent AI",
+        "Digital Sovereignty",
+        "AIContinuity",
+        "AI Governance"
+      ],
+      "raw_tags": [
+        "ArtificialIntelligence",
+        "AIArchitecture",
+        "PersistentAI",
+        "DigitalSovereignty",
+        "AIContinuity",
+        "AIGovernance"
+      ],
+      "page": "https://ivankotov.eu/diary/the-next-ai-monopoly-may-be-your-history/",
+      "canonical_page": "https://ivankotov.eu/diary/the-next-ai-monopoly-may-be-your-history/",
+      "identifier": "urn:ivankotov:diary:the-next-ai-monopoly-may-be-your-history",
+      "is_canonical": true,
+      "primary_image": "https://ivankotov.eu/assets/diary/the-next-ai-monopoly-may-be-your-history/cover.jpg",
+      "image_alt": "Two people in a sunlit library and workshop with server racks, wooden tables and shelves.",
+      "linkedin_url": "https://lnkd.in/p/efG8TsKA"
+    },
+    {
+      "title": "AI Found the Price. Who Counted the Rest?",
+      "date": "2026-11-06",
+      "slug": "ai-found-the-price-who-counted-the-rest",
+      "summary": "An AI estimate can get the price of a fitting right and still miss what a three-week delay costs the job.",
+      "tags": [
+        "AI",
+        "Construction",
+        "AI Infrastructure",
+        "LocalAI",
+        "Systems Thinking"
+      ],
+      "raw_tags": [
+        "AI",
+        "Construction",
+        "AIInfrastructure",
+        "LocalAI",
+        "SystemsThinking"
+      ],
+      "page": "https://ivankotov.eu/diary/ai-found-the-price-who-counted-the-rest/",
+      "canonical_page": "https://ivankotov.eu/diary/ai-found-the-price-who-counted-the-rest/",
+      "identifier": "urn:ivankotov:diary:ai-found-the-price-who-counted-the-rest",
+      "is_canonical": true,
+      "primary_image": "https://ivankotov.eu/assets/diary/ai-found-the-price-who-counted-the-rest/cover.jpg",
+      "image_alt": "A server rack in a tiled room with ventilation ducts, acoustic panels and electrical equipment.",
+      "linkedin_url": "https://lnkd.in/p/erU5JpDn"
+    },
     {
       "title": "Domino Drift: When AI Argues With a Claim You Never Made",
       "date": "2026-11-04",
